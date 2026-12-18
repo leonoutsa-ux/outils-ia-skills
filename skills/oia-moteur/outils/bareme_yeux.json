@@ -1,0 +1,24 @@
+{
+ "interface": {
+  "source": "RELL Seas (5 images de la Dev Diary 3)",
+  "textes": 23,
+  "mots": 34,
+  "tailles": 5,
+  "centre": 12,
+  "contraste": 2.4,
+  "taille_texte_pt": 7.7,
+  "note": 19,
+  "lecon": "RELL privilégie le style (texte beige ou brun sur bois et parchemin, contraste ~2,4:1, texte ~8 pt sur téléphone) : Ruin Seas le dépasse en gardant le même style mais lisible (brun très foncé sur parchemin, 11 pt et plus, 4,5:1)."
+ },
+ "vfx": {
+  "source": "règles tirées des 5 vidéos officielles de RELL Seas (skill rell-seas-copier-depasser-innover)",
+  "technique_s": "moins de 1 s",
+  "ultime_s": "2 s au plus",
+  "anticipation_s": "0,1 à 0,2",
+  "retombee_s": "0,3 à 0,6",
+  "flash": "1 image claire à l'impact",
+  "couleurs": "1 couleur dominante + blanc (+ bord noir pour l'Encre)",
+  "teinte_ecran_s": "2 s au plus",
+  "ecran": "35 % au plus hors ultime"
+ }
+}

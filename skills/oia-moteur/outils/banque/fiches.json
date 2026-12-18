@@ -1,0 +1,7600 @@
+[
+{
+"id": "whoosh-fast-hard",
+"nom": "Whoosh, fast and hard",
+"categorie": "whooshes",
+"fichier": "sounds/whooshes/whoosh-fast-hard.wav",
+"description": "A fast, crisp whip of air with a bright edge and a little push behind it.",
+"usages": [
+"Whip pans",
+"Fast cuts between scenes",
+"Quick zooms",
+"Energetic social edits"
+],
+"mots": [
+"whoosh",
+"swish",
+"transition",
+"movement",
+"air",
+"natural",
+"quick",
+"strong"
+],
+"duree": 0.252,
+"propre": 0.912,
+"depart_ms": 30.0
+},
+{
+"id": "whoosh-fast-medium",
+"nom": "Whoosh, fast and medium",
+"categorie": "whooshes",
+"fichier": "sounds/whooshes/whoosh-fast-medium.wav",
+"description": "A quick, clean swish of air with a defined middle.",
+"usages": [
+"Cards flicking in or out",
+"Carousel and tab swipes",
+"Menus and drawers opening",
+"Quick text slides"
+],
+"mots": [
+"whoosh",
+"swish",
+"transition",
+"movement",
+"air",
+"natural",
+"quick",
+"balanced"
+],
+"duree": 0.252,
+"propre": 0.9,
+"depart_ms": 30.0
+},
+{
+"id": "whoosh-fast-soft",
+"nom": "Whoosh, fast and soft",
+"categorie": "whooshes",
+"fichier": "sounds/whooshes/whoosh-fast-soft.wav",
+"description": "A quick, gentle puff of air with a soft edge and no weight.",
+"usages": [
+"Small icons or text sliding in",
+"A line of text changing",
+"Tooltips, chips and small UI panels moving",
+"List items arriving one after another (at a lower gain)"
+],
+"mots": [
+"whoosh",
+"swish",
+"transition",
+"movement",
+"air",
+"natural",
+"quick",
+"subtle"
+],
+"duree": 0.25,
+"propre": 0.892,
+"depart_ms": 25.0
+},
+{
+"id": "whoosh-medium-hard",
+"nom": "Whoosh, medium and hard",
+"categorie": "whooshes",
+"fichier": "sounds/whooshes/whoosh-medium-hard.wav",
+"description": "A strong rush of air with a bright crack at its peak and weight behind it.",
+"usages": [
+"Big transitions between sections",
+"Objects flying across the frame",
+"Bold title moves",
+"A product spinning into view"
+],
+"mots": [
+"whoosh",
+"swish",
+"transition",
+"movement",
+"air",
+"natural",
+"standard",
+"strong"
+],
+"duree": 0.55,
+"propre": 0.916,
+"depart_ms": 55.0
+},
+{
+"id": "whoosh-medium-medium",
+"nom": "Whoosh, medium and medium",
+"categorie": "whooshes",
+"fichier": "sounds/whooshes/whoosh-medium-medium.wav",
+"description": "A balanced swish of air: a clear rise, a defined peak and a smooth fade.",
+"usages": [
+"Standard scene transitions",
+"Cards and screens sliding across",
+"A device moving into frame",
+"Titles moving into place"
+],
+"mots": [
+"whoosh",
+"swish",
+"transition",
+"movement",
+"air",
+"natural",
+"standard",
+"balanced"
+],
+"duree": 0.517,
+"propre": 0.937,
+"depart_ms": 65.0
+},
+{
+"id": "whoosh-medium-soft",
+"nom": "Whoosh, medium and soft",
+"categorie": "whooshes",
+"fichier": "sounds/whooshes/whoosh-medium-soft.wav",
+"description": "A smooth, gentle sweep of air that rises and fades without an edge.",
+"usages": [
+"Panels sliding in",
+"Gentle card reveals",
+"Backgrounds shifting",
+"Calm transitions between explainer scenes"
+],
+"mots": [
+"whoosh",
+"swish",
+"transition",
+"movement",
+"air",
+"natural",
+"standard",
+"subtle"
+],
+"duree": 0.543,
+"propre": 0.922,
+"depart_ms": 65.0
+},
+{
+"id": "whoosh-slow-hard",
+"nom": "Whoosh, slow and hard",
+"categorie": "whooshes",
+"fichier": "sounds/whooshes/whoosh-slow-hard.wav",
+"description": "A big, slow rush of air: a deep swell, a bright peak and a long tail.",
+"usages": [
+"Large, dramatic moves",
+"A big object passing slowly",
+"Section openers",
+"The move before a logo reveal"
+],
+"mots": [
+"whoosh",
+"swish",
+"transition",
+"movement",
+"air",
+"natural",
+"slow",
+"strong"
+],
+"duree": 1.016,
+"propre": 0.975,
+"depart_ms": 105.0
+},
+{
+"id": "whoosh-slow-medium",
+"nom": "Whoosh, slow and medium",
+"categorie": "whooshes",
+"fichier": "sounds/whooshes/whoosh-slow-medium.wav",
+"description": "A slow, full sweep of air with a gentle swell and a long, settled tail.",
+"usages": [
+"Large panels or maps sliding",
+"Slow pans across a scene",
+"Deliberate reveals"
+],
+"mots": [
+"whoosh",
+"swish",
+"transition",
+"movement",
+"air",
+"natural",
+"slow",
+"balanced"
+],
+"duree": 1.002,
+"propre": 0.958,
+"depart_ms": 160.0
+},
+{
+"id": "whoosh-slow-soft",
+"nom": "Whoosh, slow and soft",
+"categorie": "whooshes",
+"fichier": "sounds/whooshes/whoosh-slow-soft.wav",
+"description": "A long, soft breath of air drifting past.",
+"usages": [
+"Slow camera drifts",
+"Large shapes moving gently",
+"Soft moves between calm scenes"
+],
+"mots": [
+"whoosh",
+"swish",
+"transition",
+"movement",
+"air",
+"natural",
+"slow",
+"subtle"
+],
+"duree": 1.049,
+"propre": 0.958,
+"depart_ms": 140.0
+},
+{
+"id": "swish-hard",
+"nom": "Swish, hard",
+"categorie": "swishes-and-zips",
+"fichier": "sounds/swishes-and-zips/swish-hard.wav",
+"description": "A fast, sharp swish: a thin rod cutting the air.",
+"usages": [
+"Text, icons or arrows flicked into place",
+"Quick cuts, wipes and whip transitions",
+"A line or pointer sweeping across"
+],
+"mots": [
+"swish",
+"movement",
+"air",
+"quick",
+"hard",
+"natural"
+],
+"duree": 0.175,
+"propre": 0.982,
+"depart_ms": 10.0
+},
+{
+"id": "swish-medium",
+"nom": "Swish, medium",
+"categorie": "swishes-and-zips",
+"fichier": "sounds/swishes-and-zips/swish-medium.wav",
+"description": "A quick, clean swish through the air, with a little whistle.",
+"usages": [
+"Text, icons or arrows flicked into place",
+"Quick cuts, wipes and whip transitions",
+"A line or pointer sweeping across"
+],
+"mots": [
+"swish",
+"movement",
+"air",
+"quick",
+"medium",
+"natural"
+],
+"duree": 0.201,
+"propre": 0.979,
+"depart_ms": 15.0
+},
+{
+"id": "swish-soft",
+"nom": "Swish, soft",
+"categorie": "swishes-and-zips",
+"fichier": "sounds/swishes-and-zips/swish-soft.wav",
+"description": "A soft, thin swish: something light flicked past.",
+"usages": [
+"Text, icons or arrows flicked into place",
+"Quick cuts, wipes and whip transitions",
+"A line or pointer sweeping across"
+],
+"mots": [
+"swish",
+"movement",
+"air",
+"quick",
+"soft",
+"natural"
+],
+"duree": 0.223,
+"propre": 0.984,
+"depart_ms": 10.0
+},
+{
+"id": "zip-in-hard",
+"nom": "Zip in, hard",
+"categorie": "swishes-and-zips",
+"fichier": "sounds/swishes-and-zips/zip-in-hard.wav",
+"description": "A fast, bright zip that lands with a snap.",
+"usages": [
+"Icons, labels or badges zipping in and stopping",
+"A line drawing to its end",
+"Arrows reaching a target (add a light impact)"
+],
+"mots": [
+"zip",
+"movement",
+"air",
+"quick",
+"zip in",
+"hard",
+"natural"
+],
+"duree": 0.284,
+"propre": 0.963,
+"depart_ms": 45.0
+},
+{
+"id": "zip-in-medium",
+"nom": "Zip in, medium",
+"categorie": "swishes-and-zips",
+"fichier": "sounds/swishes-and-zips/zip-in-medium.wav",
+"description": "A quick zip in: rising to a stop.",
+"usages": [
+"Icons, labels or badges zipping in and stopping",
+"A line drawing to its end",
+"Arrows reaching a target (add a light impact)"
+],
+"mots": [
+"zip",
+"movement",
+"air",
+"quick",
+"zip in",
+"medium",
+"natural"
+],
+"duree": 0.349,
+"propre": 0.995,
+"depart_ms": 35.0
+},
+{
+"id": "zip-in-soft",
+"nom": "Zip in, soft",
+"categorie": "swishes-and-zips",
+"fichier": "sounds/swishes-and-zips/zip-in-soft.wav",
+"description": "Something small zipping gently into place.",
+"usages": [
+"Icons, labels or badges zipping in and stopping",
+"A line drawing to its end",
+"Arrows reaching a target (add a light impact)"
+],
+"mots": [
+"zip",
+"movement",
+"air",
+"quick",
+"zip in",
+"soft",
+"natural"
+],
+"duree": 0.414,
+"propre": 0.995,
+"depart_ms": 55.0
+},
+{
+"id": "zip-out-hard",
+"nom": "Zip out, hard",
+"categorie": "swishes-and-zips",
+"fichier": "sounds/swishes-and-zips/zip-out-hard.wav",
+"description": "A fast, bright zip launched away.",
+"usages": [
+"Elements leaving the frame quickly",
+"Something sent flying: a message, a file",
+"Swiping an item away"
+],
+"mots": [
+"zip",
+"movement",
+"air",
+"quick",
+"zip out",
+"hard",
+"natural"
+],
+"duree": 0.199,
+"propre": 0.459,
+"depart_ms": 0.0
+},
+{
+"id": "zip-out-medium",
+"nom": "Zip out, medium",
+"categorie": "swishes-and-zips",
+"fichier": "sounds/swishes-and-zips/zip-out-medium.wav",
+"description": "A quick zip out: off it goes, falling away.",
+"usages": [
+"Elements leaving the frame quickly",
+"Something sent flying: a message, a file",
+"Swiping an item away"
+],
+"mots": [
+"zip",
+"movement",
+"air",
+"quick",
+"zip out",
+"medium",
+"natural"
+],
+"duree": 0.256,
+"propre": 0.605,
+"depart_ms": 0.0
+},
+{
+"id": "zip-out-soft",
+"nom": "Zip out, soft",
+"categorie": "swishes-and-zips",
+"fichier": "sounds/swishes-and-zips/zip-out-soft.wav",
+"description": "Something zipping softly away.",
+"usages": [
+"Elements leaving the frame quickly",
+"Something sent flying: a message, a file",
+"Swiping an item away"
+],
+"mots": [
+"zip",
+"movement",
+"air",
+"quick",
+"zip out",
+"soft",
+"natural"
+],
+"duree": 0.307,
+"propre": 0.9,
+"depart_ms": 0.0
+},
+{
+"id": "swipe-fast-firm",
+"nom": "Swipe, fast and firm",
+"categorie": "swipes",
+"fichier": "sounds/swipes/swipe-fast-firm.wav",
+"description": "A quick, definite swipe: a fingertip pressed and flicked across glass.",
+"usages": [
+"Swiping between screens or photos",
+"Dismissing a card or notification",
+"Flicking through a carousel"
+],
+"mots": [
+"swipe",
+"ui",
+"touch",
+"screen",
+"finger",
+"glass",
+"fast",
+"firm",
+"natural"
+],
+"duree": 0.199,
+"propre": 0.901,
+"depart_ms": 0.0
+},
+{
+"id": "swipe-fast-soft",
+"nom": "Swipe, fast and soft",
+"categorie": "swipes",
+"fichier": "sounds/swipes/swipe-fast-soft.wav",
+"description": "A light, quick flick of a fingertip across a screen.",
+"usages": [
+"Swiping between screens or photos",
+"Dismissing a card or notification",
+"Flicking through a carousel"
+],
+"mots": [
+"swipe",
+"ui",
+"touch",
+"screen",
+"finger",
+"glass",
+"fast",
+"soft",
+"natural"
+],
+"duree": 0.206,
+"propre": 0.754,
+"depart_ms": 0.0
+},
+{
+"id": "swipe-medium-firm",
+"nom": "Swipe, medium and firm",
+"categorie": "swipes",
+"fichier": "sounds/swipes/swipe-medium-firm.wav",
+"description": "A clear swipe across glass, with a crisp touch.",
+"usages": [
+"Swiping a card across in an app demo",
+"Moving between tabs or pages",
+"Swipe-to-unlock and swipe-to-confirm"
+],
+"mots": [
+"swipe",
+"ui",
+"touch",
+"screen",
+"finger",
+"glass",
+"medium",
+"firm",
+"natural"
+],
+"duree": 0.279,
+"propre": 0.776,
+"depart_ms": 0.0
+},
+{
+"id": "swipe-medium-soft",
+"nom": "Swipe, medium and soft",
+"categorie": "swipes",
+"fichier": "sounds/swipes/swipe-medium-soft.wav",
+"description": "A soft fingertip swipe across a screen.",
+"usages": [
+"Swiping a card across in an app demo",
+"Moving between tabs or pages",
+"Swipe-to-unlock and swipe-to-confirm"
+],
+"mots": [
+"swipe",
+"ui",
+"touch",
+"screen",
+"finger",
+"glass",
+"medium",
+"soft",
+"natural"
+],
+"duree": 0.293,
+"propre": 0.768,
+"depart_ms": 0.0
+},
+{
+"id": "swipe-slow-firm",
+"nom": "Swipe, slow and firm",
+"categorie": "swipes",
+"fichier": "sounds/swipes/swipe-slow-firm.wav",
+"description": "A slow, pressed drag across glass.",
+"usages": [
+"Dragging an item to a new place",
+"Scrubbing a slider or timeline",
+"Slow pans of a map or image under a finger"
+],
+"mots": [
+"swipe",
+"ui",
+"touch",
+"screen",
+"finger",
+"glass",
+"slow",
+"firm",
+"natural"
+],
+"duree": 0.414,
+"propre": 0.854,
+"depart_ms": 0.0
+},
+{
+"id": "swipe-slow-soft",
+"nom": "Swipe, slow and soft",
+"categorie": "swipes",
+"fichier": "sounds/swipes/swipe-slow-soft.wav",
+"description": "A slow, light drag of a fingertip across a screen.",
+"usages": [
+"Dragging an item to a new place",
+"Scrubbing a slider or timeline",
+"Slow pans of a map or image under a finger"
+],
+"mots": [
+"swipe",
+"ui",
+"touch",
+"screen",
+"finger",
+"glass",
+"slow",
+"soft",
+"natural"
+],
+"duree": 0.431,
+"propre": 0.901,
+"depart_ms": 0.0
+},
+{
+"id": "reverse-whoosh-long-soft",
+"nom": "Reverse whoosh, long and soft",
+"categorie": "reverse-whooshes",
+"fichier": "sounds/reverse-whooshes/reverse-whoosh-long-soft.wav",
+"description": "A long soft reverse whoosh: air drawn in, building to a sudden stop.",
+"usages": [
+"Something collapsing or shrinking into a point",
+"The build into a hard cut, a hit or a reveal",
+"An element pulled back into a button or icon",
+"A slow pull before a big moment"
+],
+"mots": [
+"reverse",
+"whoosh",
+"suck",
+"build",
+"collapse",
+"air",
+"long",
+"soft",
+"natural"
+],
+"duree": 1.353,
+"propre": 0.997,
+"depart_ms": 355.0
+},
+{
+"id": "reverse-whoosh-long-strong",
+"nom": "Reverse whoosh, long and strong",
+"categorie": "reverse-whooshes",
+"fichier": "sounds/reverse-whooshes/reverse-whoosh-long-strong.wav",
+"description": "A long strong, bright reverse whoosh: air drawn in, building to a sudden stop.",
+"usages": [
+"Something collapsing or shrinking into a point",
+"The build into a hard cut, a hit or a reveal",
+"An element pulled back into a button or icon",
+"A slow pull before a big moment"
+],
+"mots": [
+"reverse",
+"whoosh",
+"suck",
+"build",
+"collapse",
+"air",
+"long",
+"strong",
+"natural"
+],
+"duree": 1.358,
+"propre": 0.991,
+"depart_ms": 390.0
+},
+{
+"id": "reverse-whoosh-medium-soft",
+"nom": "Reverse whoosh, medium and soft",
+"categorie": "reverse-whooshes",
+"fichier": "sounds/reverse-whooshes/reverse-whoosh-medium-soft.wav",
+"description": "A soft reverse whoosh: air drawn in, building to a sudden stop.",
+"usages": [
+"Something collapsing or shrinking into a point",
+"The build into a hard cut, a hit or a reveal",
+"An element pulled back into a button or icon",
+"A quick suck-in transition"
+],
+"mots": [
+"reverse",
+"whoosh",
+"suck",
+"build",
+"collapse",
+"air",
+"medium",
+"soft",
+"natural"
+],
+"duree": 0.861,
+"propre": 0.998,
+"depart_ms": 220.0
+},
+{
+"id": "reverse-whoosh-medium-strong",
+"nom": "Reverse whoosh, medium and strong",
+"categorie": "reverse-whooshes",
+"fichier": "sounds/reverse-whooshes/reverse-whoosh-medium-strong.wav",
+"description": "A strong, bright reverse whoosh: air drawn in, building to a sudden stop.",
+"usages": [
+"Something collapsing or shrinking into a point",
+"The build into a hard cut, a hit or a reveal",
+"An element pulled back into a button or icon",
+"A quick suck-in transition"
+],
+"mots": [
+"reverse",
+"whoosh",
+"suck",
+"build",
+"collapse",
+"air",
+"medium",
+"strong",
+"natural"
+],
+"duree": 0.836,
+"propre": 0.993,
+"depart_ms": 195.0
+},
+{
+"id": "reverse-whoosh-short-soft",
+"nom": "Reverse whoosh, short and soft",
+"categorie": "reverse-whooshes",
+"fichier": "sounds/reverse-whooshes/reverse-whoosh-short-soft.wav",
+"description": "A short soft reverse whoosh: air drawn in, building to a sudden stop.",
+"usages": [
+"Something collapsing or shrinking into a point",
+"The build into a hard cut, a hit or a reveal",
+"An element pulled back into a button or icon",
+"A quick suck-in transition"
+],
+"mots": [
+"reverse",
+"whoosh",
+"suck",
+"build",
+"collapse",
+"air",
+"short",
+"soft",
+"natural"
+],
+"duree": 0.509,
+"propre": 0.998,
+"depart_ms": 100.0
+},
+{
+"id": "reverse-whoosh-short-strong",
+"nom": "Reverse whoosh, short and strong",
+"categorie": "reverse-whooshes",
+"fichier": "sounds/reverse-whooshes/reverse-whoosh-short-strong.wav",
+"description": "A short strong, bright reverse whoosh: air drawn in, building to a sudden stop.",
+"usages": [
+"Something collapsing or shrinking into a point",
+"The build into a hard cut, a hit or a reveal",
+"An element pulled back into a button or icon",
+"A quick suck-in transition"
+],
+"mots": [
+"reverse",
+"whoosh",
+"suck",
+"build",
+"collapse",
+"air",
+"short",
+"strong",
+"natural"
+],
+"duree": 0.499,
+"propre": 0.831,
+"depart_ms": 115.0
+},
+{
+"id": "faller-1s-soft",
+"nom": "Faller, 1 s, soft",
+"categorie": "risers-and-fallers",
+"fichier": "sounds/risers-and-fallers/faller-1s-soft.wav",
+"description": "A 1-second soft, airy fall from its peak, descending and settling.",
+"usages": [
+"Something leaving, dropping or powering down",
+"The release after a reveal",
+"Transitions out of a section"
+],
+"mots": [
+"faller",
+"drop",
+"swell",
+"1s",
+"soft",
+"air",
+"natural"
+],
+"duree": 0.862,
+"propre": 0.464,
+"depart_ms": 0.0
+},
+{
+"id": "faller-1s-strong",
+"nom": "Faller, 1 s, strong",
+"categorie": "risers-and-fallers",
+"fichier": "sounds/risers-and-fallers/faller-1s-strong.wav",
+"description": "A 1-second strong, bright fall from its peak, descending and settling.",
+"usages": [
+"Something leaving, dropping or powering down",
+"The release after a reveal",
+"Transitions out of a section"
+],
+"mots": [
+"faller",
+"drop",
+"swell",
+"1s",
+"strong",
+"air",
+"natural"
+],
+"duree": 0.88,
+"propre": 0.33,
+"depart_ms": 0.0
+},
+{
+"id": "faller-2s-soft",
+"nom": "Faller, 2 s, soft",
+"categorie": "risers-and-fallers",
+"fichier": "sounds/risers-and-fallers/faller-2s-soft.wav",
+"description": "A 2-second soft, airy fall from its peak, descending and settling.",
+"usages": [
+"Something leaving, dropping or powering down",
+"The release after a reveal",
+"Transitions out of a section"
+],
+"mots": [
+"faller",
+"drop",
+"swell",
+"2s",
+"soft",
+"air",
+"natural"
+],
+"duree": 1.831,
+"propre": 0.636,
+"depart_ms": 0.0
+},
+{
+"id": "faller-2s-strong",
+"nom": "Faller, 2 s, strong",
+"categorie": "risers-and-fallers",
+"fichier": "sounds/risers-and-fallers/faller-2s-strong.wav",
+"description": "A 2-second strong, bright fall from its peak, descending and settling.",
+"usages": [
+"Something leaving, dropping or powering down",
+"The release after a reveal",
+"Transitions out of a section"
+],
+"mots": [
+"faller",
+"drop",
+"swell",
+"2s",
+"strong",
+"air",
+"natural"
+],
+"duree": 1.882,
+"propre": 0.343,
+"depart_ms": 0.0
+},
+{
+"id": "faller-4s-soft",
+"nom": "Faller, 4 s, soft",
+"categorie": "risers-and-fallers",
+"fichier": "sounds/risers-and-fallers/faller-4s-soft.wav",
+"description": "A 4-second soft, airy fall from its peak, descending and settling.",
+"usages": [
+"Something leaving, dropping or powering down",
+"The release after a reveal",
+"Transitions out of a section"
+],
+"mots": [
+"faller",
+"drop",
+"swell",
+"4s",
+"soft",
+"air",
+"natural"
+],
+"duree": 3.859,
+"propre": 0.683,
+"depart_ms": 0.0
+},
+{
+"id": "faller-4s-strong",
+"nom": "Faller, 4 s, strong",
+"categorie": "risers-and-fallers",
+"fichier": "sounds/risers-and-fallers/faller-4s-strong.wav",
+"description": "A 4-second strong, bright fall from its peak, descending and settling.",
+"usages": [
+"Something leaving, dropping or powering down",
+"The release after a reveal",
+"Transitions out of a section"
+],
+"mots": [
+"faller",
+"drop",
+"swell",
+"4s",
+"strong",
+"air",
+"natural"
+],
+"duree": 3.87,
+"propre": 0.899,
+"depart_ms": 0.0
+},
+{
+"id": "riser-1s-soft",
+"nom": "Riser, 1 s, soft",
+"categorie": "risers-and-fallers",
+"fichier": "sounds/risers-and-fallers/riser-1s-soft.wav",
+"description": "A 1-second soft, airy rise that builds to its peak at the end.",
+"usages": [
+"Building up to a reveal: a logo, a product, a big number",
+"Leading into a new section",
+"A short lift before something appears"
+],
+"mots": [
+"riser",
+"build",
+"swell",
+"1s",
+"soft",
+"air",
+"natural"
+],
+"duree": 1.19,
+"propre": 0.988,
+"depart_ms": 255.0
+},
+{
+"id": "riser-1s-strong",
+"nom": "Riser, 1 s, strong",
+"categorie": "risers-and-fallers",
+"fichier": "sounds/risers-and-fallers/riser-1s-strong.wav",
+"description": "A 1-second strong, bright rise that builds to its peak at the end.",
+"usages": [
+"Building up to a reveal: a logo, a product, a big number",
+"Leading into a new section",
+"A short lift before something appears"
+],
+"mots": [
+"riser",
+"build",
+"swell",
+"1s",
+"strong",
+"air",
+"natural"
+],
+"duree": 1.216,
+"propre": 0.99,
+"depart_ms": 250.0
+},
+{
+"id": "riser-2s-soft",
+"nom": "Riser, 2 s, soft",
+"categorie": "risers-and-fallers",
+"fichier": "sounds/risers-and-fallers/riser-2s-soft.wav",
+"description": "A 2-second soft, airy rise that builds to its peak at the end.",
+"usages": [
+"Building up to a reveal: a logo, a product, a big number",
+"Leading into a new section",
+"A short lift before something appears"
+],
+"mots": [
+"riser",
+"build",
+"swell",
+"2s",
+"soft",
+"air",
+"natural"
+],
+"duree": 2.189,
+"propre": 0.995,
+"depart_ms": 435.0
+},
+{
+"id": "riser-2s-strong",
+"nom": "Riser, 2 s, strong",
+"categorie": "risers-and-fallers",
+"fichier": "sounds/risers-and-fallers/riser-2s-strong.wav",
+"description": "A 2-second strong, bright rise that builds to its peak at the end.",
+"usages": [
+"Building up to a reveal: a logo, a product, a big number",
+"Leading into a new section",
+"A short lift before something appears"
+],
+"mots": [
+"riser",
+"build",
+"swell",
+"2s",
+"strong",
+"air",
+"natural"
+],
+"duree": 2.195,
+"propre": 0.982,
+"depart_ms": 490.0
+},
+{
+"id": "riser-4s-soft",
+"nom": "Riser, 4 s, soft",
+"categorie": "risers-and-fallers",
+"fichier": "sounds/risers-and-fallers/riser-4s-soft.wav",
+"description": "A 4-second soft, airy rise that builds to its peak at the end.",
+"usages": [
+"Building up to a reveal: a logo, a product, a big number",
+"Leading into a new section",
+"A long build under a title sequence"
+],
+"mots": [
+"riser",
+"build",
+"swell",
+"4s",
+"soft",
+"air",
+"natural"
+],
+"duree": 4.184,
+"propre": 0.982,
+"depart_ms": 1005.0
+},
+{
+"id": "riser-4s-strong",
+"nom": "Riser, 4 s, strong",
+"categorie": "risers-and-fallers",
+"fichier": "sounds/risers-and-fallers/riser-4s-strong.wav",
+"description": "A 4-second strong, bright rise that builds to its peak at the end.",
+"usages": [
+"Building up to a reveal: a logo, a product, a big number",
+"Leading into a new section",
+"A long build under a title sequence"
+],
+"mots": [
+"riser",
+"build",
+"swell",
+"4s",
+"strong",
+"air",
+"natural"
+],
+"duree": 4.191,
+"propre": 0.972,
+"depart_ms": 1090.0
+},
+{
+"id": "move-bounce",
+"nom": "Ball bouncing",
+"categorie": "bounce-spin-zoom",
+"fichier": "sounds/bounce-spin-zoom/move-bounce.wav",
+"description": "A rubber ball bouncing to rest: bonk, bonk, bonk-bonk-bonk.",
+"usages": [
+"Elements bouncing into place",
+"Playful, springy animation",
+"A ball, a dot or a character bouncing"
+],
+"mots": [
+"motion",
+"bounce",
+"animation",
+"natural"
+],
+"duree": 0.926,
+"propre": 0.885,
+"depart_ms": 0.0
+},
+{
+"id": "move-spin",
+"nom": "Spin",
+"categorie": "bounce-spin-zoom",
+"fichier": "sounds/bounce-spin-zoom/move-spin.wav",
+"description": "Something spinning fast, whirring up and winding down.",
+"usages": [
+"A logo, icon or wheel spinning",
+"Loading and refreshing",
+"A coin or a globe turning"
+],
+"mots": [
+"motion",
+"spin",
+"animation",
+"natural"
+],
+"duree": 1.138,
+"propre": 0.638,
+"depart_ms": 30.0
+},
+{
+"id": "move-spring",
+"nom": "Spring boing",
+"categorie": "bounce-spin-zoom",
+"fichier": "sounds/bounce-spin-zoom/move-spring.wav",
+"description": "A coiled spring flicked: a wobbling boing.",
+"usages": [
+"Something springing up or popping out",
+"Playful, cartoon moments",
+"A jack-in-the-box reveal"
+],
+"mots": [
+"motion",
+"spring",
+"animation",
+"natural"
+],
+"duree": 0.899,
+"propre": 0.996,
+"depart_ms": 0.0
+},
+{
+"id": "move-zoom-in",
+"nom": "Zoom in",
+"categorie": "bounce-spin-zoom",
+"fichier": "sounds/bounce-spin-zoom/move-zoom-in.wav",
+"description": "Zooming in: air rushing nearer and rising to the moment it arrives.",
+"usages": [
+"Zooming into a detail or a screen",
+"Pushing in on a scene",
+"Focusing on one thing"
+],
+"mots": [
+"motion",
+"zoom in",
+"zoom",
+"camera",
+"animation",
+"natural"
+],
+"duree": 0.566,
+"propre": 0.971,
+"depart_ms": 80.0
+},
+{
+"id": "move-zoom-out",
+"nom": "Zoom out",
+"categorie": "bounce-spin-zoom",
+"fichier": "sounds/bounce-spin-zoom/move-zoom-out.wav",
+"description": "Zooming out: air falling away as it recedes.",
+"usages": [
+"Zooming out to the bigger picture",
+"Pulling back from a scene",
+"Revealing the whole"
+],
+"mots": [
+"motion",
+"zoom out",
+"zoom",
+"camera",
+"animation",
+"natural"
+],
+"duree": 0.547,
+"propre": 0.452,
+"depart_ms": 0.0
+},
+{
+"id": "impact-deep-firm",
+"nom": "Impact, deep, on a firm surface",
+"categorie": "impacts",
+"fichier": "sounds/impacts/impact-deep-firm.wav",
+"description": "A deep, booming knock: a big object landing on a wooden stage.",
+"usages": [
+"Big, weighty landings with real bass",
+"A title or object slamming down",
+"Moments that need to be felt",
+"Natural, everyday landings"
+],
+"mots": [
+"impact",
+"hit",
+"land",
+"drop",
+"knock",
+"deep",
+"bass",
+"sub",
+"cinematic",
+"natural"
+],
+"duree": 1.145,
+"propre": 0.52,
+"depart_ms": 0.0
+},
+{
+"id": "impact-deep-hard",
+"nom": "Impact, deep, on a hard surface",
+"categorie": "impacts",
+"fichier": "sounds/impacts/impact-deep-hard.wav",
+"description": "A deep, hard hit: a crisp crack over a heavy, rumbling low end.",
+"usages": [
+"Big, weighty landings with real bass",
+"A title or object slamming down",
+"Moments that need to be felt",
+"Crisp, confident landings"
+],
+"mots": [
+"impact",
+"hit",
+"land",
+"drop",
+"crisp",
+"deep",
+"bass",
+"sub",
+"cinematic",
+"natural"
+],
+"duree": 1.205,
+"propre": 0.677,
+"depart_ms": 0.0
+},
+{
+"id": "impact-deep-soft",
+"nom": "Impact, deep, on a soft surface",
+"categorie": "impacts",
+"fichier": "sounds/impacts/impact-deep-soft.wav",
+"description": "A deep, bass-heavy thud: something big landing on something soft.",
+"usages": [
+"Big, weighty landings with real bass",
+"A title or object slamming down",
+"Moments that need to be felt",
+"Gentle, friendly landings"
+],
+"mots": [
+"impact",
+"hit",
+"land",
+"drop",
+"thud",
+"deep",
+"bass",
+"sub",
+"cinematic",
+"natural"
+],
+"duree": 1.276,
+"propre": 0.772,
+"depart_ms": 0.0
+},
+{
+"id": "impact-heavy-firm",
+"nom": "Impact, heavy, on a firm surface",
+"categorie": "impacts",
+"fichier": "sounds/impacts/impact-heavy-firm.wav",
+"description": "A deep, weighty knock: a heavy object landing on a wooden floor.",
+"usages": [
+"Big elements landing",
+"A product or device set down with weight",
+"Section openers and emphatic beats",
+"Natural, everyday landings"
+],
+"mots": [
+"impact",
+"hit",
+"land",
+"drop",
+"knock",
+"heavy",
+"natural"
+],
+"duree": 0.3,
+"propre": 0.727,
+"depart_ms": 0.0
+},
+{
+"id": "impact-heavy-hard",
+"nom": "Impact, heavy, on a hard surface",
+"categorie": "impacts",
+"fichier": "sounds/impacts/impact-heavy-hard.wav",
+"description": "A big, solid hit: crisp on top and deep underneath.",
+"usages": [
+"Big elements landing",
+"A product or device set down with weight",
+"Section openers and emphatic beats",
+"Crisp, confident landings"
+],
+"mots": [
+"impact",
+"hit",
+"land",
+"drop",
+"crisp",
+"heavy",
+"natural"
+],
+"duree": 0.3,
+"propre": 0.688,
+"depart_ms": 0.0
+},
+{
+"id": "impact-heavy-soft",
+"nom": "Impact, heavy, on a soft surface",
+"categorie": "impacts",
+"fichier": "sounds/impacts/impact-heavy-soft.wav",
+"description": "A heavy, muffled thump: weight landing on something soft.",
+"usages": [
+"Big elements landing",
+"A product or device set down with weight",
+"Section openers and emphatic beats",
+"Gentle, friendly landings"
+],
+"mots": [
+"impact",
+"hit",
+"land",
+"drop",
+"thud",
+"heavy",
+"natural"
+],
+"duree": 0.32,
+"propre": 0.747,
+"depart_ms": 0.0
+},
+{
+"id": "impact-light-firm",
+"nom": "Impact, light, on a firm surface",
+"categorie": "impacts",
+"fichier": "sounds/impacts/impact-light-firm.wav",
+"description": "A light wooden tap: a small object set down on a table.",
+"usages": [
+"Small elements landing or snapping into place",
+"Icons dropping into a grid",
+"Labels and tags settling",
+"Natural, everyday landings"
+],
+"mots": [
+"impact",
+"hit",
+"land",
+"drop",
+"knock",
+"light",
+"natural"
+],
+"duree": 0.099,
+"propre": 0.77,
+"depart_ms": 0.0
+},
+{
+"id": "impact-light-hard",
+"nom": "Impact, light, on a hard surface",
+"categorie": "impacts",
+"fichier": "sounds/impacts/impact-light-hard.wav",
+"description": "A light, crisp tick: a small, hard object landing on stone.",
+"usages": [
+"Small elements landing or snapping into place",
+"Icons dropping into a grid",
+"Labels and tags settling",
+"Crisp, confident landings"
+],
+"mots": [
+"impact",
+"hit",
+"land",
+"drop",
+"crisp",
+"light",
+"natural"
+],
+"duree": 0.087,
+"propre": 0.755,
+"depart_ms": 0.0
+},
+{
+"id": "impact-light-soft",
+"nom": "Impact, light, on a soft surface",
+"categorie": "impacts",
+"fichier": "sounds/impacts/impact-light-soft.wav",
+"description": "A light, muffled landing: something small dropping onto a cushion.",
+"usages": [
+"Small elements landing or snapping into place",
+"Icons dropping into a grid",
+"Labels and tags settling",
+"Gentle, friendly landings"
+],
+"mots": [
+"impact",
+"hit",
+"land",
+"drop",
+"thud",
+"light",
+"natural"
+],
+"duree": 0.166,
+"propre": 0.667,
+"depart_ms": 0.0
+},
+{
+"id": "impact-medium-firm",
+"nom": "Impact, medium, on a firm surface",
+"categorie": "impacts",
+"fichier": "sounds/impacts/impact-medium-firm.wav",
+"description": "A solid knock: a medium-sized object landing on wood.",
+"usages": [
+"Cards and panels landing",
+"Objects dropping into frame",
+"A title setting into place",
+"Natural, everyday landings"
+],
+"mots": [
+"impact",
+"hit",
+"land",
+"drop",
+"knock",
+"medium",
+"natural"
+],
+"duree": 0.175,
+"propre": 0.718,
+"depart_ms": 0.0
+},
+{
+"id": "impact-medium-hard",
+"nom": "Impact, medium, on a hard surface",
+"categorie": "impacts",
+"fichier": "sounds/impacts/impact-medium-hard.wav",
+"description": "A crisp, solid hit with a short, bright edge.",
+"usages": [
+"Cards and panels landing",
+"Objects dropping into frame",
+"A title setting into place",
+"Crisp, confident landings"
+],
+"mots": [
+"impact",
+"hit",
+"land",
+"drop",
+"crisp",
+"medium",
+"natural"
+],
+"duree": 0.162,
+"propre": 0.661,
+"depart_ms": 0.0
+},
+{
+"id": "impact-medium-soft",
+"nom": "Impact, medium, on a soft surface",
+"categorie": "impacts",
+"fichier": "sounds/impacts/impact-medium-soft.wav",
+"description": "A soft, padded thud: something landing on fabric.",
+"usages": [
+"Cards and panels landing",
+"Objects dropping into frame",
+"A title setting into place",
+"Gentle, friendly landings"
+],
+"mots": [
+"impact",
+"hit",
+"land",
+"drop",
+"thud",
+"medium",
+"natural"
+],
+"duree": 0.21,
+"propre": 0.744,
+"depart_ms": 0.0
+},
+{
+"id": "cinematic-drum-big",
+"nom": "Cinematic drum hit, big",
+"categorie": "cinematic-hits",
+"fichier": "sounds/cinematic-hits/cinematic-drum-big.wav",
+"description": "A giant drum struck hard: the crack of the stick and a big, deep boom.",
+"usages": [
+"Title slams and trailer beats",
+"A logo or product landing with force",
+"Dramatic reveals",
+"Big moments: a title, a reveal, a turning point"
+],
+"mots": [
+"cinematic",
+"impact",
+"hit",
+"trailer",
+"bass",
+"sub",
+"drum",
+"big",
+"natural"
+],
+"duree": 2.178,
+"propre": 0.182,
+"depart_ms": 0.0
+},
+{
+"id": "cinematic-drum-massive",
+"nom": "Cinematic drum hit, massive",
+"categorie": "cinematic-hits",
+"fichier": "sounds/cinematic-hits/cinematic-drum-massive.wav",
+"description": "A colossal drum hit: a crack, then a huge boom sinking into a vast hall.",
+"usages": [
+"Title slams and trailer beats",
+"A logo or product landing with force",
+"Dramatic reveals",
+"The biggest moments: a climax or a final reveal"
+],
+"mots": [
+"cinematic",
+"impact",
+"hit",
+"trailer",
+"bass",
+"sub",
+"drum",
+"massive",
+"natural"
+],
+"duree": 3.335,
+"propre": 0.316,
+"depart_ms": 0.0
+},
+{
+"id": "cinematic-metal-big",
+"nom": "Cinematic metal hit, big",
+"categorie": "cinematic-hits",
+"fichier": "sounds/cinematic-hits/cinematic-metal-big.wav",
+"description": "A big metal hit: a deep clang of steel ringing on.",
+"usages": [
+"Industrial, engineering and tech reveals",
+"A heavy, hard statement",
+"Strength, machines and steel",
+"Big moments: a title, a reveal, a turning point"
+],
+"mots": [
+"cinematic",
+"impact",
+"hit",
+"trailer",
+"bass",
+"sub",
+"metal",
+"big",
+"natural"
+],
+"duree": 2.115,
+"propre": 0.516,
+"depart_ms": 0.0
+},
+{
+"id": "cinematic-metal-massive",
+"nom": "Cinematic metal hit, massive",
+"categorie": "cinematic-hits",
+"fichier": "sounds/cinematic-hits/cinematic-metal-massive.wav",
+"description": "A massive metal hit: a great steel beam struck, its clang ringing into a vast hall.",
+"usages": [
+"Industrial, engineering and tech reveals",
+"A heavy, hard statement",
+"Strength, machines and steel",
+"The biggest moments: a climax or a final reveal"
+],
+"mots": [
+"cinematic",
+"impact",
+"hit",
+"trailer",
+"bass",
+"sub",
+"metal",
+"massive",
+"natural"
+],
+"duree": 3.22,
+"propre": 0.693,
+"depart_ms": 0.0
+},
+{
+"id": "cinematic-slam-big",
+"nom": "Cinematic slam, big",
+"categorie": "cinematic-hits",
+"fichier": "sounds/cinematic-hits/cinematic-slam-big.wav",
+"description": "A big slam: a heavy wooden door crashing shut in a hall.",
+"usages": [
+"A door closing on a scene, or an ending",
+"Something final: done, locked, decided",
+"A hard cut to black",
+"Big moments: a title, a reveal, a turning point"
+],
+"mots": [
+"cinematic",
+"impact",
+"hit",
+"trailer",
+"bass",
+"sub",
+"slam",
+"big",
+"natural"
+],
+"duree": 2.225,
+"propre": 0.64,
+"depart_ms": 0.0
+},
+{
+"id": "cinematic-slam-massive",
+"nom": "Cinematic slam, massive",
+"categorie": "cinematic-hits",
+"fichier": "sounds/cinematic-hits/cinematic-slam-massive.wav",
+"description": "A massive slam: a huge door crashing shut, its frame rattling, the hall booming.",
+"usages": [
+"A door closing on a scene, or an ending",
+"Something final: done, locked, decided",
+"A hard cut to black",
+"The biggest moments: a climax or a final reveal"
+],
+"mots": [
+"cinematic",
+"impact",
+"hit",
+"trailer",
+"bass",
+"sub",
+"slam",
+"massive",
+"natural"
+],
+"duree": 3.143,
+"propre": 0.794,
+"depart_ms": 0.0
+},
+{
+"id": "cinematic-thunder-big",
+"nom": "Cinematic thunderclap, big",
+"categorie": "cinematic-hits",
+"fichier": "sounds/cinematic-hits/cinematic-thunder-big.wav",
+"description": "A thunderclap: a sharp crack and a rolling rumble.",
+"usages": [
+"A shock or a big turn in the story",
+"A dramatic warning or reveal",
+"Power, scale and storms",
+"Big moments: a title, a reveal, a turning point"
+],
+"mots": [
+"cinematic",
+"impact",
+"hit",
+"trailer",
+"bass",
+"sub",
+"thunder",
+"big",
+"natural"
+],
+"duree": 3.813,
+"propre": 0.701,
+"depart_ms": 0.0
+},
+{
+"id": "cinematic-thunder-massive",
+"nom": "Cinematic thunderclap, massive",
+"categorie": "cinematic-hits",
+"fichier": "sounds/cinematic-hits/cinematic-thunder-massive.wav",
+"description": "A massive thunderclap overhead: a crack tearing into a long, deep roll.",
+"usages": [
+"A shock or a big turn in the story",
+"A dramatic warning or reveal",
+"Power, scale and storms",
+"The biggest moments: a climax or a final reveal"
+],
+"mots": [
+"cinematic",
+"impact",
+"hit",
+"trailer",
+"bass",
+"sub",
+"thunder",
+"massive",
+"natural"
+],
+"duree": 4.939,
+"propre": 0.524,
+"depart_ms": 0.0
+},
+{
+"id": "bass-808-long",
+"nom": "808-style bass, long",
+"categorie": "booms-and-bass",
+"fichier": "sounds/booms-and-bass/bass-808-long.wav",
+"description": "A long 808-style bass that slides down to F at the end.",
+"usages": [
+"A punchy accent on a beat or a cut",
+"Modern, energetic edits and social videos",
+"A title or a number hitting with bass"
+],
+"mots": [
+"bass",
+"sub",
+"low",
+"808",
+"drop",
+"long",
+"cinematic"
+],
+"duree": 2.554,
+"propre": 0.646,
+"depart_ms": 0.0
+},
+{
+"id": "bass-808-medium",
+"nom": "808-style bass, medium",
+"categorie": "booms-and-bass",
+"fichier": "sounds/booms-and-bass/bass-808-medium.wav",
+"description": "An 808-style bass that rings on: a tuned bass kick on C.",
+"usages": [
+"A punchy accent on a beat or a cut",
+"Modern, energetic edits and social videos",
+"A title or a number hitting with bass"
+],
+"mots": [
+"bass",
+"sub",
+"low",
+"808",
+"drop",
+"medium",
+"cinematic"
+],
+"duree": 1.469,
+"propre": 0.636,
+"depart_ms": 0.0
+},
+{
+"id": "bass-808-short",
+"nom": "808-style bass, short",
+"categorie": "booms-and-bass",
+"fichier": "sounds/booms-and-bass/bass-808-short.wav",
+"description": "A short, punchy 808-style bass: a tuned bass kick on C.",
+"usages": [
+"A punchy accent on a beat or a cut",
+"Modern, energetic edits and social videos",
+"A title or a number hitting with bass"
+],
+"mots": [
+"bass",
+"sub",
+"low",
+"808",
+"drop",
+"short",
+"cinematic"
+],
+"duree": 0.683,
+"propre": 0.75,
+"depart_ms": 0.0
+},
+{
+"id": "bass-rumble-long",
+"nom": "Rumble, long",
+"categorie": "booms-and-bass",
+"fichier": "sounds/booms-and-bass/bass-rumble-long.wav",
+"description": "A long, deep rumble: a quake building and settling.",
+"usages": [
+"Tension building under a scene",
+"Something huge approaching, or the ground shaking",
+"Under a dramatic reveal"
+],
+"mots": [
+"bass",
+"sub",
+"low",
+"rumble",
+"tension",
+"long",
+"cinematic"
+],
+"duree": 4.679,
+"propre": 0.563,
+"depart_ms": 130.0
+},
+{
+"id": "bass-rumble-medium",
+"nom": "Rumble, medium",
+"categorie": "booms-and-bass",
+"fichier": "sounds/booms-and-bass/bass-rumble-medium.wav",
+"description": "A low rumble of about three seconds: distant thunder, the ground shaking.",
+"usages": [
+"Tension building under a scene",
+"Something huge approaching, or the ground shaking",
+"Under a dramatic reveal"
+],
+"mots": [
+"bass",
+"sub",
+"low",
+"rumble",
+"tension",
+"medium",
+"cinematic"
+],
+"duree": 2.805,
+"propre": 0.132,
+"depart_ms": 25.0
+},
+{
+"id": "bass-rumble-short",
+"nom": "Rumble, short",
+"categorie": "booms-and-bass",
+"fichier": "sounds/booms-and-bass/bass-rumble-short.wav",
+"description": "A quick low rumble, rolling in and away.",
+"usages": [
+"Tension building under a scene",
+"Something huge approaching, or the ground shaking",
+"Under a dramatic reveal"
+],
+"mots": [
+"bass",
+"sub",
+"low",
+"rumble",
+"tension",
+"short",
+"cinematic"
+],
+"duree": 1.528,
+"propre": 0.016,
+"depart_ms": 10.0
+},
+{
+"id": "bass-sub-drop-long",
+"nom": "Sub drop, long",
+"categorie": "booms-and-bass",
+"fichier": "sounds/booms-and-bass/bass-sub-drop-long.wav",
+"description": "A long sub drop of about four seconds, sinking slowly away.",
+"usages": [
+"The moment after a build: a reveal, a logo or a big statement",
+"Scene changes and title cards with weight",
+"The bottom dropping out"
+],
+"mots": [
+"bass",
+"sub",
+"low",
+"sub drop",
+"drop",
+"long",
+"cinematic"
+],
+"duree": 3.909,
+"propre": 0.893,
+"depart_ms": 0.0
+},
+{
+"id": "bass-sub-drop-medium",
+"nom": "Sub drop, medium",
+"categorie": "booms-and-bass",
+"fichier": "sounds/booms-and-bass/bass-sub-drop-medium.wav",
+"description": "A sub drop of about two seconds: deep and falling, felt more than heard.",
+"usages": [
+"The moment after a build: a reveal, a logo or a big statement",
+"Scene changes and title cards with weight",
+"The bottom dropping out"
+],
+"mots": [
+"bass",
+"sub",
+"low",
+"sub drop",
+"drop",
+"medium",
+"cinematic"
+],
+"duree": 2.154,
+"propre": 0.712,
+"depart_ms": 0.0
+},
+{
+"id": "bass-sub-drop-short",
+"nom": "Sub drop, short",
+"categorie": "booms-and-bass",
+"fichier": "sounds/booms-and-bass/bass-sub-drop-short.wav",
+"description": "A short sub drop: a deep tone dropping away, about a second.",
+"usages": [
+"The moment after a build: a reveal, a logo or a big statement",
+"Scene changes and title cards with weight",
+"The bottom dropping out"
+],
+"mots": [
+"bass",
+"sub",
+"low",
+"sub drop",
+"drop",
+"short",
+"cinematic"
+],
+"duree": 1.175,
+"propre": 0.616,
+"depart_ms": 0.0
+},
+{
+"id": "boom-drop-medium",
+"nom": "Boom drop, medium",
+"categorie": "booms-and-bass",
+"fichier": "sounds/booms-and-bass/boom-drop-medium.wav",
+"description": "A deep drop: a boom sinking, with a low roll under it.",
+"usages": [
+"The reveal after a build (a riser or reverse whoosh into it)",
+"A bold opening or a section opener",
+"A dramatic pause: the bottom dropping out"
+],
+"mots": [
+"boom",
+"drop",
+"sub",
+"deep",
+"low",
+"reveal",
+"medium",
+"natural"
+],
+"duree": 3.441,
+"propre": 0.725,
+"depart_ms": 0.0
+},
+{
+"id": "boom-drop-soft",
+"nom": "Boom drop, soft",
+"categorie": "booms-and-bass",
+"fichier": "sounds/booms-and-bass/boom-drop-soft.wav",
+"description": "A soft boom that sinks away.",
+"usages": [
+"The reveal after a build (a riser or reverse whoosh into it)",
+"A bold opening or a section opener",
+"A dramatic pause: the bottom dropping out"
+],
+"mots": [
+"boom",
+"drop",
+"sub",
+"deep",
+"low",
+"reveal",
+"soft",
+"natural"
+],
+"duree": 2.905,
+"propre": 0.683,
+"depart_ms": 0.0
+},
+{
+"id": "boom-drop-strong",
+"nom": "Boom drop, strong",
+"categorie": "booms-and-bass",
+"fichier": "sounds/booms-and-bass/boom-drop-strong.wav",
+"description": "A huge, sinking drop with a rolling rumble: the biggest moment.",
+"usages": [
+"The reveal after a build (a riser or reverse whoosh into it)",
+"A bold opening or a section opener",
+"A dramatic pause: the bottom dropping out"
+],
+"mots": [
+"boom",
+"drop",
+"sub",
+"deep",
+"low",
+"reveal",
+"strong",
+"natural"
+],
+"duree": 4.293,
+"propre": 0.731,
+"depart_ms": 0.0
+},
+{
+"id": "boom-hit-medium",
+"nom": "Boom hit, medium",
+"categorie": "booms-and-bass",
+"fichier": "sounds/booms-and-bass/boom-hit-medium.wav",
+"description": "A deep, rounded boom with a warm hall.",
+"usages": [
+"A title card or logo landing with weight",
+"A big statement or a key number",
+"A scene change with impact"
+],
+"mots": [
+"boom",
+"hit",
+"sub",
+"deep",
+"low",
+"reveal",
+"medium",
+"natural"
+],
+"duree": 1.301,
+"propre": 0.741,
+"depart_ms": 0.0
+},
+{
+"id": "boom-hit-soft",
+"nom": "Boom hit, soft",
+"categorie": "booms-and-bass",
+"fichier": "sounds/booms-and-bass/boom-hit-soft.wav",
+"description": "A soft, deep boom: a big drum struck gently in a hall.",
+"usages": [
+"A title card or logo landing with weight",
+"A big statement or a key number",
+"A scene change with impact"
+],
+"mots": [
+"boom",
+"hit",
+"sub",
+"deep",
+"low",
+"reveal",
+"soft",
+"natural"
+],
+"duree": 1.02,
+"propre": 0.717,
+"depart_ms": 0.0
+},
+{
+"id": "boom-hit-strong",
+"nom": "Boom hit, strong",
+"categorie": "booms-and-bass",
+"fichier": "sounds/booms-and-bass/boom-hit-strong.wav",
+"description": "A big, deep boom that fills the room.",
+"usages": [
+"A title card or logo landing with weight",
+"A big statement or a key number",
+"A scene change with impact"
+],
+"mots": [
+"boom",
+"hit",
+"sub",
+"deep",
+"low",
+"reveal",
+"strong",
+"natural"
+],
+"duree": 1.693,
+"propre": 0.742,
+"depart_ms": 0.0
+},
+{
+"id": "pop-large-bubble",
+"nom": "Bubble pop, large",
+"categorie": "pops",
+"fichier": "sounds/pops/pop-large-bubble.wav",
+"description": "A deep, round bubble bloop.",
+"usages": [
+"Playful appear moments",
+"Chat bubbles and messages appearing",
+"Light, friendly reveals",
+"Big shapes and panels"
+],
+"mots": [
+"pop",
+"bubble",
+"large",
+"natural"
+],
+"duree": 0.208,
+"propre": 0.99,
+"depart_ms": 0.0
+},
+{
+"id": "pop-large-in",
+"nom": "Pop in, large",
+"categorie": "pops",
+"fichier": "sounds/pops/pop-large-in.wav",
+"description": "A full, round pop with a little puff of air.",
+"usages": [
+"Elements appearing or scaling up into view",
+"Icons, badges and stickers popping in",
+"Points on a chart appearing",
+"Big shapes and panels"
+],
+"mots": [
+"pop",
+"appear",
+"large",
+"natural"
+],
+"duree": 0.112,
+"propre": 0.742,
+"depart_ms": 0.0
+},
+{
+"id": "pop-large-out",
+"nom": "Pop out, large",
+"categorie": "pops",
+"fichier": "sounds/pops/pop-large-out.wav",
+"description": "A low, soft pop that sinks away.",
+"usages": [
+"Elements disappearing or scaling down",
+"Closing or dismissing something",
+"Removing an item from a list",
+"Big shapes and panels"
+],
+"mots": [
+"pop",
+"disappear",
+"large",
+"natural"
+],
+"duree": 0.11,
+"propre": 0.964,
+"depart_ms": 0.0
+},
+{
+"id": "pop-medium-bubble",
+"nom": "Bubble pop, medium",
+"categorie": "pops",
+"fichier": "sounds/pops/pop-medium-bubble.wav",
+"description": "A clean bubble plip with a small one after it.",
+"usages": [
+"Playful appear moments",
+"Chat bubbles and messages appearing",
+"Light, friendly reveals",
+"Cards, buttons and labels"
+],
+"mots": [
+"pop",
+"bubble",
+"medium",
+"natural"
+],
+"duree": 0.126,
+"propre": 0.973,
+"depart_ms": 0.0
+},
+{
+"id": "pop-medium-in",
+"nom": "Pop in, medium",
+"categorie": "pops",
+"fichier": "sounds/pops/pop-medium-in.wav",
+"description": "A round, friendly pop that lifts into place.",
+"usages": [
+"Elements appearing or scaling up into view",
+"Icons, badges and stickers popping in",
+"Points on a chart appearing",
+"Cards, buttons and labels"
+],
+"mots": [
+"pop",
+"appear",
+"medium",
+"natural"
+],
+"duree": 0.06,
+"propre": 0.993,
+"depart_ms": 0.0
+},
+{
+"id": "pop-medium-out",
+"nom": "Pop out, medium",
+"categorie": "pops",
+"fichier": "sounds/pops/pop-medium-out.wav",
+"description": "A soft pop that falls away as something disappears.",
+"usages": [
+"Elements disappearing or scaling down",
+"Closing or dismissing something",
+"Removing an item from a list",
+"Cards, buttons and labels"
+],
+"mots": [
+"pop",
+"disappear",
+"medium",
+"natural"
+],
+"duree": 0.069,
+"propre": 0.999,
+"depart_ms": 0.0
+},
+{
+"id": "pop-small-bubble",
+"nom": "Bubble pop, small",
+"categorie": "pops",
+"fichier": "sounds/pops/pop-small-bubble.wav",
+"description": "A tiny water-bubble blip, light and quick.",
+"usages": [
+"Playful appear moments",
+"Chat bubbles and messages appearing",
+"Light, friendly reveals",
+"Small elements: dots, icons, badges"
+],
+"mots": [
+"pop",
+"bubble",
+"small",
+"natural"
+],
+"duree": 0.081,
+"propre": 0.931,
+"depart_ms": 0.0
+},
+{
+"id": "pop-small-in",
+"nom": "Pop in, small",
+"categorie": "pops",
+"fichier": "sounds/pops/pop-small-in.wav",
+"description": "A tiny, bright pop that lifts as it appears.",
+"usages": [
+"Elements appearing or scaling up into view",
+"Icons, badges and stickers popping in",
+"Points on a chart appearing",
+"Small elements: dots, icons, badges"
+],
+"mots": [
+"pop",
+"appear",
+"small",
+"natural"
+],
+"duree": 0.04,
+"propre": 0.993,
+"depart_ms": 0.0
+},
+{
+"id": "pop-small-out",
+"nom": "Pop out, small",
+"categorie": "pops",
+"fichier": "sounds/pops/pop-small-out.wav",
+"description": "A tiny, soft pop that drops away.",
+"usages": [
+"Elements disappearing or scaling down",
+"Closing or dismissing something",
+"Removing an item from a list",
+"Small elements: dots, icons, badges"
+],
+"mots": [
+"pop",
+"disappear",
+"small",
+"natural"
+],
+"duree": 0.051,
+"propre": 0.999,
+"depart_ms": 0.0
+},
+{
+"id": "appear-burst",
+"nom": "Burst",
+"categorie": "appear-and-vanish",
+"fichier": "sounds/appear-and-vanish/appear-burst.wav",
+"description": "Something bursting apart: a pop, a thump and pieces scattering.",
+"usages": [
+"A bubble or shape bursting",
+"Breaking free, breaking through",
+"An explosion of ideas or confetti"
+],
+"mots": [
+"appear",
+"disappear",
+"reveal",
+"burst",
+"motion graphics",
+"natural"
+],
+"duree": 1.005,
+"propre": 0.464,
+"depart_ms": 0.0
+},
+{
+"id": "appear-dissolve",
+"nom": "Dissolve",
+"categorie": "appear-and-vanish",
+"fichier": "sounds/appear-and-vanish/appear-dissolve.wav",
+"description": "Something dissolving into fine particles that drift away.",
+"usages": [
+"An element dissolving or breaking into particles",
+"Problems or data fading away",
+"Soft exits"
+],
+"mots": [
+"appear",
+"disappear",
+"reveal",
+"dissolve",
+"motion graphics",
+"natural"
+],
+"duree": 1.15,
+"propre": 0.313,
+"depart_ms": 5.0
+},
+{
+"id": "appear-flip-quick",
+"nom": "Flip, quick",
+"categorie": "appear-and-vanish",
+"fichier": "sounds/appear-and-vanish/appear-flip-quick.wav",
+"description": "A card flipping over quickly, landing with a light tap.",
+"usages": [
+"A card flipping to reveal its back",
+"Tiles turning over",
+"Quick reveals"
+],
+"mots": [
+"appear",
+"disappear",
+"reveal",
+"flip quick",
+"motion graphics",
+"natural"
+],
+"duree": 0.178,
+"propre": 0.852,
+"depart_ms": 5.0
+},
+{
+"id": "appear-flip-slow",
+"nom": "Flip, slow",
+"categorie": "appear-and-vanish",
+"fichier": "sounds/appear-and-vanish/appear-flip-slow.wav",
+"description": "A panel turning over slowly, landing softly.",
+"usages": [
+"A big panel or page turning over",
+"Before and after reveals",
+"Considered reveals"
+],
+"mots": [
+"appear",
+"disappear",
+"reveal",
+"flip slow",
+"motion graphics",
+"natural"
+],
+"duree": 0.437,
+"propre": 0.92,
+"depart_ms": 20.0
+},
+{
+"id": "appear-materialise",
+"nom": "Materialise",
+"categorie": "appear-and-vanish",
+"fichier": "sounds/appear-and-vanish/appear-materialise.wav",
+"description": "Something materialising: particles gathering in and settling.",
+"usages": [
+"An element appearing out of particles",
+"A product or idea taking shape",
+"Soft, magical entrances"
+],
+"mots": [
+"appear",
+"disappear",
+"reveal",
+"materialise",
+"motion graphics",
+"natural"
+],
+"duree": 1.209,
+"propre": 0.53,
+"depart_ms": 60.0
+},
+{
+"id": "appear-poof",
+"nom": "Poof",
+"categorie": "appear-and-vanish",
+"fichier": "sounds/appear-and-vanish/appear-poof.wav",
+"description": "A poof: something vanishing in a puff of smoke, a few glints as it clears.",
+"usages": [
+"Something vanishing, magically",
+"An icon or problem disappearing",
+"A quick change of scene"
+],
+"mots": [
+"appear",
+"disappear",
+"reveal",
+"poof",
+"motion graphics",
+"natural"
+],
+"duree": 0.62,
+"propre": 0.994,
+"depart_ms": 0.0
+},
+{
+"id": "transform-deflate",
+"nom": "Deflate",
+"categorie": "shape-changes",
+"fichier": "sounds/shape-changes/transform-deflate.wav",
+"description": "Air going out of a balloon, its note falling, the neck fluttering.",
+"usages": [
+"A shape or balloon going flat",
+"Deflated hopes, a let-down",
+"Something losing air or value"
+],
+"mots": [
+"shape",
+"transform",
+"morph",
+"deflate",
+"motion graphics",
+"natural"
+],
+"duree": 0.891,
+"propre": 0.662,
+"depart_ms": 5.0
+},
+{
+"id": "transform-empty",
+"nom": "Empty",
+"categorie": "shape-changes",
+"fichier": "sounds/shape-changes/transform-empty.wav",
+"description": "Water draining away with a gurgle.",
+"usages": [
+"Something running out or draining",
+"Losing resources or time",
+"Emptying a container"
+],
+"mots": [
+"shape",
+"transform",
+"morph",
+"empty",
+"motion graphics",
+"natural"
+],
+"duree": 0.952,
+"propre": 0.544,
+"depart_ms": 20.0
+},
+{
+"id": "transform-fill",
+"nom": "Fill",
+"categorie": "shape-changes",
+"fichier": "sounds/shape-changes/transform-fill.wav",
+"description": "Water filling a glass, its note rising as it fills.",
+"usages": [
+"A container or bar filling up",
+"Progress, capacity, a goal filling",
+"Pouring a drink"
+],
+"mots": [
+"shape",
+"transform",
+"morph",
+"fill",
+"motion graphics",
+"natural"
+],
+"duree": 1.218,
+"propre": 0.691,
+"depart_ms": 15.0
+},
+{
+"id": "transform-grow",
+"nom": "Grow",
+"categorie": "shape-changes",
+"fichier": "sounds/shape-changes/transform-grow.wav",
+"description": "Something growing: a swell of air rising, with a stretching creak.",
+"usages": [
+"A shape, icon or chart growing",
+"Growth, progress, scaling up",
+"A plant or an idea growing"
+],
+"mots": [
+"shape",
+"transform",
+"morph",
+"grow",
+"motion graphics",
+"natural"
+],
+"duree": 0.693,
+"propre": 0.981,
+"depart_ms": 20.0
+},
+{
+"id": "transform-inflate",
+"nom": "Inflate",
+"categorie": "shape-changes",
+"fichier": "sounds/shape-changes/transform-inflate.wav",
+"description": "A balloon inflating: air rushing in, its note rising.",
+"usages": [
+"A shape or balloon growing",
+"Prices or numbers inflating",
+"Something pumping up"
+],
+"mots": [
+"shape",
+"transform",
+"morph",
+"inflate",
+"motion graphics",
+"natural"
+],
+"duree": 0.891,
+"propre": 0.803,
+"depart_ms": 5.0
+},
+{
+"id": "transform-morph",
+"nom": "Morph",
+"categorie": "shape-changes",
+"fichier": "sounds/shape-changes/transform-morph.wav",
+"description": "A soft, liquid morph: a shape reshaping itself.",
+"usages": [
+"A shape morphing into another",
+"Icons transforming",
+"Liquid, playful transitions"
+],
+"mots": [
+"shape",
+"transform",
+"morph",
+"motion graphics",
+"natural"
+],
+"duree": 0.803,
+"propre": 0.79,
+"depart_ms": 10.0
+},
+{
+"id": "transform-shrink",
+"nom": "Shrink",
+"categorie": "shape-changes",
+"fichier": "sounds/shape-changes/transform-shrink.wav",
+"description": "Something shrinking: air falling away, tucking in at the end.",
+"usages": [
+"A shape or icon shrinking away",
+"Reducing costs, size or effort",
+"Something tucking into a smaller space"
+],
+"mots": [
+"shape",
+"transform",
+"morph",
+"shrink",
+"motion graphics",
+"natural"
+],
+"duree": 0.604,
+"propre": 0.087,
+"depart_ms": 5.0
+},
+{
+"id": "transform-stretch",
+"nom": "Stretch",
+"categorie": "shape-changes",
+"fichier": "sounds/shape-changes/transform-stretch.wav",
+"description": "Rubber stretching, squeaking higher as it tightens.",
+"usages": [
+"A shape stretching or pulling",
+"Elastic, bouncy animation",
+"Stretching a budget or a resource"
+],
+"mots": [
+"shape",
+"transform",
+"morph",
+"stretch",
+"motion graphics",
+"natural"
+],
+"duree": 0.599,
+"propre": 0.958,
+"depart_ms": 5.0
+},
+{
+"id": "click-button-firm",
+"nom": "Button click, firm",
+"categorie": "interface",
+"fichier": "sounds/interface/click-button-firm.wav",
+"description": "A firm, bright button click with a little snap.",
+"usages": [
+"Pressing on-screen buttons",
+"Submitting a form",
+"Confirming a choice"
+],
+"mots": [
+"click",
+"button",
+"firm",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.02,
+"propre": 0.917,
+"depart_ms": 0.0
+},
+{
+"id": "click-button-medium",
+"nom": "Button click, medium",
+"categorie": "interface",
+"fichier": "sounds/interface/click-button-medium.wav",
+"description": "A clean, crisp button click.",
+"usages": [
+"Pressing on-screen buttons",
+"Submitting a form",
+"Confirming a choice"
+],
+"mots": [
+"click",
+"button",
+"medium",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.017,
+"propre": 0.668,
+"depart_ms": 0.0
+},
+{
+"id": "click-button-soft",
+"nom": "Button click, soft",
+"categorie": "interface",
+"fichier": "sounds/interface/click-button-soft.wav",
+"description": "A gentle, soft press of a small button.",
+"usages": [
+"Pressing on-screen buttons",
+"Submitting a form",
+"Confirming a choice"
+],
+"mots": [
+"click",
+"button",
+"soft",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.016,
+"propre": 0.482,
+"depart_ms": 0.0
+},
+{
+"id": "click-clap-firm",
+"nom": "Hand clap, firm",
+"categorie": "interface",
+"fichier": "sounds/interface/click-clap-firm.wav",
+"description": "A sharp, bright hand clap.",
+"usages": [
+"A moment of celebration or praise",
+"Marking a beat or a start (a clapper)",
+"Something done well"
+],
+"mots": [
+"click",
+"clap",
+"firm",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.149,
+"propre": 0.862,
+"depart_ms": 0.0
+},
+{
+"id": "click-clap-medium",
+"nom": "Hand clap, medium",
+"categorie": "interface",
+"fichier": "sounds/interface/click-clap-medium.wav",
+"description": "A single hand clap.",
+"usages": [
+"A moment of celebration or praise",
+"Marking a beat or a start (a clapper)",
+"Something done well"
+],
+"mots": [
+"click",
+"clap",
+"medium",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.166,
+"propre": 0.76,
+"depart_ms": 0.0
+},
+{
+"id": "click-clap-soft",
+"nom": "Hand clap, soft",
+"categorie": "interface",
+"fichier": "sounds/interface/click-clap-soft.wav",
+"description": "A soft, cupped hand clap.",
+"usages": [
+"A moment of celebration or praise",
+"Marking a beat or a start (a clapper)",
+"Something done well"
+],
+"mots": [
+"click",
+"clap",
+"soft",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.177,
+"propre": 0.975,
+"depart_ms": 0.0
+},
+{
+"id": "click-clip-firm",
+"nom": "Spring clip, firm",
+"categorie": "interface",
+"fichier": "sounds/interface/click-clip-firm.wav",
+"description": "A firm metal clip snapping shut with a ring.",
+"usages": [
+"Attaching a file or a document",
+"Pinning, clipping or fastening something",
+"Paperwork being put together"
+],
+"mots": [
+"click",
+"clip",
+"firm",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.056,
+"propre": 0.966,
+"depart_ms": 0.0
+},
+{
+"id": "click-clip-medium",
+"nom": "Spring clip, medium",
+"categorie": "interface",
+"fichier": "sounds/interface/click-clip-medium.wav",
+"description": "A spring clip snapping shut on paper.",
+"usages": [
+"Attaching a file or a document",
+"Pinning, clipping or fastening something",
+"Paperwork being put together"
+],
+"mots": [
+"click",
+"clip",
+"medium",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.049,
+"propre": 0.961,
+"depart_ms": 0.0
+},
+{
+"id": "click-clip-soft",
+"nom": "Spring clip, soft",
+"categorie": "interface",
+"fichier": "sounds/interface/click-clip-soft.wav",
+"description": "A small clip closing gently on paper.",
+"usages": [
+"Attaching a file or a document",
+"Pinning, clipping or fastening something",
+"Paperwork being put together"
+],
+"mots": [
+"click",
+"clip",
+"soft",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.046,
+"propre": 0.94,
+"depart_ms": 0.0
+},
+{
+"id": "click-hover-firm",
+"nom": "Hover tick, firm",
+"categorie": "interface",
+"fichier": "sounds/interface/click-hover-firm.wav",
+"description": "A small, crisp tick: a hover that wants to be noticed.",
+"usages": [
+"A cursor moving over buttons, links or menu items",
+"A highlight stepping through a list",
+"Scrolling past items, one tick each"
+],
+"mots": [
+"click",
+"hover",
+"firm",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.015,
+"propre": 0.446,
+"depart_ms": 0.0
+},
+{
+"id": "click-hover-medium",
+"nom": "Hover tick, medium",
+"categorie": "interface",
+"fichier": "sounds/interface/click-hover-medium.wav",
+"description": "A tiny, light tick for a hover or a highlight moving.",
+"usages": [
+"A cursor moving over buttons, links or menu items",
+"A highlight stepping through a list",
+"Scrolling past items, one tick each"
+],
+"mots": [
+"click",
+"hover",
+"medium",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.014,
+"propre": 0.478,
+"depart_ms": 0.0
+},
+{
+"id": "click-hover-soft",
+"nom": "Hover tick, soft",
+"categorie": "interface",
+"fichier": "sounds/interface/click-hover-soft.wav",
+"description": "The faintest tick: a cursor gliding over something.",
+"usages": [
+"A cursor moving over buttons, links or menu items",
+"A highlight stepping through a list",
+"Scrolling past items, one tick each"
+],
+"mots": [
+"click",
+"hover",
+"soft",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.014,
+"propre": 0.599,
+"depart_ms": 0.0
+},
+{
+"id": "click-latch-firm",
+"nom": "Push latch, firm",
+"categorie": "interface",
+"fichier": "sounds/interface/click-latch-firm.wav",
+"description": "A firm latch: a sharp, definite click with a metal tick.",
+"usages": [
+"A push button locking in: record, power, select",
+"A pen click: writing, signing, noting",
+"Something set and held"
+],
+"mots": [
+"click",
+"latch",
+"firm",
+"ui",
+"interface",
+"switch",
+"toggle",
+"natural"
+],
+"duree": 0.038,
+"propre": 0.97,
+"depart_ms": 0.0
+},
+{
+"id": "click-latch-medium",
+"nom": "Push latch, medium",
+"categorie": "interface",
+"fichier": "sounds/interface/click-latch-medium.wav",
+"description": "A push button catching: the spring, then a crisp click home.",
+"usages": [
+"A push button locking in: record, power, select",
+"A pen click: writing, signing, noting",
+"Something set and held"
+],
+"mots": [
+"click",
+"latch",
+"medium",
+"ui",
+"interface",
+"switch",
+"toggle",
+"natural"
+],
+"duree": 0.038,
+"propre": 0.943,
+"depart_ms": 0.0
+},
+{
+"id": "click-latch-soft",
+"nom": "Push latch, soft",
+"categorie": "interface",
+"fichier": "sounds/interface/click-latch-soft.wav",
+"description": "A soft push button latching, like a pen clicking.",
+"usages": [
+"A push button locking in: record, power, select",
+"A pen click: writing, signing, noting",
+"Something set and held"
+],
+"mots": [
+"click",
+"latch",
+"soft",
+"ui",
+"interface",
+"switch",
+"toggle",
+"natural"
+],
+"duree": 0.038,
+"propre": 0.966,
+"depart_ms": 0.0
+},
+{
+"id": "click-mouse-firm",
+"nom": "Mouse click, firm",
+"categorie": "interface",
+"fichier": "sounds/interface/click-mouse-firm.wav",
+"description": "A firm, crisp mouse click with a clear release.",
+"usages": [
+"Mouse clicks in software demos",
+"A cursor clicking a link or button",
+"Selecting text or an item"
+],
+"mots": [
+"click",
+"mouse",
+"firm",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.094,
+"propre": 0.989,
+"depart_ms": 0.0
+},
+{
+"id": "click-mouse-medium",
+"nom": "Mouse click, medium",
+"categorie": "interface",
+"fichier": "sounds/interface/click-mouse-medium.wav",
+"description": "A natural mouse click: the press and its release.",
+"usages": [
+"Mouse clicks in software demos",
+"A cursor clicking a link or button",
+"Selecting text or an item"
+],
+"mots": [
+"click",
+"mouse",
+"medium",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.092,
+"propre": 0.972,
+"depart_ms": 0.0
+},
+{
+"id": "click-mouse-soft",
+"nom": "Mouse click, soft",
+"categorie": "interface",
+"fichier": "sounds/interface/click-mouse-soft.wav",
+"description": "A quiet mouse click, down and up.",
+"usages": [
+"Mouse clicks in software demos",
+"A cursor clicking a link or button",
+"Selecting text or an item"
+],
+"mots": [
+"click",
+"mouse",
+"soft",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.099,
+"propre": 0.968,
+"depart_ms": 0.0
+},
+{
+"id": "click-rocker-firm",
+"nom": "Rocker switch, firm",
+"categorie": "interface",
+"fichier": "sounds/interface/click-rocker-firm.wav",
+"description": "A firm rocker switch: a solid, chunky clunk, like a power switch.",
+"usages": [
+"A power switch: on, off, start",
+"A physical switch on a device",
+"A firm, chunky change of state"
+],
+"mots": [
+"click",
+"rocker",
+"firm",
+"ui",
+"interface",
+"switch",
+"toggle",
+"natural"
+],
+"duree": 0.046,
+"propre": 0.905,
+"depart_ms": 0.0
+},
+{
+"id": "click-rocker-medium",
+"nom": "Rocker switch, medium",
+"categorie": "interface",
+"fichier": "sounds/interface/click-rocker-medium.wav",
+"description": "A rocker switch: it tips over and lands with a chunky clunk.",
+"usages": [
+"A power switch: on, off, start",
+"A physical switch on a device",
+"A firm, chunky change of state"
+],
+"mots": [
+"click",
+"rocker",
+"medium",
+"ui",
+"interface",
+"switch",
+"toggle",
+"natural"
+],
+"duree": 0.045,
+"propre": 0.887,
+"depart_ms": 0.0
+},
+{
+"id": "click-rocker-soft",
+"nom": "Rocker switch, soft",
+"categorie": "interface",
+"fichier": "sounds/interface/click-rocker-soft.wav",
+"description": "A soft rocker switch: a tip and a gentle clunk.",
+"usages": [
+"A power switch: on, off, start",
+"A physical switch on a device",
+"A firm, chunky change of state"
+],
+"mots": [
+"click",
+"rocker",
+"soft",
+"ui",
+"interface",
+"switch",
+"toggle",
+"natural"
+],
+"duree": 0.04,
+"propre": 0.919,
+"depart_ms": 0.0
+},
+{
+"id": "click-snap-firm",
+"nom": "Finger snap, firm",
+"categorie": "interface",
+"fichier": "sounds/interface/click-snap-firm.wav",
+"description": "A sharp, bright finger snap.",
+"usages": [
+"Just like that: a change done in an instant",
+"A transition on a snap of the fingers",
+"An idea, a trick, a magic moment"
+],
+"mots": [
+"click",
+"snap",
+"firm",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.125,
+"propre": 0.864,
+"depart_ms": 0.0
+},
+{
+"id": "click-snap-medium",
+"nom": "Finger snap, medium",
+"categorie": "interface",
+"fichier": "sounds/interface/click-snap-medium.wav",
+"description": "A clean finger snap.",
+"usages": [
+"Just like that: a change done in an instant",
+"A transition on a snap of the fingers",
+"An idea, a trick, a magic moment"
+],
+"mots": [
+"click",
+"snap",
+"medium",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.128,
+"propre": 0.973,
+"depart_ms": 0.0
+},
+{
+"id": "click-snap-soft",
+"nom": "Finger snap, soft",
+"categorie": "interface",
+"fichier": "sounds/interface/click-snap-soft.wav",
+"description": "A soft finger snap.",
+"usages": [
+"Just like that: a change done in an instant",
+"A transition on a snap of the fingers",
+"An idea, a trick, a magic moment"
+],
+"mots": [
+"click",
+"snap",
+"soft",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.148,
+"propre": 0.987,
+"depart_ms": 0.0
+},
+{
+"id": "click-tap-firm",
+"nom": "Tap, firm",
+"categorie": "interface",
+"fichier": "sounds/interface/click-tap-firm.wav",
+"description": "A firm, definite tap with a crisp tick.",
+"usages": [
+"Touchscreen taps in app demos",
+"A finger tapping a card or tile",
+"Selecting an item on a phone screen"
+],
+"mots": [
+"click",
+"tap",
+"firm",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.024,
+"propre": 0.972,
+"depart_ms": 0.0
+},
+{
+"id": "click-tap-medium",
+"nom": "Tap, medium",
+"categorie": "interface",
+"fichier": "sounds/interface/click-tap-medium.wav",
+"description": "A clear tap on a screen, with a faint glassy tick.",
+"usages": [
+"Touchscreen taps in app demos",
+"A finger tapping a card or tile",
+"Selecting an item on a phone screen"
+],
+"mots": [
+"click",
+"tap",
+"medium",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.022,
+"propre": 0.958,
+"depart_ms": 0.0
+},
+{
+"id": "click-tap-soft",
+"nom": "Tap, soft",
+"categorie": "interface",
+"fichier": "sounds/interface/click-tap-soft.wav",
+"description": "A soft fingertip tap on glass.",
+"usages": [
+"Touchscreen taps in app demos",
+"A finger tapping a card or tile",
+"Selecting an item on a phone screen"
+],
+"mots": [
+"click",
+"tap",
+"soft",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.016,
+"propre": 0.317,
+"depart_ms": 0.0
+},
+{
+"id": "click-toggle-firm",
+"nom": "Toggle switch, firm",
+"categorie": "interface",
+"fichier": "sounds/interface/click-toggle-firm.wav",
+"description": "A firm, definite switch: a crisp tick and snap.",
+"usages": [
+"Switching a setting on or off",
+"Checkboxes and switches",
+"Changing a mode"
+],
+"mots": [
+"click",
+"toggle",
+"firm",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.044,
+"propre": 0.957,
+"depart_ms": 0.0
+},
+{
+"id": "click-toggle-medium",
+"nom": "Toggle switch, medium",
+"categorie": "interface",
+"fichier": "sounds/interface/click-toggle-medium.wav",
+"description": "A neat toggle: tick, then a clear snap into place.",
+"usages": [
+"Switching a setting on or off",
+"Checkboxes and switches",
+"Changing a mode"
+],
+"mots": [
+"click",
+"toggle",
+"medium",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.042,
+"propre": 0.866,
+"depart_ms": 0.0
+},
+{
+"id": "click-toggle-off-firm",
+"nom": "Toggle off, firm",
+"categorie": "interface",
+"fichier": "sounds/interface/click-toggle-off-firm.wav",
+"description": "A firm switch off: a crisp tick and a low, solid snap.",
+"usages": [
+"Turning a setting or feature off",
+"A switch or checkbox going inactive",
+"Disabling, muting, stopping"
+],
+"mots": [
+"click",
+"toggle off",
+"firm",
+"ui",
+"interface",
+"switch",
+"toggle",
+"natural"
+],
+"duree": 0.054,
+"propre": 0.834,
+"depart_ms": 0.0
+},
+{
+"id": "click-toggle-off-medium",
+"nom": "Toggle off, medium",
+"categorie": "interface",
+"fichier": "sounds/interface/click-toggle-off-medium.wav",
+"description": "A switch flipping off: tick, then a lower, duller snap.",
+"usages": [
+"Turning a setting or feature off",
+"A switch or checkbox going inactive",
+"Disabling, muting, stopping"
+],
+"mots": [
+"click",
+"toggle off",
+"medium",
+"ui",
+"interface",
+"switch",
+"toggle",
+"natural"
+],
+"duree": 0.051,
+"propre": 0.904,
+"depart_ms": 0.0
+},
+{
+"id": "click-toggle-off-soft",
+"nom": "Toggle off, soft",
+"categorie": "interface",
+"fichier": "sounds/interface/click-toggle-off-soft.wav",
+"description": "A soft switch flipping off: a tick falling into a dull snap.",
+"usages": [
+"Turning a setting or feature off",
+"A switch or checkbox going inactive",
+"Disabling, muting, stopping"
+],
+"mots": [
+"click",
+"toggle off",
+"soft",
+"ui",
+"interface",
+"switch",
+"toggle",
+"natural"
+],
+"duree": 0.052,
+"propre": 0.933,
+"depart_ms": 0.0
+},
+{
+"id": "click-toggle-on-firm",
+"nom": "Toggle on, firm",
+"categorie": "interface",
+"fichier": "sounds/interface/click-toggle-on-firm.wav",
+"description": "A firm switch on: a crisp tick and a bright, definite snap.",
+"usages": [
+"Turning a setting or feature on",
+"A switch or checkbox becoming active",
+"Enabling, unlocking, starting"
+],
+"mots": [
+"click",
+"toggle on",
+"firm",
+"ui",
+"interface",
+"switch",
+"toggle",
+"natural"
+],
+"duree": 0.038,
+"propre": 0.893,
+"depart_ms": 0.0
+},
+{
+"id": "click-toggle-on-medium",
+"nom": "Toggle on, medium",
+"categorie": "interface",
+"fichier": "sounds/interface/click-toggle-on-medium.wav",
+"description": "A switch flipping on: tick, then a bright snap above it.",
+"usages": [
+"Turning a setting or feature on",
+"A switch or checkbox becoming active",
+"Enabling, unlocking, starting"
+],
+"mots": [
+"click",
+"toggle on",
+"medium",
+"ui",
+"interface",
+"switch",
+"toggle",
+"natural"
+],
+"duree": 0.034,
+"propre": 0.954,
+"depart_ms": 0.0
+},
+{
+"id": "click-toggle-on-soft",
+"nom": "Toggle on, soft",
+"categorie": "interface",
+"fichier": "sounds/interface/click-toggle-on-soft.wav",
+"description": "A soft switch flipping on: a light tick rising into a snap.",
+"usages": [
+"Turning a setting or feature on",
+"A switch or checkbox becoming active",
+"Enabling, unlocking, starting"
+],
+"mots": [
+"click",
+"toggle on",
+"soft",
+"ui",
+"interface",
+"switch",
+"toggle",
+"natural"
+],
+"duree": 0.038,
+"propre": 0.921,
+"depart_ms": 0.0
+},
+{
+"id": "click-toggle-soft",
+"nom": "Toggle switch, soft",
+"categorie": "interface",
+"fichier": "sounds/interface/click-toggle-soft.wav",
+"description": "A soft switch flip: a light tick, then a gentle snap.",
+"usages": [
+"Switching a setting on or off",
+"Checkboxes and switches",
+"Changing a mode"
+],
+"mots": [
+"click",
+"toggle",
+"soft",
+"ui",
+"interface",
+"natural"
+],
+"duree": 0.046,
+"propre": 0.952,
+"depart_ms": 0.0
+},
+{
+"id": "keyboard-letter-firm",
+"nom": "Letter key, firm",
+"categorie": "keyboard",
+"fichier": "sounds/keyboard/keyboard-letter-firm.wav",
+"description": "A firm, crisp keypress.",
+"usages": [
+"One character appearing",
+"A keyboard shortcut being pressed",
+"Building your own typing to match on-screen text"
+],
+"mots": [
+"keyboard",
+"typing",
+"key",
+"letter",
+"firm",
+"natural"
+],
+"duree": 0.081,
+"propre": 0.95,
+"depart_ms": 0.0
+},
+{
+"id": "keyboard-letter-medium",
+"nom": "Letter key, medium",
+"categorie": "keyboard",
+"fichier": "sounds/keyboard/keyboard-letter-medium.wav",
+"description": "A natural keypress: the key going down and coming back up.",
+"usages": [
+"One character appearing",
+"A keyboard shortcut being pressed",
+"Building your own typing to match on-screen text"
+],
+"mots": [
+"keyboard",
+"typing",
+"key",
+"letter",
+"medium",
+"natural"
+],
+"duree": 0.083,
+"propre": 0.885,
+"depart_ms": 0.0
+},
+{
+"id": "keyboard-letter-soft",
+"nom": "Letter key, soft",
+"categorie": "keyboard",
+"fichier": "sounds/keyboard/keyboard-letter-soft.wav",
+"description": "A soft keypress and its quiet release.",
+"usages": [
+"One character appearing",
+"A keyboard shortcut being pressed",
+"Building your own typing to match on-screen text"
+],
+"mots": [
+"keyboard",
+"typing",
+"key",
+"letter",
+"soft",
+"natural"
+],
+"duree": 0.089,
+"propre": 0.921,
+"depart_ms": 0.0
+},
+{
+"id": "keyboard-return-firm",
+"nom": "Return key, firm",
+"categorie": "keyboard",
+"fichier": "sounds/keyboard/keyboard-return-firm.wav",
+"description": "A firm, decisive Return: send, submit, done.",
+"usages": [
+"Pressing Enter to send, submit or search",
+"The end of a typed line",
+"A decisive keyboard moment"
+],
+"mots": [
+"keyboard",
+"typing",
+"key",
+"return",
+"firm",
+"natural"
+],
+"duree": 0.09,
+"propre": 0.957,
+"depart_ms": 0.0
+},
+{
+"id": "keyboard-return-medium",
+"nom": "Return key, medium",
+"categorie": "keyboard",
+"fichier": "sounds/keyboard/keyboard-return-medium.wav",
+"description": "A Return key press: a fuller knock with a hint of rattle.",
+"usages": [
+"Pressing Enter to send, submit or search",
+"The end of a typed line",
+"A decisive keyboard moment"
+],
+"mots": [
+"keyboard",
+"typing",
+"key",
+"return",
+"medium",
+"natural"
+],
+"duree": 0.1,
+"propre": 0.967,
+"depart_ms": 0.0
+},
+{
+"id": "keyboard-return-soft",
+"nom": "Return key, soft",
+"categorie": "keyboard",
+"fichier": "sounds/keyboard/keyboard-return-soft.wav",
+"description": "A soft press of the Return key, a little fuller than a letter.",
+"usages": [
+"Pressing Enter to send, submit or search",
+"The end of a typed line",
+"A decisive keyboard moment"
+],
+"mots": [
+"keyboard",
+"typing",
+"key",
+"return",
+"soft",
+"natural"
+],
+"duree": 0.106,
+"propre": 0.955,
+"depart_ms": 0.0
+},
+{
+"id": "keyboard-space-firm",
+"nom": "Space bar, firm",
+"categorie": "keyboard",
+"fichier": "sounds/keyboard/keyboard-space-firm.wav",
+"description": "A firm space bar: a deeper knock and a clear release.",
+"usages": [
+"A word finishing in a typing animation",
+"The gap between typed words",
+"Single key moments with weight"
+],
+"mots": [
+"keyboard",
+"typing",
+"key",
+"space",
+"firm",
+"natural"
+],
+"duree": 0.116,
+"propre": 0.934,
+"depart_ms": 0.0
+},
+{
+"id": "keyboard-space-medium",
+"nom": "Space bar, medium",
+"categorie": "keyboard",
+"fichier": "sounds/keyboard/keyboard-space-medium.wav",
+"description": "A space bar press with a hint of stabiliser rattle.",
+"usages": [
+"A word finishing in a typing animation",
+"The gap between typed words",
+"Single key moments with weight"
+],
+"mots": [
+"keyboard",
+"typing",
+"key",
+"space",
+"medium",
+"natural"
+],
+"duree": 0.103,
+"propre": 0.951,
+"depart_ms": 0.0
+},
+{
+"id": "keyboard-space-soft",
+"nom": "Space bar, soft",
+"categorie": "keyboard",
+"fichier": "sounds/keyboard/keyboard-space-soft.wav",
+"description": "A soft space bar press, a little lower and wider than a key.",
+"usages": [
+"A word finishing in a typing animation",
+"The gap between typed words",
+"Single key moments with weight"
+],
+"mots": [
+"keyboard",
+"typing",
+"key",
+"space",
+"soft",
+"natural"
+],
+"duree": 0.116,
+"propre": 0.949,
+"depart_ms": 0.0
+},
+{
+"id": "keyboard-typing-quick-long",
+"nom": "Typing, quick, long",
+"categorie": "keyboard",
+"fichier": "sounds/keyboard/keyboard-typing-quick-long.wav",
+"description": "Quick typing for a full line of text.",
+"usages": [
+"Text being typed into a field or document",
+"Typing that lasts about 3.1 seconds",
+"Fast, confident typing: search boxes, chat"
+],
+"mots": [
+"keyboard",
+"typing",
+"key",
+"quick",
+"long",
+"natural"
+],
+"duree": 3.152,
+"propre": 0.84,
+"depart_ms": 0.0
+},
+{
+"id": "keyboard-typing-quick-medium",
+"nom": "Typing, quick, medium",
+"categorie": "keyboard",
+"fichier": "sounds/keyboard/keyboard-typing-quick-medium.wav",
+"description": "Quick, fluent typing, about a short phrase.",
+"usages": [
+"Text being typed into a field or document",
+"Typing that lasts about 1.6 seconds",
+"Fast, confident typing: search boxes, chat"
+],
+"mots": [
+"keyboard",
+"typing",
+"key",
+"quick",
+"medium",
+"natural"
+],
+"duree": 1.656,
+"propre": 0.843,
+"depart_ms": 0.0
+},
+{
+"id": "keyboard-typing-quick-short",
+"nom": "Typing, quick, short",
+"categorie": "keyboard",
+"fichier": "sounds/keyboard/keyboard-typing-quick-short.wav",
+"description": "A quick burst of typing: a word or two.",
+"usages": [
+"Text being typed into a field or document",
+"Typing that lasts about 0.75 seconds",
+"Fast, confident typing: search boxes, chat"
+],
+"mots": [
+"keyboard",
+"typing",
+"key",
+"quick",
+"short",
+"natural"
+],
+"duree": 0.73,
+"propre": 0.916,
+"depart_ms": 0.0
+},
+{
+"id": "keyboard-typing-steady-long",
+"nom": "Typing, steady, long",
+"categorie": "keyboard",
+"fichier": "sounds/keyboard/keyboard-typing-steady-long.wav",
+"description": "Steady typing for a full line of text.",
+"usages": [
+"Text being typed into a field or document",
+"Typing that lasts about 3.1 seconds",
+"Calm, deliberate typing: forms, documents"
+],
+"mots": [
+"keyboard",
+"typing",
+"key",
+"steady",
+"long",
+"natural"
+],
+"duree": 3.076,
+"propre": 0.838,
+"depart_ms": 0.0
+},
+{
+"id": "keyboard-typing-steady-medium",
+"nom": "Typing, steady, medium",
+"categorie": "keyboard",
+"fichier": "sounds/keyboard/keyboard-typing-steady-medium.wav",
+"description": "Steady typing, about a short phrase.",
+"usages": [
+"Text being typed into a field or document",
+"Typing that lasts about 1.6 seconds",
+"Calm, deliberate typing: forms, documents"
+],
+"mots": [
+"keyboard",
+"typing",
+"key",
+"steady",
+"medium",
+"natural"
+],
+"duree": 1.532,
+"propre": 0.906,
+"depart_ms": 0.0
+},
+{
+"id": "keyboard-typing-steady-short",
+"nom": "Typing, steady, short",
+"categorie": "keyboard",
+"fichier": "sounds/keyboard/keyboard-typing-steady-short.wav",
+"description": "A short burst of steady typing: a word or two.",
+"usages": [
+"Text being typed into a field or document",
+"Typing that lasts about 0.75 seconds",
+"Calm, deliberate typing: forms, documents"
+],
+"mots": [
+"keyboard",
+"typing",
+"key",
+"steady",
+"short",
+"natural"
+],
+"duree": 0.788,
+"propre": 0.855,
+"depart_ms": 0.0
+},
+{
+"id": "writing-chalk-draw",
+"nom": "Chalk drawing",
+"categorie": "writing-and-drawing",
+"fichier": "sounds/writing-and-drawing/writing-chalk-draw.wav",
+"description": "Chalk on a blackboard, drawing a few long strokes.",
+"usages": [
+"Lines, arrows, shapes and diagrams being drawn",
+"Whiteboard animations",
+"Sketching an idea"
+],
+"mots": [
+"writing",
+"drawing",
+"chalk",
+"draw",
+"handwriting",
+"whiteboard",
+"natural"
+],
+"duree": 1.008,
+"propre": 0.859,
+"depart_ms": 0.0
+},
+{
+"id": "writing-chalk-tick",
+"nom": "Chalk tick",
+"categorie": "writing-and-drawing",
+"fichier": "sounds/writing-and-drawing/writing-chalk-tick.wav",
+"description": "Chalk on a blackboard, ticking a box.",
+"usages": [
+"A checkbox being ticked",
+"A to-do list done",
+"Approving something"
+],
+"mots": [
+"writing",
+"drawing",
+"chalk",
+"tick",
+"handwriting",
+"whiteboard",
+"natural"
+],
+"duree": 0.238,
+"propre": 0.534,
+"depart_ms": 0.0
+},
+{
+"id": "writing-chalk-write",
+"nom": "Chalk writing",
+"categorie": "writing-and-drawing",
+"fichier": "sounds/writing-and-drawing/writing-chalk-write.wav",
+"description": "Chalk on a blackboard, writing a word or two.",
+"usages": [
+"Handwritten words appearing",
+"Whiteboard and hand-drawn explainers",
+"Notes, signatures and labels being written"
+],
+"mots": [
+"writing",
+"drawing",
+"chalk",
+"write",
+"handwriting",
+"whiteboard",
+"natural"
+],
+"duree": 1.372,
+"propre": 0.639,
+"depart_ms": 0.0
+},
+{
+"id": "writing-eraser",
+"nom": "Eraser",
+"categorie": "writing-and-drawing",
+"fichier": "sounds/writing-and-drawing/writing-eraser.wav",
+"description": "A rubber eraser rubbing out pencil on paper.",
+"usages": [
+"Mistakes being rubbed out",
+"Changing a plan or a sketch"
+],
+"mots": [
+"writing",
+"drawing",
+"eraser",
+"handwriting",
+"natural"
+],
+"duree": 0.764,
+"propre": 0.679,
+"depart_ms": 5.0
+},
+{
+"id": "writing-highlighter",
+"nom": "Highlighter",
+"categorie": "writing-and-drawing",
+"fichier": "sounds/writing-and-drawing/writing-highlighter.wav",
+"description": "A highlighter swept across a line of text.",
+"usages": [
+"Highlighting a key line or number",
+"Marking what matters"
+],
+"mots": [
+"writing",
+"drawing",
+"highlighter",
+"handwriting",
+"natural"
+],
+"duree": 0.381,
+"propre": 0.904,
+"depart_ms": 0.0
+},
+{
+"id": "writing-marker-draw",
+"nom": "Whiteboard marker drawing",
+"categorie": "writing-and-drawing",
+"fichier": "sounds/writing-and-drawing/writing-marker-draw.wav",
+"description": "A marker on a whiteboard, drawing a few long strokes.",
+"usages": [
+"Lines, arrows, shapes and diagrams being drawn",
+"Whiteboard animations",
+"Sketching an idea"
+],
+"mots": [
+"writing",
+"drawing",
+"marker",
+"draw",
+"handwriting",
+"whiteboard",
+"natural"
+],
+"duree": 1.063,
+"propre": 0.97,
+"depart_ms": 0.0
+},
+{
+"id": "writing-marker-tick",
+"nom": "Whiteboard marker tick",
+"categorie": "writing-and-drawing",
+"fichier": "sounds/writing-and-drawing/writing-marker-tick.wav",
+"description": "A marker on a whiteboard, ticking a box.",
+"usages": [
+"A checkbox being ticked",
+"A to-do list done",
+"Approving something"
+],
+"mots": [
+"writing",
+"drawing",
+"marker",
+"tick",
+"handwriting",
+"whiteboard",
+"natural"
+],
+"duree": 0.243,
+"propre": 0.85,
+"depart_ms": 0.0
+},
+{
+"id": "writing-marker-write",
+"nom": "Whiteboard marker writing",
+"categorie": "writing-and-drawing",
+"fichier": "sounds/writing-and-drawing/writing-marker-write.wav",
+"description": "A marker on a whiteboard, writing a word or two.",
+"usages": [
+"Handwritten words appearing",
+"Whiteboard and hand-drawn explainers",
+"Notes, signatures and labels being written"
+],
+"mots": [
+"writing",
+"drawing",
+"marker",
+"write",
+"handwriting",
+"whiteboard",
+"natural"
+],
+"duree": 1.341,
+"propre": 0.948,
+"depart_ms": 0.0
+},
+{
+"id": "writing-pen-draw",
+"nom": "Pen drawing",
+"categorie": "writing-and-drawing",
+"fichier": "sounds/writing-and-drawing/writing-pen-draw.wav",
+"description": "A pen on paper, drawing a few long strokes.",
+"usages": [
+"Lines, arrows, shapes and diagrams being drawn",
+"Whiteboard animations",
+"Sketching an idea"
+],
+"mots": [
+"writing",
+"drawing",
+"pen",
+"draw",
+"handwriting",
+"natural"
+],
+"duree": 1.269,
+"propre": 0.549,
+"depart_ms": 0.0
+},
+{
+"id": "writing-pen-tick",
+"nom": "Pen tick",
+"categorie": "writing-and-drawing",
+"fichier": "sounds/writing-and-drawing/writing-pen-tick.wav",
+"description": "A pen on paper, ticking a box.",
+"usages": [
+"A checkbox being ticked",
+"A to-do list done",
+"Approving something"
+],
+"mots": [
+"writing",
+"drawing",
+"pen",
+"tick",
+"handwriting",
+"natural"
+],
+"duree": 0.242,
+"propre": 0.577,
+"depart_ms": 0.0
+},
+{
+"id": "writing-pen-write",
+"nom": "Pen writing",
+"categorie": "writing-and-drawing",
+"fichier": "sounds/writing-and-drawing/writing-pen-write.wav",
+"description": "A pen on paper, writing a word or two.",
+"usages": [
+"Handwritten words appearing",
+"Whiteboard and hand-drawn explainers",
+"Notes, signatures and labels being written"
+],
+"mots": [
+"writing",
+"drawing",
+"pen",
+"write",
+"handwriting",
+"natural"
+],
+"duree": 1.328,
+"propre": 0.792,
+"depart_ms": 0.0
+},
+{
+"id": "writing-pencil-draw",
+"nom": "Pencil drawing",
+"categorie": "writing-and-drawing",
+"fichier": "sounds/writing-and-drawing/writing-pencil-draw.wav",
+"description": "A pencil on paper, drawing a few long strokes.",
+"usages": [
+"Lines, arrows, shapes and diagrams being drawn",
+"Whiteboard animations",
+"Sketching an idea"
+],
+"mots": [
+"writing",
+"drawing",
+"pencil",
+"draw",
+"handwriting",
+"natural"
+],
+"duree": 1.448,
+"propre": 0.9,
+"depart_ms": 0.0
+},
+{
+"id": "writing-pencil-tick",
+"nom": "Pencil tick",
+"categorie": "writing-and-drawing",
+"fichier": "sounds/writing-and-drawing/writing-pencil-tick.wav",
+"description": "A pencil on paper, ticking a box.",
+"usages": [
+"A checkbox being ticked",
+"A to-do list done",
+"Approving something"
+],
+"mots": [
+"writing",
+"drawing",
+"pencil",
+"tick",
+"handwriting",
+"natural"
+],
+"duree": 0.242,
+"propre": 0.619,
+"depart_ms": 0.0
+},
+{
+"id": "writing-pencil-write",
+"nom": "Pencil writing",
+"categorie": "writing-and-drawing",
+"fichier": "sounds/writing-and-drawing/writing-pencil-write.wav",
+"description": "A pencil on paper, writing a word or two.",
+"usages": [
+"Handwritten words appearing",
+"Whiteboard and hand-drawn explainers",
+"Notes, signatures and labels being written"
+],
+"mots": [
+"writing",
+"drawing",
+"pencil",
+"write",
+"handwriting",
+"natural"
+],
+"duree": 1.191,
+"propre": 0.925,
+"depart_ms": 0.0
+},
+{
+"id": "writing-scribble",
+"nom": "Scribble",
+"categorie": "writing-and-drawing",
+"fichier": "sounds/writing-and-drawing/writing-scribble.wav",
+"description": "A quick, busy pencil scribble.",
+"usages": [
+"Scribbling out a mistake",
+"Busy brainstorming"
+],
+"mots": [
+"writing",
+"drawing",
+"scribble",
+"handwriting",
+"natural"
+],
+"duree": 0.997,
+"propre": 0.53,
+"depart_ms": 0.0
+},
+{
+"id": "writing-wipe",
+"nom": "Whiteboard wipe",
+"categorie": "writing-and-drawing",
+"fichier": "sounds/writing-and-drawing/writing-wipe.wav",
+"description": "A whiteboard eraser wiping the board clean.",
+"usages": [
+"Clearing a whiteboard between scenes",
+"A fresh start"
+],
+"mots": [
+"writing",
+"drawing",
+"wipe",
+"handwriting",
+"whiteboard",
+"natural"
+],
+"duree": 0.736,
+"propre": 0.931,
+"depart_ms": 5.0
+},
+{
+"id": "phone-keypad",
+"nom": "Keypad tones",
+"categorie": "phone",
+"fichier": "sounds/phone/phone-keypad.wav",
+"description": "Six keys dialled, each with its keypad tone.",
+"usages": [
+"Dialling a number",
+"Calling support or sales",
+"Entering a code"
+],
+"mots": [
+"phone",
+"mobile",
+"call",
+"keypad",
+"dial",
+"digital"
+],
+"duree": 1.116,
+"propre": 0.994,
+"depart_ms": 0.0
+},
+{
+"id": "phone-ring-classic",
+"nom": "Classic phone ring",
+"categorie": "phone",
+"fichier": "sounds/phone/phone-ring-classic.wav",
+"description": "A classic telephone ring: bells rattling, twice.",
+"usages": [
+"A call in a classic or retro scene",
+"Phones ringing off the hook: demand",
+"Old ways of doing things"
+],
+"mots": [
+"phone",
+"mobile",
+"call",
+"ring classic",
+"natural"
+],
+"duree": 2.906,
+"propre": 1.0,
+"depart_ms": 0.0
+},
+{
+"id": "phone-ring-modern",
+"nom": "Ringtone",
+"categorie": "phone",
+"fichier": "sounds/phone/phone-ring-modern.wav",
+"description": "A modern ringtone: a short kalimba figure, played twice.",
+"usages": [
+"An incoming call on a smartphone",
+"Customers calling, sales and support",
+"Answering, connecting"
+],
+"mots": [
+"phone",
+"mobile",
+"call",
+"ring modern",
+"natural"
+],
+"duree": 2.079,
+"propre": 1.0,
+"depart_ms": 0.0
+},
+{
+"id": "phone-vibrate-hand",
+"nom": "Phone vibrating in the hand",
+"categorie": "phone",
+"fichier": "sounds/phone/phone-vibrate-hand.wav",
+"description": "A phone buzzing once in the hand.",
+"usages": [
+"A quick alert on a phone in hand",
+"Haptic feedback in an app demo",
+"A reminder"
+],
+"mots": [
+"phone",
+"mobile",
+"call",
+"vibrate hand",
+"vibration",
+"buzz",
+"natural"
+],
+"duree": 0.344,
+"propre": 0.998,
+"depart_ms": 5.0
+},
+{
+"id": "phone-vibrate-table",
+"nom": "Phone vibrating on a table",
+"categorie": "phone",
+"fichier": "sounds/phone/phone-vibrate-table.wav",
+"description": "A phone vibrating on a table, twice: a buzzing rattle.",
+"usages": [
+"A message or call arriving on a phone",
+"Notifications piling up",
+"A phone on a desk in a scene"
+],
+"mots": [
+"phone",
+"mobile",
+"call",
+"vibrate table",
+"vibration",
+"buzz",
+"natural"
+],
+"duree": 1.116,
+"propre": 0.211,
+"depart_ms": 0.0
+},
+{
+"id": "mechanical-latch-heavy",
+"nom": "Latch, heavy",
+"categorie": "mechanical",
+"fichier": "sounds/mechanical/mechanical-latch-heavy.wav",
+"description": "A door latch catching: a slide and a solid click home.",
+"usages": [
+"A door, lid or panel closing",
+"Something clicking securely into place",
+"Locking a card or module in"
+],
+"mots": [
+"mechanical",
+"latch",
+"heavy",
+"physical",
+"natural"
+],
+"duree": 0.191,
+"propre": 0.96,
+"depart_ms": 5.0
+},
+{
+"id": "mechanical-latch-light",
+"nom": "Latch, light",
+"categorie": "mechanical",
+"fichier": "sounds/mechanical/mechanical-latch-light.wav",
+"description": "A small latch clicking shut, like a cabinet door.",
+"usages": [
+"A door, lid or panel closing",
+"Something clicking securely into place",
+"Locking a card or module in"
+],
+"mots": [
+"mechanical",
+"latch",
+"light",
+"physical",
+"natural"
+],
+"duree": 0.112,
+"propre": 0.975,
+"depart_ms": 0.0
+},
+{
+"id": "mechanical-lock-heavy",
+"nom": "Lock, heavy",
+"categorie": "mechanical",
+"fichier": "sounds/mechanical/mechanical-lock-heavy.wav",
+"description": "A deadbolt locking: pins turning, then a heavy clunk.",
+"usages": [
+"Security and privacy moments: data locked, account secured",
+"Unlocking a feature",
+"A padlock icon closing"
+],
+"mots": [
+"mechanical",
+"lock",
+"heavy",
+"physical",
+"natural"
+],
+"duree": 0.464,
+"propre": 0.963,
+"depart_ms": 0.0
+},
+{
+"id": "mechanical-lock-light",
+"nom": "Lock, light",
+"categorie": "mechanical",
+"fichier": "sounds/mechanical/mechanical-lock-light.wav",
+"description": "A small lock turning: pin clicks and a light bolt.",
+"usages": [
+"Security and privacy moments: data locked, account secured",
+"Unlocking a feature",
+"A padlock icon closing"
+],
+"mots": [
+"mechanical",
+"lock",
+"light",
+"physical",
+"natural"
+],
+"duree": 0.293,
+"propre": 0.987,
+"depart_ms": 0.0
+},
+{
+"id": "mechanical-ratchet-heavy",
+"nom": "Ratchet, heavy",
+"categorie": "mechanical",
+"fichier": "sounds/mechanical/mechanical-ratchet-heavy.wav",
+"description": "A heavier ratchet, slower and deeper clicks.",
+"usages": [
+"A dial or knob being turned",
+"Values stepping up or down",
+"Tightening or adjusting something"
+],
+"mots": [
+"mechanical",
+"ratchet",
+"heavy",
+"physical",
+"natural"
+],
+"duree": 0.532,
+"propre": 0.901,
+"depart_ms": 0.0
+},
+{
+"id": "mechanical-ratchet-light",
+"nom": "Ratchet, light",
+"categorie": "mechanical",
+"fichier": "sounds/mechanical/mechanical-ratchet-light.wav",
+"description": "A small dial or ratchet turning, quick clicks.",
+"usages": [
+"A dial or knob being turned",
+"Values stepping up or down",
+"Tightening or adjusting something"
+],
+"mots": [
+"mechanical",
+"ratchet",
+"light",
+"physical",
+"natural"
+],
+"duree": 0.398,
+"propre": 0.753,
+"depart_ms": 0.0
+},
+{
+"id": "mechanical-shutter-heavy",
+"nom": "Shutter, heavy",
+"categorie": "mechanical",
+"fichier": "sounds/mechanical/mechanical-shutter-heavy.wav",
+"description": "A camera's mirror and shutter: a fuller, slower ka-chunk.",
+"usages": [
+"A screenshot or photo being taken",
+"Capturing a moment, snapshot transitions",
+"Camera icons"
+],
+"mots": [
+"mechanical",
+"shutter",
+"heavy",
+"physical",
+"natural"
+],
+"duree": 0.184,
+"propre": 0.986,
+"depart_ms": 0.0
+},
+{
+"id": "mechanical-shutter-light",
+"nom": "Shutter, light",
+"categorie": "mechanical",
+"fichier": "sounds/mechanical/mechanical-shutter-light.wav",
+"description": "A compact camera shutter: a quick ka-chik.",
+"usages": [
+"A screenshot or photo being taken",
+"Capturing a moment, snapshot transitions",
+"Camera icons"
+],
+"mots": [
+"mechanical",
+"shutter",
+"light",
+"physical",
+"natural"
+],
+"duree": 0.11,
+"propre": 0.869,
+"depart_ms": 0.0
+},
+{
+"id": "mechanical-slider-heavy",
+"nom": "Slider, heavy",
+"categorie": "mechanical",
+"fichier": "sounds/mechanical/mechanical-slider-heavy.wav",
+"description": "A wooden drawer sliding shut.",
+"usages": [
+"A drawer or panel sliding shut",
+"A slider control moving to its end",
+"Sliding a tray or card into place"
+],
+"mots": [
+"mechanical",
+"slider",
+"heavy",
+"physical",
+"natural"
+],
+"duree": 0.734,
+"propre": 0.784,
+"depart_ms": 5.0
+},
+{
+"id": "mechanical-slider-light",
+"nom": "Slider, light",
+"categorie": "mechanical",
+"fichier": "sounds/mechanical/mechanical-slider-light.wav",
+"description": "A small slider gliding to its stop.",
+"usages": [
+"A drawer or panel sliding shut",
+"A slider control moving to its end",
+"Sliding a tray or card into place"
+],
+"mots": [
+"mechanical",
+"slider",
+"light",
+"physical",
+"natural"
+],
+"duree": 0.439,
+"propre": 0.563,
+"depart_ms": 5.0
+},
+{
+"id": "mechanical-switch-heavy",
+"nom": "Switch, heavy",
+"categorie": "mechanical",
+"fichier": "sounds/mechanical/mechanical-switch-heavy.wav",
+"description": "A heavy switch thrown: a deep, solid clack.",
+"usages": [
+"A setting switched on",
+"Lights or power coming on",
+"A physical-feeling toggle"
+],
+"mots": [
+"mechanical",
+"switch",
+"heavy",
+"physical",
+"natural"
+],
+"duree": 0.099,
+"propre": 0.948,
+"depart_ms": 0.0
+},
+{
+"id": "mechanical-switch-light",
+"nom": "Switch, light",
+"categorie": "mechanical",
+"fichier": "sounds/mechanical/mechanical-switch-light.wav",
+"description": "A light switch flicked: a crisp snap.",
+"usages": [
+"A setting switched on",
+"Lights or power coming on",
+"A physical-feeling toggle"
+],
+"mots": [
+"mechanical",
+"switch",
+"light",
+"physical",
+"natural"
+],
+"duree": 0.032,
+"propre": 0.74,
+"depart_ms": 0.0
+},
+{
+"id": "foley-card-slide",
+"nom": "Card slide",
+"categorie": "foley",
+"fichier": "sounds/foley/foley-card-slide.wav",
+"description": "A card slid across a table: a smooth little zip.",
+"usages": [
+"Cards dealt or placed",
+"Business or credit cards",
+"Tickets and labels",
+"Something sliding into or across the frame"
+],
+"mots": [
+"foley",
+"card",
+"slide",
+"material",
+"natural"
+],
+"duree": 0.362,
+"propre": 0.885,
+"depart_ms": 10.0
+},
+{
+"id": "foley-card-touch",
+"nom": "Card touch",
+"categorie": "foley",
+"fichier": "sounds/foley/foley-card-touch.wav",
+"description": "A stiff card set down: a short, crisp tack.",
+"usages": [
+"Cards dealt or placed",
+"Business or credit cards",
+"Tickets and labels",
+"Something being touched, tapped or set down"
+],
+"mots": [
+"foley",
+"card",
+"touch",
+"material",
+"natural"
+],
+"duree": 0.05,
+"propre": 0.973,
+"depart_ms": 0.0
+},
+{
+"id": "foley-fabric-slide",
+"nom": "Fabric slide",
+"categorie": "foley",
+"fichier": "sounds/foley/foley-fabric-slide.wav",
+"description": "A cloth swish, soft and airy.",
+"usages": [
+"Clothing, bags and soft products",
+"Gentle, human touches",
+"Covers lifting",
+"Something sliding into or across the frame"
+],
+"mots": [
+"foley",
+"fabric",
+"slide",
+"material",
+"natural"
+],
+"duree": 0.44,
+"propre": 0.637,
+"depart_ms": 25.0
+},
+{
+"id": "foley-fabric-touch",
+"nom": "Fabric touch",
+"categorie": "foley",
+"fichier": "sounds/foley/foley-fabric-touch.wav",
+"description": "A soft pat and rustle of fabric.",
+"usages": [
+"Clothing, bags and soft products",
+"Gentle, human touches",
+"Covers lifting",
+"Something being touched, tapped or set down"
+],
+"mots": [
+"foley",
+"fabric",
+"touch",
+"material",
+"natural"
+],
+"duree": 0.265,
+"propre": 0.403,
+"depart_ms": 0.0
+},
+{
+"id": "foley-glass-slide",
+"nom": "Glass slide",
+"categorie": "foley",
+"fichier": "sounds/foley/foley-glass-slide.wav",
+"description": "Glass gliding on a surface, faintly singing.",
+"usages": [
+"Glasses and bottles",
+"Glass screens and panels",
+"A toast or a clink of success",
+"Something sliding into or across the frame"
+],
+"mots": [
+"foley",
+"glass",
+"slide",
+"material",
+"natural"
+],
+"duree": 0.645,
+"propre": 0.75,
+"depart_ms": 15.0
+},
+{
+"id": "foley-glass-touch",
+"nom": "Glass touch",
+"categorie": "foley",
+"fichier": "sounds/foley/foley-glass-touch.wav",
+"description": "A glass clink that rings out.",
+"usages": [
+"Glasses and bottles",
+"Glass screens and panels",
+"A toast or a clink of success",
+"Something being touched, tapped or set down"
+],
+"mots": [
+"foley",
+"glass",
+"touch",
+"material",
+"natural"
+],
+"duree": 0.47,
+"propre": 0.983,
+"depart_ms": 0.0
+},
+{
+"id": "foley-paper-slide",
+"nom": "Paper slide",
+"categorie": "foley",
+"fichier": "sounds/foley/foley-paper-slide.wav",
+"description": "Paper sliding across a desk: a soft, dry hiss.",
+"usages": [
+"Documents, letters and invoices appearing",
+"Pages turning or notes being handled",
+"Paperwork and forms",
+"Something sliding into or across the frame"
+],
+"mots": [
+"foley",
+"paper",
+"slide",
+"material",
+"natural"
+],
+"duree": 0.492,
+"propre": 0.772,
+"depart_ms": 20.0
+},
+{
+"id": "foley-paper-touch",
+"nom": "Paper touch",
+"categorie": "foley",
+"fichier": "sounds/foley/foley-paper-touch.wav",
+"description": "A sheet of paper handled: a quick crinkle and rustle.",
+"usages": [
+"Documents, letters and invoices appearing",
+"Pages turning or notes being handled",
+"Paperwork and forms",
+"Something being touched, tapped or set down"
+],
+"mots": [
+"foley",
+"paper",
+"touch",
+"material",
+"natural"
+],
+"duree": 0.31,
+"propre": 0.88,
+"depart_ms": 0.0
+},
+{
+"id": "foley-plastic-slide",
+"nom": "Plastic slide",
+"categorie": "foley",
+"fichier": "sounds/foley/foley-plastic-slide.wav",
+"description": "Plastic sliding: a bright, light scrape.",
+"usages": [
+"Plastic products and packaging",
+"Devices and cases",
+"Containers opening or being set down",
+"Something sliding into or across the frame"
+],
+"mots": [
+"foley",
+"plastic",
+"slide",
+"material",
+"natural"
+],
+"duree": 0.407,
+"propre": 0.841,
+"depart_ms": 20.0
+},
+{
+"id": "foley-plastic-touch",
+"nom": "Plastic touch",
+"categorie": "foley",
+"fichier": "sounds/foley/foley-plastic-touch.wav",
+"description": "A hollow tap on plastic.",
+"usages": [
+"Plastic products and packaging",
+"Devices and cases",
+"Containers opening or being set down",
+"Something being touched, tapped or set down"
+],
+"mots": [
+"foley",
+"plastic",
+"touch",
+"material",
+"natural"
+],
+"duree": 0.079,
+"propre": 0.989,
+"depart_ms": 0.0
+},
+{
+"id": "foley-wood-slide",
+"nom": "Wood slide",
+"categorie": "foley",
+"fichier": "sounds/foley/foley-wood-slide.wav",
+"description": "Wood sliding on wood: a grainy rub.",
+"usages": [
+"Wooden objects and furniture",
+"Knocking on a surface",
+"Natural, crafted products",
+"Something sliding into or across the frame"
+],
+"mots": [
+"foley",
+"wood",
+"slide",
+"material",
+"natural"
+],
+"duree": 0.585,
+"propre": 0.845,
+"depart_ms": 20.0
+},
+{
+"id": "foley-wood-touch",
+"nom": "Wood touch",
+"categorie": "foley",
+"fichier": "sounds/foley/foley-wood-touch.wav",
+"description": "A knuckle knock on wood.",
+"usages": [
+"Wooden objects and furniture",
+"Knocking on a surface",
+"Natural, crafted products",
+"Something being touched, tapped or set down"
+],
+"mots": [
+"foley",
+"wood",
+"touch",
+"material",
+"natural"
+],
+"duree": 0.128,
+"propre": 0.944,
+"depart_ms": 0.0
+},
+{
+"id": "props-book-close",
+"nom": "Book closing",
+"categorie": "everyday-props",
+"fichier": "sounds/everyday-props/props-book-close.wav",
+"description": "A book closing: a puff of air and a thud of its cover.",
+"usages": [
+"Closing a chapter or a case",
+"Finished: done reading or learning",
+"Education and books"
+],
+"mots": [
+"props",
+"objects",
+"foley",
+"book close",
+"natural"
+],
+"duree": 0.204,
+"propre": 0.733,
+"depart_ms": 0.0
+},
+{
+"id": "props-box-open",
+"nom": "Box opening",
+"categorie": "everyday-props",
+"fichier": "sounds/everyday-props/props-box-open.wav",
+"description": "A cardboard box opening: two flaps scraping and thumping open.",
+"usages": [
+"Unboxing a product",
+"A delivery arriving",
+"Opening something new"
+],
+"mots": [
+"props",
+"objects",
+"foley",
+"box open",
+"natural"
+],
+"duree": 0.688,
+"propre": 0.986,
+"depart_ms": 10.0
+},
+{
+"id": "props-doorbell",
+"nom": "Doorbell",
+"categorie": "everyday-props",
+"fichier": "sounds/everyday-props/props-doorbell.wav",
+"description": "A doorbell: two chime bars, ding and dong.",
+"usages": [
+"Someone at the door: a visitor, a delivery",
+"Opportunity knocking",
+"Home and deliveries"
+],
+"mots": [
+"props",
+"objects",
+"foley",
+"doorbell",
+"natural"
+],
+"duree": 1.712,
+"propre": 0.994,
+"depart_ms": 0.0
+},
+{
+"id": "props-drip",
+"nom": "Drips",
+"categorie": "everyday-props",
+"fichier": "sounds/everyday-props/props-drip.wav",
+"description": "Water dripping into a basin: plink, plink.",
+"usages": [
+"A leak, a drip, waste",
+"Water, plumbing and saving water",
+"Time passing slowly"
+],
+"mots": [
+"props",
+"objects",
+"foley",
+"drip",
+"water",
+"natural"
+],
+"duree": 1.417,
+"propre": 0.999,
+"depart_ms": 0.0
+},
+{
+"id": "props-page-turn",
+"nom": "Page turn",
+"categorie": "everyday-props",
+"fichier": "sounds/everyday-props/props-page-turn.wav",
+"description": "A page turning: lifted at the corner, swung over and falling flat.",
+"usages": [
+"Turning to the next page or chapter",
+"Reports, documents and guides",
+"Moving on to the next step"
+],
+"mots": [
+"props",
+"objects",
+"foley",
+"page turn",
+"natural"
+],
+"duree": 0.54,
+"propre": 0.476,
+"depart_ms": 0.0
+},
+{
+"id": "props-scissors",
+"nom": "Scissors",
+"categorie": "everyday-props",
+"fichier": "sounds/everyday-props/props-scissors.wav",
+"description": "Scissors sliding and snipping through paper.",
+"usages": [
+"Cutting costs, prices or red tape",
+"Cutting something out or to size",
+"Crafts and making"
+],
+"mots": [
+"props",
+"objects",
+"foley",
+"scissors",
+"natural"
+],
+"duree": 0.19,
+"propre": 0.957,
+"depart_ms": 25.0
+},
+{
+"id": "props-shop-bell",
+"nom": "Shop door bell",
+"categorie": "everyday-props",
+"fichier": "sounds/everyday-props/props-shop-bell.wav",
+"description": "A shop door bell: a small brass bell jingling on its spring.",
+"usages": [
+"A customer walking into a shop",
+"Retail, small businesses and cafés",
+"A new arrival"
+],
+"mots": [
+"props",
+"objects",
+"foley",
+"shop bell",
+"natural"
+],
+"duree": 1.415,
+"propre": 1.0,
+"depart_ms": 0.0
+},
+{
+"id": "props-splash",
+"nom": "Splash",
+"categorie": "everyday-props",
+"fichier": "sounds/everyday-props/props-splash.wav",
+"description": "Something dropping into water: a plop, a splash and drops falling back.",
+"usages": [
+"Something dropping into water",
+"Diving in, taking the plunge",
+"Drinks, water and cleaning"
+],
+"mots": [
+"props",
+"objects",
+"foley",
+"splash",
+"water",
+"natural"
+],
+"duree": 0.673,
+"propre": 0.986,
+"depart_ms": 0.0
+},
+{
+"id": "props-tape",
+"nom": "Tape off the roll",
+"categorie": "everyday-props",
+"fichier": "sounds/everyday-props/props-tape.wav",
+"description": "Sticky tape peeled off its roll in a quick, rising rip.",
+"usages": [
+"Packing and sealing a parcel",
+"Fixing or sticking something together",
+"Shipping and e-commerce"
+],
+"mots": [
+"props",
+"objects",
+"foley",
+"tape",
+"natural"
+],
+"duree": 0.608,
+"propre": 0.367,
+"depart_ms": 10.0
+},
+{
+"id": "props-zip",
+"nom": "Zip",
+"categorie": "everyday-props",
+"fichier": "sounds/everyday-props/props-zip.wav",
+"description": "A zip pulled: its teeth clicking by, faster and faster.",
+"usages": [
+"Packing a bag, zipping up",
+"Closing or securing something",
+"Travel and clothing"
+],
+"mots": [
+"props",
+"objects",
+"foley",
+"zip",
+"natural"
+],
+"duree": 0.611,
+"propre": 0.659,
+"depart_ms": 0.0
+},
+{
+"id": "notification-alert-clear",
+"nom": "Alert, clear",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-alert-clear.wav",
+"description": "A bright double ding: an alert.",
+"usages": [
+"A new alert or warning",
+"A badge or banner calling attention",
+"Reminders"
+],
+"mots": [
+"notification",
+"alert",
+"clear",
+"ui",
+"tone",
+"chime",
+"natural"
+],
+"duree": 0.657,
+"propre": 0.997,
+"depart_ms": 0.0
+},
+{
+"id": "notification-alert-soft",
+"nom": "Alert, soft",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-alert-soft.wav",
+"description": "A warm double note: something needs a look.",
+"usages": [
+"A new alert or warning",
+"A badge or banner calling attention",
+"Reminders"
+],
+"mots": [
+"notification",
+"alert",
+"soft",
+"ui",
+"tone",
+"marimba",
+"natural"
+],
+"duree": 0.458,
+"propre": 0.987,
+"depart_ms": 0.0
+},
+{
+"id": "notification-attention-clear",
+"nom": "Attention, clear",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-attention-clear.wav",
+"description": "A single ringing chime.",
+"usages": [
+"Asking the viewer to look",
+"A gentle prompt or tip",
+"Knocking: someone's here, something new"
+],
+"mots": [
+"notification",
+"attention",
+"clear",
+"ui",
+"tone",
+"chime",
+"natural"
+],
+"duree": 0.548,
+"propre": 0.994,
+"depart_ms": 0.0
+},
+{
+"id": "notification-attention-soft",
+"nom": "Attention, soft",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-attention-soft.wav",
+"description": "A knock-knock on wood.",
+"usages": [
+"Asking the viewer to look",
+"A gentle prompt or tip",
+"Knocking: someone's here, something new"
+],
+"mots": [
+"notification",
+"attention",
+"soft",
+"ui",
+"tone",
+"marimba",
+"natural"
+],
+"duree": 0.328,
+"propre": 0.968,
+"depart_ms": 0.0
+},
+{
+"id": "notification-error-clear",
+"nom": "Error, clear",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-error-clear.wav",
+"description": "A clear, falling two-note chime: an error, without alarm.",
+"usages": [
+"A failed action or a wrong input",
+"A cross or warning icon",
+"Something that needs fixing"
+],
+"mots": [
+"notification",
+"error",
+"clear",
+"ui",
+"tone",
+"chime",
+"natural"
+],
+"duree": 0.905,
+"propre": 1.0,
+"depart_ms": 0.0
+},
+{
+"id": "notification-error-soft",
+"nom": "Error, soft",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-error-soft.wav",
+"description": "A soft, falling two-note marimba: something's not right, gently.",
+"usages": [
+"A failed action or a wrong input",
+"A cross or warning icon",
+"Something that needs fixing"
+],
+"mots": [
+"notification",
+"error",
+"soft",
+"ui",
+"tone",
+"marimba",
+"natural"
+],
+"duree": 0.567,
+"propre": 0.998,
+"depart_ms": 0.0
+},
+{
+"id": "notification-failure-deflate",
+"nom": "Failure, deflate",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-failure-deflate.wav",
+"description": "Air whistling down, like a balloon letting go: a playful fail.",
+"usages": [
+"A wrong answer, a mistake or a failed attempt",
+"A cross, a warning or something that didn't work",
+"Before and after: the 'before' moment"
+],
+"mots": [
+"notification",
+"failure",
+"wrong",
+"deflate",
+"ui",
+"tone",
+"natural"
+],
+"duree": 0.541,
+"propre": 0.799,
+"depart_ms": 0.0
+},
+{
+"id": "notification-failure-fall",
+"nom": "Failure, fall",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-failure-fall.wav",
+"description": "Two bells falling a minor third: not quite.",
+"usages": [
+"A wrong answer, a mistake or a failed attempt",
+"A cross, a warning or something that didn't work",
+"Before and after: the 'before' moment"
+],
+"mots": [
+"notification",
+"failure",
+"wrong",
+"fall",
+"ui",
+"tone",
+"natural"
+],
+"duree": 1.318,
+"propre": 1.0,
+"depart_ms": 0.0
+},
+{
+"id": "notification-failure-knock",
+"nom": "Failure, knock",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-failure-knock.wav",
+"description": "Two wooden knocks, the second lower: nope.",
+"usages": [
+"A wrong answer, a mistake or a failed attempt",
+"A cross, a warning or something that didn't work",
+"Before and after: the 'before' moment"
+],
+"mots": [
+"notification",
+"failure",
+"wrong",
+"knock",
+"ui",
+"tone",
+"natural"
+],
+"duree": 0.318,
+"propre": 0.947,
+"depart_ms": 0.0
+},
+{
+"id": "notification-failure-low",
+"nom": "Failure, low",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-failure-low.wav",
+"description": "A single low, soft note: a quiet no.",
+"usages": [
+"A wrong answer, a mistake or a failed attempt",
+"A cross, a warning or something that didn't work",
+"Before and after: the 'before' moment"
+],
+"mots": [
+"notification",
+"failure",
+"wrong",
+"low",
+"ui",
+"tone",
+"natural"
+],
+"duree": 0.703,
+"propre": 0.908,
+"depart_ms": 0.0
+},
+{
+"id": "notification-failure-minor",
+"nom": "Failure, minor",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-failure-minor.wav",
+"description": "A soft marimba chord falling in a minor key: a gentle letdown.",
+"usages": [
+"A wrong answer, a mistake or a failed attempt",
+"A cross, a warning or something that didn't work",
+"Before and after: the 'before' moment"
+],
+"mots": [
+"notification",
+"failure",
+"wrong",
+"minor",
+"ui",
+"tone",
+"natural"
+],
+"duree": 0.748,
+"propre": 0.998,
+"depart_ms": 0.0
+},
+{
+"id": "notification-failure-pluck",
+"nom": "Failure, pluck",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-failure-pluck.wav",
+"description": "A muted pluck falling a fourth: a dud.",
+"usages": [
+"A wrong answer, a mistake or a failed attempt",
+"A cross, a warning or something that didn't work",
+"Before and after: the 'before' moment"
+],
+"mots": [
+"notification",
+"failure",
+"wrong",
+"pluck",
+"ui",
+"tone",
+"natural"
+],
+"duree": 0.319,
+"propre": 0.999,
+"depart_ms": 0.0
+},
+{
+"id": "notification-failure-thud",
+"nom": "Failure, thud",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-failure-thud.wav",
+"description": "A dull, low bonk: that didn't work.",
+"usages": [
+"A wrong answer, a mistake or a failed attempt",
+"A cross, a warning or something that didn't work",
+"Before and after: the 'before' moment"
+],
+"mots": [
+"notification",
+"failure",
+"wrong",
+"thud",
+"ui",
+"tone",
+"natural"
+],
+"duree": 0.982,
+"propre": 0.694,
+"depart_ms": 0.0
+},
+{
+"id": "notification-failure-wobble",
+"nom": "Failure, wobble",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-failure-wobble.wav",
+"description": "A kalimba note bending down as it rings: womp.",
+"usages": [
+"A wrong answer, a mistake or a failed attempt",
+"A cross, a warning or something that didn't work",
+"Before and after: the 'before' moment"
+],
+"mots": [
+"notification",
+"failure",
+"wrong",
+"wobble",
+"ui",
+"tone",
+"natural"
+],
+"duree": 0.535,
+"propre": 0.987,
+"depart_ms": 0.0
+},
+{
+"id": "notification-message-in-clear",
+"nom": "Message arriving, clear",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-message-in-clear.wav",
+"description": "A bubble and a bright ping: a message arrives.",
+"usages": [
+"A message or email arriving",
+"A chat bubble appearing",
+"A new notification on a phone"
+],
+"mots": [
+"notification",
+"message in",
+"clear",
+"ui",
+"tone",
+"chime",
+"natural"
+],
+"duree": 0.607,
+"propre": 0.997,
+"depart_ms": 45.0
+},
+{
+"id": "notification-message-in-soft",
+"nom": "Message arriving, soft",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-message-in-soft.wav",
+"description": "A little bubble and a warm note: a new message.",
+"usages": [
+"A message or email arriving",
+"A chat bubble appearing",
+"A new notification on a phone"
+],
+"mots": [
+"notification",
+"message in",
+"soft",
+"ui",
+"tone",
+"marimba",
+"natural"
+],
+"duree": 0.423,
+"propre": 0.991,
+"depart_ms": 50.0
+},
+{
+"id": "notification-message-out-clear",
+"nom": "Message sent, clear",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-message-out-clear.wav",
+"description": "A quick airy send with a bright little ping.",
+"usages": [
+"A message or email being sent",
+"Sharing or posting",
+"Something flying off to someone"
+],
+"mots": [
+"notification",
+"message out",
+"clear",
+"ui",
+"tone",
+"chime",
+"natural"
+],
+"duree": 0.568,
+"propre": 0.999,
+"depart_ms": 10.0
+},
+{
+"id": "notification-message-out-soft",
+"nom": "Message sent, soft",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-message-out-soft.wav",
+"description": "A soft puff of air with a small note: sent.",
+"usages": [
+"A message or email being sent",
+"Sharing or posting",
+"Something flying off to someone"
+],
+"mots": [
+"notification",
+"message out",
+"soft",
+"ui",
+"tone",
+"marimba",
+"natural"
+],
+"duree": 0.283,
+"propre": 0.992,
+"depart_ms": 65.0
+},
+{
+"id": "notification-success-bubble",
+"nom": "Success, bubble",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-success-bubble.wav",
+"description": "A bubble and two bright notes: a playful success.",
+"usages": [
+"A task done, a goal reached, a right answer",
+"A tick, a badge or a reward appearing",
+"Positive results and progress"
+],
+"mots": [
+"notification",
+"success",
+"correct",
+"bubble",
+"ui",
+"tone",
+"natural"
+],
+"duree": 0.636,
+"propre": 1.0,
+"depart_ms": 0.0
+},
+{
+"id": "notification-success-chime",
+"nom": "Success, chime",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-success-chime.wav",
+"description": "Two bells rising a fifth: a clear, bright success.",
+"usages": [
+"A task done, a goal reached, a right answer",
+"A tick, a badge or a reward appearing",
+"Positive results and progress"
+],
+"mots": [
+"notification",
+"success",
+"correct",
+"chime",
+"ui",
+"tone",
+"natural"
+],
+"duree": 0.963,
+"propre": 1.0,
+"depart_ms": 0.0
+},
+{
+"id": "notification-success-clear",
+"nom": "Success, clear",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-success-clear.wav",
+"description": "A bright, rising three-note chime: success.",
+"usages": [
+"A task completed or a form submitted",
+"A tick or checkmark appearing",
+"Goals reached, positive results"
+],
+"mots": [
+"notification",
+"success",
+"clear",
+"ui",
+"tone",
+"chime",
+"natural"
+],
+"duree": 0.606,
+"propre": 1.0,
+"depart_ms": 0.0
+},
+{
+"id": "notification-success-ding-ding",
+"nom": "Success, ding-ding",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-success-ding-ding.wav",
+"description": "Two quick bell dings: correct!",
+"usages": [
+"A task done, a goal reached, a right answer",
+"A tick, a badge or a reward appearing",
+"Positive results and progress"
+],
+"mots": [
+"notification",
+"success",
+"correct",
+"ding ding",
+"ui",
+"tone",
+"natural"
+],
+"duree": 0.987,
+"propre": 0.999,
+"depart_ms": 0.0
+},
+{
+"id": "notification-success-fanfare",
+"nom": "Success, fanfare",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-success-fanfare.wav",
+"description": "A little marimba ta-da: two quick chords, resolving.",
+"usages": [
+"A task done, a goal reached, a right answer",
+"A tick, a badge or a reward appearing",
+"Positive results and progress"
+],
+"mots": [
+"notification",
+"success",
+"correct",
+"fanfare",
+"ui",
+"tone",
+"natural"
+],
+"duree": 0.524,
+"propre": 0.999,
+"depart_ms": 0.0
+},
+{
+"id": "notification-success-flourish",
+"nom": "Success, flourish",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-success-flourish.wav",
+"description": "A fast marimba run up to a high, ringing note: achieved.",
+"usages": [
+"A task done, a goal reached, a right answer",
+"A tick, a badge or a reward appearing",
+"Positive results and progress"
+],
+"mots": [
+"notification",
+"success",
+"correct",
+"flourish",
+"ui",
+"tone",
+"natural"
+],
+"duree": 0.535,
+"propre": 1.0,
+"depart_ms": 0.0
+},
+{
+"id": "notification-success-pluck",
+"nom": "Success, pluck",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-success-pluck.wav",
+"description": "A plucked string rising a fourth: a warm, simple yes.",
+"usages": [
+"A task done, a goal reached, a right answer",
+"A tick, a badge or a reward appearing",
+"Positive results and progress"
+],
+"mots": [
+"notification",
+"success",
+"correct",
+"pluck",
+"ui",
+"tone",
+"natural"
+],
+"duree": 1.161,
+"propre": 1.0,
+"depart_ms": 0.0
+},
+{
+"id": "notification-success-soft",
+"nom": "Success, soft",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-success-soft.wav",
+"description": "A warm, rising three-note marimba arpeggio: done.",
+"usages": [
+"A task completed or a form submitted",
+"A tick or checkmark appearing",
+"Goals reached, positive results"
+],
+"mots": [
+"notification",
+"success",
+"soft",
+"ui",
+"tone",
+"marimba",
+"natural"
+],
+"duree": 0.53,
+"propre": 1.0,
+"depart_ms": 0.0
+},
+{
+"id": "notification-success-sparkle",
+"nom": "Success, sparkle",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-success-sparkle.wav",
+"description": "A quick kalimba arpeggio up an octave, with a few glints: delight.",
+"usages": [
+"A task done, a goal reached, a right answer",
+"A tick, a badge or a reward appearing",
+"Positive results and progress"
+],
+"mots": [
+"notification",
+"success",
+"correct",
+"sparkle",
+"ui",
+"tone",
+"natural"
+],
+"duree": 0.632,
+"propre": 1.0,
+"depart_ms": 0.0
+},
+{
+"id": "notification-success-warm",
+"nom": "Success, warm",
+"categorie": "notifications",
+"fichier": "sounds/notifications/notification-success-warm.wav",
+"description": "A soft, rolled marimba chord: quietly done.",
+"usages": [
+"A task done, a goal reached, a right answer",
+"A tick, a badge or a reward appearing",
+"Positive results and progress"
+],
+"mots": [
+"notification",
+"success",
+"correct",
+"warm",
+"ui",
+"tone",
+"natural"
+],
+"duree": 0.68,
+"propre": 0.997,
+"depart_ms": 0.0
+},
+{
+"id": "tone-ding-high",
+"nom": "Ding, high",
+"categorie": "tones",
+"fichier": "sounds/tones/tone-ding-high.wav",
+"description": "A small bell's clear ding (E, high).",
+"usages": [
+"Highlighting a key point, a feature or a benefit",
+"A tick, an answer or a result appearing",
+"An idea: the lightbulb moment"
+],
+"mots": [
+"tone",
+"ding",
+"bell",
+"high",
+"note",
+"musical",
+"natural"
+],
+"duree": 0.812,
+"propre": 0.999,
+"depart_ms": 0.0
+},
+{
+"id": "tone-ding-low",
+"nom": "Ding, low",
+"categorie": "tones",
+"fichier": "sounds/tones/tone-ding-low.wav",
+"description": "A small bell's clear ding (G, low).",
+"usages": [
+"Highlighting a key point, a feature or a benefit",
+"A tick, an answer or a result appearing",
+"An idea: the lightbulb moment"
+],
+"mots": [
+"tone",
+"ding",
+"bell",
+"low",
+"note",
+"musical",
+"natural"
+],
+"duree": 1.14,
+"propre": 0.999,
+"depart_ms": 0.0
+},
+{
+"id": "tone-ding-mid",
+"nom": "Ding, middle",
+"categorie": "tones",
+"fichier": "sounds/tones/tone-ding-mid.wav",
+"description": "A small bell's clear ding (C, middle).",
+"usages": [
+"Highlighting a key point, a feature or a benefit",
+"A tick, an answer or a result appearing",
+"An idea: the lightbulb moment"
+],
+"mots": [
+"tone",
+"ding",
+"bell",
+"mid",
+"note",
+"musical",
+"natural"
+],
+"duree": 1.064,
+"propre": 0.995,
+"depart_ms": 0.0
+},
+{
+"id": "tone-step-1",
+"nom": "Step 1 of 5",
+"categorie": "tones",
+"fichier": "sounds/tones/tone-step-1.wav",
+"description": "Step 1 of 5: a soft marimba note (C), each one higher.",
+"usages": [
+"Words, lines or list items appearing one by one: step 1 for the first, 2 for the second…",
+"Bullet points and checklists building up",
+"Icons or cards appearing in a row"
+],
+"mots": [
+"tone",
+"step",
+"marimba",
+"step 1",
+"note",
+"musical",
+"natural"
+],
+"duree": 0.513,
+"propre": 0.967,
+"depart_ms": 0.0
+},
+{
+"id": "tone-step-2",
+"nom": "Step 2 of 5",
+"categorie": "tones",
+"fichier": "sounds/tones/tone-step-2.wav",
+"description": "Step 2 of 5: a soft marimba note (E), each one higher.",
+"usages": [
+"Words, lines or list items appearing one by one: step 1 for the first, 2 for the second…",
+"Bullet points and checklists building up",
+"Icons or cards appearing in a row"
+],
+"mots": [
+"tone",
+"step",
+"marimba",
+"step 2",
+"note",
+"musical",
+"natural"
+],
+"duree": 0.445,
+"propre": 0.994,
+"depart_ms": 0.0
+},
+{
+"id": "tone-step-3",
+"nom": "Step 3 of 5",
+"categorie": "tones",
+"fichier": "sounds/tones/tone-step-3.wav",
+"description": "Step 3 of 5: a soft marimba note (G), each one higher.",
+"usages": [
+"Words, lines or list items appearing one by one: step 1 for the first, 2 for the second…",
+"Bullet points and checklists building up",
+"Icons or cards appearing in a row"
+],
+"mots": [
+"tone",
+"step",
+"marimba",
+"step 3",
+"note",
+"musical",
+"natural"
+],
+"duree": 0.403,
+"propre": 0.994,
+"depart_ms": 0.0
+},
+{
+"id": "tone-step-4",
+"nom": "Step 4 of 5",
+"categorie": "tones",
+"fichier": "sounds/tones/tone-step-4.wav",
+"description": "Step 4 of 5: a soft marimba note (A), each one higher.",
+"usages": [
+"Words, lines or list items appearing one by one: step 1 for the first, 2 for the second…",
+"Bullet points and checklists building up",
+"Icons or cards appearing in a row"
+],
+"mots": [
+"tone",
+"step",
+"marimba",
+"step 4",
+"note",
+"musical",
+"natural"
+],
+"duree": 0.372,
+"propre": 0.991,
+"depart_ms": 0.0
+},
+{
+"id": "tone-step-5",
+"nom": "Step 5 of 5",
+"categorie": "tones",
+"fichier": "sounds/tones/tone-step-5.wav",
+"description": "Step 5 of 5: a soft marimba note (C), each one higher.",
+"usages": [
+"Words, lines or list items appearing one by one: step 1 for the first, 2 for the second…",
+"Bullet points and checklists building up",
+"Icons or cards appearing in a row"
+],
+"mots": [
+"tone",
+"step",
+"marimba",
+"step 5",
+"note",
+"musical",
+"natural"
+],
+"duree": 0.347,
+"propre": 0.996,
+"depart_ms": 0.0
+},
+{
+"id": "shimmer-long-bright",
+"nom": "Shimmer, long, bright",
+"categorie": "shimmers",
+"fichier": "sounds/shimmers/shimmer-long-bright.wav",
+"description": "A long shimmer: a bright cloud of glassy glints.",
+"usages": [
+"Positive reveals: a result, a product, a logo",
+"Elements lighting up or being highlighted",
+"A slow, lingering reveal"
+],
+"mots": [
+"shimmer",
+"sparkle",
+"glint",
+"reveal",
+"magic",
+"bright",
+"long",
+"natural"
+],
+"duree": 2.072,
+"propre": 0.999,
+"depart_ms": 0.0
+},
+{
+"id": "shimmer-long-soft",
+"nom": "Shimmer, long, soft",
+"categorie": "shimmers",
+"fichier": "sounds/shimmers/shimmer-long-soft.wav",
+"description": "A long shimmer: a few soft, glassy glints that ring out gently.",
+"usages": [
+"Gentle highlights: a feature, a benefit, a tick",
+"Elements lighting up or being highlighted",
+"A slow, lingering reveal"
+],
+"mots": [
+"shimmer",
+"sparkle",
+"glint",
+"reveal",
+"magic",
+"soft",
+"long",
+"natural"
+],
+"duree": 1.923,
+"propre": 0.999,
+"depart_ms": 0.0
+},
+{
+"id": "shimmer-long-sparkle",
+"nom": "Shimmer, long, sparkle",
+"categorie": "shimmers",
+"fichier": "sounds/shimmers/shimmer-long-sparkle.wav",
+"description": "A long shimmer: a dense, tinkling sparkle, high and light.",
+"usages": [
+"Magic moments: something new, delightful or premium",
+"Elements lighting up or being highlighted",
+"A slow, lingering reveal"
+],
+"mots": [
+"shimmer",
+"sparkle",
+"glint",
+"reveal",
+"magic",
+"long",
+"natural"
+],
+"duree": 1.854,
+"propre": 0.652,
+"depart_ms": 0.0
+},
+{
+"id": "shimmer-medium-bright",
+"nom": "Shimmer, medium, bright",
+"categorie": "shimmers",
+"fichier": "sounds/shimmers/shimmer-medium-bright.wav",
+"description": "A shimmer: a bright cloud of glassy glints.",
+"usages": [
+"Positive reveals: a result, a product, a logo",
+"Elements lighting up or being highlighted",
+"A quick highlight"
+],
+"mots": [
+"shimmer",
+"sparkle",
+"glint",
+"reveal",
+"magic",
+"bright",
+"medium",
+"natural"
+],
+"duree": 1.109,
+"propre": 0.998,
+"depart_ms": 0.0
+},
+{
+"id": "shimmer-medium-soft",
+"nom": "Shimmer, medium, soft",
+"categorie": "shimmers",
+"fichier": "sounds/shimmers/shimmer-medium-soft.wav",
+"description": "A shimmer: a few soft, glassy glints that ring out gently.",
+"usages": [
+"Gentle highlights: a feature, a benefit, a tick",
+"Elements lighting up or being highlighted",
+"A quick highlight"
+],
+"mots": [
+"shimmer",
+"sparkle",
+"glint",
+"reveal",
+"magic",
+"soft",
+"medium",
+"natural"
+],
+"duree": 1.13,
+"propre": 0.999,
+"depart_ms": 0.0
+},
+{
+"id": "shimmer-medium-sparkle",
+"nom": "Shimmer, medium, sparkle",
+"categorie": "shimmers",
+"fichier": "sounds/shimmers/shimmer-medium-sparkle.wav",
+"description": "A shimmer: a dense, tinkling sparkle, high and light.",
+"usages": [
+"Magic moments: something new, delightful or premium",
+"Elements lighting up or being highlighted",
+"A quick highlight"
+],
+"mots": [
+"shimmer",
+"sparkle",
+"glint",
+"reveal",
+"magic",
+"medium",
+"natural"
+],
+"duree": 1.105,
+"propre": 0.976,
+"depart_ms": 0.0
+},
+{
+"id": "shimmer-short-bright",
+"nom": "Shimmer, short, bright",
+"categorie": "shimmers",
+"fichier": "sounds/shimmers/shimmer-short-bright.wav",
+"description": "A short shimmer: a bright cloud of glassy glints.",
+"usages": [
+"Positive reveals: a result, a product, a logo",
+"Elements lighting up or being highlighted",
+"A quick highlight"
+],
+"mots": [
+"shimmer",
+"sparkle",
+"glint",
+"reveal",
+"magic",
+"bright",
+"short",
+"natural"
+],
+"duree": 0.511,
+"propre": 0.999,
+"depart_ms": 5.0
+},
+{
+"id": "shimmer-short-soft",
+"nom": "Shimmer, short, soft",
+"categorie": "shimmers",
+"fichier": "sounds/shimmers/shimmer-short-soft.wav",
+"description": "A short shimmer: a few soft, glassy glints that ring out gently.",
+"usages": [
+"Gentle highlights: a feature, a benefit, a tick",
+"Elements lighting up or being highlighted",
+"A quick highlight"
+],
+"mots": [
+"shimmer",
+"sparkle",
+"glint",
+"reveal",
+"magic",
+"soft",
+"short",
+"natural"
+],
+"duree": 0.478,
+"propre": 0.998,
+"depart_ms": 0.0
+},
+{
+"id": "shimmer-short-sparkle",
+"nom": "Shimmer, short, sparkle",
+"categorie": "shimmers",
+"fichier": "sounds/shimmers/shimmer-short-sparkle.wav",
+"description": "A short shimmer: a dense, tinkling sparkle, high and light.",
+"usages": [
+"Magic moments: something new, delightful or premium",
+"Elements lighting up or being highlighted",
+"A quick highlight"
+],
+"mots": [
+"shimmer",
+"sparkle",
+"glint",
+"reveal",
+"magic",
+"short",
+"natural"
+],
+"duree": 0.53,
+"propre": 0.883,
+"depart_ms": 0.0
+},
+{
+"id": "sting-airy-long",
+"nom": "Logo sting, airy, long",
+"categorie": "logo-stings",
+"fichier": "sounds/logo-stings/sting-airy-long.wav",
+"description": "An airy sting: air swelling slowly into a soft bell and glass tones that hang in a big room.",
+"usages": [
+"Calm, caring brands: health, wellbeing, finance",
+"Soft, elegant end cards",
+"Reflective or hopeful endings",
+"A logo that builds in over about a second"
+],
+"mots": [
+"sting",
+"logo",
+"reveal",
+"signature",
+"ending",
+"musical",
+"airy",
+"long",
+"natural"
+],
+"duree": 4.649,
+"propre": 0.999,
+"depart_ms": 335.0
+},
+{
+"id": "sting-airy-short",
+"nom": "Logo sting, airy, short",
+"categorie": "logo-stings",
+"fichier": "sounds/logo-stings/sting-airy-short.wav",
+"description": "An airy sting: a breath into a soft bell over hanging glass tones.",
+"usages": [
+"Calm, caring brands: health, wellbeing, finance",
+"Soft, elegant end cards",
+"Reflective or hopeful endings",
+"A logo that appears at once"
+],
+"mots": [
+"sting",
+"logo",
+"reveal",
+"signature",
+"ending",
+"musical",
+"airy",
+"short",
+"natural"
+],
+"duree": 3.14,
+"propre": 0.999,
+"depart_ms": 50.0
+},
+{
+"id": "sting-bold-long",
+"nom": "Logo sting, bold, long",
+"categorie": "logo-stings",
+"fichier": "sounds/logo-stings/sting-bold-long.wav",
+"description": "A bold sting: air building into a deep drum hit and a struck chord in a big hall.",
+"usages": [
+"Energetic, confident brands",
+"Big openings and launch films",
+"A title card that should land hard",
+"A logo that builds in over about a second"
+],
+"mots": [
+"sting",
+"logo",
+"reveal",
+"signature",
+"ending",
+"musical",
+"bold",
+"long",
+"natural"
+],
+"duree": 2.627,
+"propre": 0.999,
+"depart_ms": 375.0
+},
+{
+"id": "sting-bold-short",
+"nom": "Logo sting, bold, short",
+"categorie": "logo-stings",
+"fichier": "sounds/logo-stings/sting-bold-short.wav",
+"description": "A bold sting: a quick pull of air into a deep drum, a knock and a struck chord.",
+"usages": [
+"Energetic, confident brands",
+"Big openings and launch films",
+"A title card that should land hard",
+"A logo that appears at once"
+],
+"mots": [
+"sting",
+"logo",
+"reveal",
+"signature",
+"ending",
+"musical",
+"bold",
+"short",
+"natural"
+],
+"duree": 1.708,
+"propre": 1.0,
+"depart_ms": 90.0
+},
+{
+"id": "sting-bright-long",
+"nom": "Logo sting, bright, long",
+"categorie": "logo-stings",
+"fichier": "sounds/logo-stings/sting-bright-long.wav",
+"description": "A bright sting: glints climbing into a bell chord and a long, glittering shimmer.",
+"usages": [
+"Premium or tech brands",
+"A logo or product reveal that should sparkle",
+"Launches and announcements",
+"A logo that builds in over about a second"
+],
+"mots": [
+"sting",
+"logo",
+"reveal",
+"signature",
+"ending",
+"musical",
+"bright",
+"long",
+"natural"
+],
+"duree": 3.206,
+"propre": 0.999,
+"depart_ms": 745.0
+},
+{
+"id": "sting-bright-short",
+"nom": "Logo sting, bright, short",
+"categorie": "logo-stings",
+"fichier": "sounds/logo-stings/sting-bright-short.wav",
+"description": "A bright sting: glass glints into a bell chord, with a shimmer trailing off.",
+"usages": [
+"Premium or tech brands",
+"A logo or product reveal that should sparkle",
+"Launches and announcements",
+"A logo that appears at once"
+],
+"mots": [
+"sting",
+"logo",
+"reveal",
+"signature",
+"ending",
+"musical",
+"bright",
+"short",
+"natural"
+],
+"duree": 1.53,
+"propre": 1.0,
+"depart_ms": 60.0
+},
+{
+"id": "sting-minimal-long",
+"nom": "Logo sting, minimal, long",
+"categorie": "logo-stings",
+"fichier": "sounds/logo-stings/sting-minimal-long.wav",
+"description": "A minimal sting: a breath of air into a single bell over a soft low note.",
+"usages": [
+"Understated, elegant brands",
+"A quiet end card",
+"Calm films where a big sting would jar",
+"A logo that builds in over about a second"
+],
+"mots": [
+"sting",
+"logo",
+"reveal",
+"signature",
+"ending",
+"musical",
+"minimal",
+"long",
+"natural"
+],
+"duree": 2.222,
+"propre": 0.999,
+"depart_ms": 260.0
+},
+{
+"id": "sting-minimal-short",
+"nom": "Logo sting, minimal, short",
+"categorie": "logo-stings",
+"fichier": "sounds/logo-stings/sting-minimal-short.wav",
+"description": "A minimal sting: two kalimba notes, rising.",
+"usages": [
+"Understated, elegant brands",
+"A quiet end card",
+"Calm films where a big sting would jar",
+"A logo that appears at once"
+],
+"mots": [
+"sting",
+"logo",
+"reveal",
+"signature",
+"ending",
+"musical",
+"minimal",
+"short",
+"natural"
+],
+"duree": 1.263,
+"propre": 1.0,
+"depart_ms": 0.0
+},
+{
+"id": "sting-playful-long",
+"nom": "Logo sting, playful, long",
+"categorie": "logo-stings",
+"fichier": "sounds/logo-stings/sting-playful-long.wav",
+"description": "A playful sting: plucked strings bouncing in like a ball, landing on a bright chord with a pop.",
+"usages": [
+"Fun, consumer and family brands",
+"Apps, games and playful products",
+"Light-hearted endings",
+"A logo that builds in over about a second"
+],
+"mots": [
+"sting",
+"logo",
+"reveal",
+"signature",
+"ending",
+"musical",
+"playful",
+"long",
+"natural"
+],
+"duree": 2.028,
+"propre": 0.999,
+"depart_ms": 0.0
+},
+{
+"id": "sting-playful-short",
+"nom": "Logo sting, playful, short",
+"categorie": "logo-stings",
+"fichier": "sounds/logo-stings/sting-playful-short.wav",
+"description": "A playful sting: two plucks bounce into a bright pluck chord with a wood block and a bubble.",
+"usages": [
+"Fun, consumer and family brands",
+"Apps, games and playful products",
+"Light-hearted endings",
+"A logo that appears at once"
+],
+"mots": [
+"sting",
+"logo",
+"reveal",
+"signature",
+"ending",
+"musical",
+"playful",
+"short",
+"natural"
+],
+"duree": 1.237,
+"propre": 0.999,
+"depart_ms": 0.0
+},
+{
+"id": "sting-tech-long",
+"nom": "Logo sting, tech, long",
+"categorie": "logo-stings",
+"fichier": "sounds/logo-stings/sting-tech-long.wav",
+"description": "A tech sting: a scan sweeping up through data pips into a clean digital chord and a sparkle.",
+"usages": [
+"Software, SaaS and tech brands",
+"Product and feature launches",
+"Data, AI and digital services",
+"A logo that builds in over about a second"
+],
+"mots": [
+"sting",
+"logo",
+"reveal",
+"signature",
+"ending",
+"musical",
+"tech",
+"long",
+"natural"
+],
+"duree": 4.357,
+"propre": 0.988,
+"depart_ms": 0.0
+},
+{
+"id": "sting-tech-short",
+"nom": "Logo sting, tech, short",
+"categorie": "logo-stings",
+"fichier": "sounds/logo-stings/sting-tech-short.wav",
+"description": "A tech sting: a few data pips and a flick of glitch into a clean digital chord.",
+"usages": [
+"Software, SaaS and tech brands",
+"Product and feature launches",
+"Data, AI and digital services",
+"A logo that appears at once"
+],
+"mots": [
+"sting",
+"logo",
+"reveal",
+"signature",
+"ending",
+"musical",
+"tech",
+"short",
+"natural"
+],
+"duree": 3.143,
+"propre": 0.992,
+"depart_ms": 0.0
+},
+{
+"id": "sting-warm-long",
+"nom": "Logo sting, warm, long",
+"categorie": "logo-stings",
+"fichier": "sounds/logo-stings/sting-warm-long.wav",
+"description": "A warm marimba sting: a gentle run up into a rich chord that rings and settles.",
+"usages": [
+"Friendly, human brands",
+"A logo at the end of an explainer",
+"Warm, reassuring endings",
+"A logo that builds in over about a second"
+],
+"mots": [
+"sting",
+"logo",
+"reveal",
+"signature",
+"ending",
+"musical",
+"warm",
+"long",
+"natural"
+],
+"duree": 2.476,
+"propre": 1.0,
+"depart_ms": 0.0
+},
+{
+"id": "sting-warm-short",
+"nom": "Logo sting, warm, short",
+"categorie": "logo-stings",
+"fichier": "sounds/logo-stings/sting-warm-short.wav",
+"description": "A warm marimba sting: a quick roll up into a rich, rounded chord.",
+"usages": [
+"Friendly, human brands",
+"A logo at the end of an explainer",
+"Warm, reassuring endings",
+"A logo that appears at once"
+],
+"mots": [
+"sting",
+"logo",
+"reveal",
+"signature",
+"ending",
+"musical",
+"warm",
+"short",
+"natural"
+],
+"duree": 1.672,
+"propre": 1.0,
+"depart_ms": 0.0
+},
+{
+"id": "celebration-applause-big",
+"nom": "Applause, a crowd",
+"categorie": "celebration",
+"fichier": "sounds/celebration/celebration-applause-big.wav",
+"description": "A crowd applauding in a hall.",
+"usages": [
+"A big achievement or launch",
+"An award, an event, a stage",
+"Celebrating with customers or a community"
+],
+"mots": [
+"celebration",
+"party",
+"success",
+"applause big",
+"applause",
+"clapping",
+"crowd",
+"natural"
+],
+"duree": 4.577,
+"propre": 0.485,
+"depart_ms": 0.0
+},
+{
+"id": "celebration-applause-small",
+"nom": "Applause, a few people",
+"categorie": "celebration",
+"fichier": "sounds/celebration/celebration-applause-small.wav",
+"description": "A few people applauding warmly.",
+"usages": [
+"Praise for a person or a team",
+"A small win or a milestone",
+"A presentation or a demo ending"
+],
+"mots": [
+"celebration",
+"party",
+"success",
+"applause small",
+"applause",
+"clapping",
+"crowd",
+"natural"
+],
+"duree": 2.938,
+"propre": 0.707,
+"depart_ms": 0.0
+},
+{
+"id": "celebration-confetti",
+"nom": "Confetti burst",
+"categorie": "celebration",
+"fichier": "sounds/celebration/celebration-confetti.wav",
+"description": "A burst of confetti: a soft puff, then tiny paper flakes falling.",
+"usages": [
+"Confetti falling on screen",
+"A success moment lingering",
+"Celebrations and parties"
+],
+"mots": [
+"celebration",
+"party",
+"success",
+"confetti",
+"natural"
+],
+"duree": 2.05,
+"propre": 0.742,
+"depart_ms": 0.0
+},
+{
+"id": "celebration-fireworks",
+"nom": "Firework",
+"categorie": "celebration",
+"fichier": "sounds/celebration/celebration-fireworks.wav",
+"description": "A firework: a rocket whistling up, a boom and a crackling shower.",
+"usages": [
+"Big launches and grand openings",
+"New year, festivals and records",
+"A grand finale"
+],
+"mots": [
+"celebration",
+"party",
+"success",
+"fireworks",
+"natural"
+],
+"duree": 3.334,
+"propre": 0.043,
+"depart_ms": 45.0
+},
+{
+"id": "celebration-popper",
+"nom": "Party popper",
+"categorie": "celebration",
+"fichier": "sounds/celebration/celebration-popper.wav",
+"description": "A party popper: a sharp pop and streamers rustling out.",
+"usages": [
+"Congratulations, birthdays, anniversaries",
+"A celebration starting",
+"A new feature or milestone unveiled"
+],
+"mots": [
+"celebration",
+"party",
+"success",
+"popper",
+"natural"
+],
+"duree": 0.953,
+"propre": 0.423,
+"depart_ms": 0.0
+},
+{
+"id": "time-alarm",
+"nom": "Alarm clock",
+"categorie": "time",
+"fichier": "sounds/time/time-alarm.wav",
+"description": "An alarm clock ringing: a hammer rattling between two bells.",
+"usages": [
+"Wake-up calls, reminders",
+"A problem demanding attention",
+"Starting the day"
+],
+"mots": [
+"time",
+"clock",
+"alarm",
+"natural"
+],
+"duree": 2.314,
+"propre": 1.0,
+"depart_ms": 0.0
+},
+{
+"id": "time-clock",
+"nom": "Clock ticking",
+"categorie": "time",
+"fichier": "sounds/time/time-clock.wav",
+"description": "A clock ticking: tick, tock, once a second.",
+"usages": [
+"Time passing, waiting",
+"Saving time, deadlines, schedules",
+"Loop it under a scene"
+],
+"mots": [
+"time",
+"clock",
+"natural"
+],
+"duree": 3.037,
+"propre": 0.996,
+"depart_ms": 0.0
+},
+{
+"id": "time-clock-fast",
+"nom": "Fast ticking",
+"categorie": "time",
+"fichier": "sounds/time/time-clock-fast.wav",
+"description": "Fast, urgent ticking: twice a second.",
+"usages": [
+"Time running out, urgency",
+"A deadline approaching",
+"Tension before a reveal"
+],
+"mots": [
+"time",
+"clock",
+"clock fast",
+"natural"
+],
+"duree": 2.534,
+"propre": 0.987,
+"depart_ms": 0.0
+},
+{
+"id": "time-countdown",
+"nom": "3-2-1 countdown",
+"categorie": "time",
+"fichier": "sounds/time/time-countdown.wav",
+"description": "A countdown: three beeps a second apart, then a higher beep on go.",
+"usages": [
+"3, 2, 1, go: launches and starts",
+"Counting down to a reveal",
+"Races and challenges"
+],
+"mots": [
+"time",
+"clock",
+"countdown",
+"beep",
+"321",
+"digital"
+],
+"duree": 3.604,
+"propre": 0.993,
+"depart_ms": 0.0
+},
+{
+"id": "time-stopwatch",
+"nom": "Stopwatch",
+"categorie": "time",
+"fichier": "sounds/time/time-stopwatch.wav",
+"description": "A stopwatch: a click to start, fine ticking, a click to stop.",
+"usages": [
+"Timing something: speed, records, races",
+"How long something takes",
+"Quick results"
+],
+"mots": [
+"time",
+"clock",
+"stopwatch",
+"natural"
+],
+"duree": 1.628,
+"propre": 0.943,
+"depart_ms": 0.0
+},
+{
+"id": "time-timer",
+"nom": "Timer done",
+"categorie": "time",
+"fichier": "sounds/time/time-timer.wav",
+"description": "A timer finishing: a click and a bright ting-ting.",
+"usages": [
+"Time's up, done, ready",
+"Cooking and processes finishing",
+"A task complete"
+],
+"mots": [
+"time",
+"clock",
+"timer",
+"natural"
+],
+"duree": 1.102,
+"propre": 0.999,
+"depart_ms": 0.0
+},
+{
+"id": "money-card-tap",
+"nom": "Card payment tap",
+"categorie": "money",
+"fichier": "sounds/money/money-card-tap.wav",
+"description": "A contactless card tapped on a reader, and its beep.",
+"usages": [
+"Paying by card or phone",
+"Checkout and payments",
+"A transaction approved"
+],
+"mots": [
+"money",
+"cash",
+"payment",
+"card tap",
+"natural"
+],
+"duree": 0.274,
+"propre": 0.979,
+"depart_ms": 0.0
+},
+{
+"id": "money-coin-drop",
+"nom": "Coin drop",
+"categorie": "money",
+"fichier": "sounds/money/money-coin-drop.wav",
+"description": "A coin dropped on a table: it rings, bounces and rattles flat.",
+"usages": [
+"A saving or a small payment",
+"Tips, change, a coin of the realm",
+"One coin landing on a graph or pile"
+],
+"mots": [
+"money",
+"cash",
+"payment",
+"coin drop",
+"coin",
+"natural"
+],
+"duree": 0.681,
+"propre": 0.701,
+"depart_ms": 0.0
+},
+{
+"id": "money-coin-spin",
+"nom": "Coin spinning",
+"categorie": "money",
+"fichier": "sounds/money/money-coin-spin.wav",
+"description": "A coin spinning on a table, rattling faster until it lies still.",
+"usages": [
+"A decision hanging: a coin toss",
+"Money in motion",
+"Waiting for a result"
+],
+"mots": [
+"money",
+"cash",
+"payment",
+"coin spin",
+"coin",
+"natural"
+],
+"duree": 2.065,
+"propre": 0.484,
+"depart_ms": 0.0
+},
+{
+"id": "money-coin-stack",
+"nom": "Coins stacking",
+"categorie": "money",
+"fichier": "sounds/money/money-coin-stack.wav",
+"description": "Coins set down on a stack, one by one: short, dry chinks.",
+"usages": [
+"Savings growing step by step",
+"Counting coins, adding up",
+"A stack chart rising"
+],
+"mots": [
+"money",
+"cash",
+"payment",
+"coin stack",
+"coin",
+"natural"
+],
+"duree": 0.865,
+"propre": 0.999,
+"depart_ms": 0.0
+},
+{
+"id": "money-coins-pour",
+"nom": "Coins pouring",
+"categorie": "money",
+"fichier": "sounds/money/money-coins-pour.wav",
+"description": "A handful of coins poured onto a pile: a dense, short clatter.",
+"usages": [
+"Savings, revenue or rewards piling up",
+"A jackpot or a big win",
+"Money flowing in"
+],
+"mots": [
+"money",
+"cash",
+"payment",
+"coins pour",
+"coin",
+"natural"
+],
+"duree": 1.125,
+"propre": 0.945,
+"depart_ms": 5.0
+},
+{
+"id": "money-notes",
+"nom": "Counting notes",
+"categorie": "money",
+"fichier": "sounds/money/money-notes.wav",
+"description": "Banknotes being counted, flicked through one by one.",
+"usages": [
+"Counting money, cash payments",
+"Wages, budgets and costs",
+"Saving up"
+],
+"mots": [
+"money",
+"cash",
+"payment",
+"notes",
+"natural"
+],
+"duree": 0.808,
+"propre": 0.827,
+"depart_ms": 0.0
+},
+{
+"id": "money-register",
+"nom": "Cash register",
+"categorie": "money",
+"fichier": "sounds/money/money-register.wav",
+"description": "A cash register: a key, the bell's ching and the drawer sliding open.",
+"usages": [
+"A sale made, revenue in",
+"Ka-ching: profit, pricing and offers",
+"Shops and retail"
+],
+"mots": [
+"money",
+"cash",
+"payment",
+"register",
+"natural"
+],
+"duree": 0.912,
+"propre": 0.842,
+"depart_ms": 0.0
+},
+{
+"id": "digital-blip-clear",
+"nom": "Blip, clear",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-blip-clear.wav",
+"description": "A clean, bright blip.",
+"usages": [
+"Small digital events: a data point, a selection",
+"A cursor or highlight moving between items",
+"Status changes"
+],
+"mots": [
+"digital",
+"blip",
+"clear",
+"tech",
+"data"
+],
+"duree": 0.163,
+"propre": 0.963,
+"depart_ms": 0.0
+},
+{
+"id": "digital-blip-subtle",
+"nom": "Blip, subtle",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-blip-subtle.wav",
+"description": "A soft, low digital blip.",
+"usages": [
+"Small digital events: a data point, a selection",
+"A cursor or highlight moving between items",
+"Status changes"
+],
+"mots": [
+"digital",
+"blip",
+"subtle",
+"tech",
+"data"
+],
+"duree": 0.137,
+"propre": 0.988,
+"depart_ms": 0.0
+},
+{
+"id": "digital-breach",
+"nom": "Security breach",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-breach.wav",
+"description": "A security breach: an urgent two-tone alarm, three times.",
+"usages": [
+"A security breach or threat detected",
+"A system alert or alarm",
+"Something urgent going wrong"
+],
+"mots": [
+"digital",
+"glitch",
+"breach",
+"alert",
+"security",
+"tech"
+],
+"duree": 0.924,
+"propre": 0.998,
+"depart_ms": 0.0
+},
+{
+"id": "digital-corrupt",
+"nom": "Data corrupting",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-corrupt.wav",
+"description": "Data corrupting: a slice of data stuttering, crushed and smeared.",
+"usages": [
+"A data error or a corrupted file",
+"A screen or text breaking up",
+"Glitch transitions"
+],
+"mots": [
+"digital",
+"glitch",
+"corrupt",
+"static",
+"error",
+"tech"
+],
+"duree": 0.649,
+"propre": 0.817,
+"depart_ms": 0.0
+},
+{
+"id": "digital-decrypt",
+"nom": "Decrypted",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-decrypt.wav",
+"description": "Decrypted: a scramble slowing and resolving into a clean, rising chime.",
+"usages": [
+"Decrypted, unlocked, access granted",
+"A password cracked or a code solved",
+"Data made safe"
+],
+"mots": [
+"digital",
+"glitch",
+"decrypt",
+"static",
+"error",
+"tech"
+],
+"duree": 1.262,
+"propre": 0.901,
+"depart_ms": 0.0
+},
+{
+"id": "digital-denied",
+"nom": "Access denied",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-denied.wav",
+"description": "Access denied: two short, low buzzes.",
+"usages": [
+"Access denied, a wrong password, a blocked action",
+"A security block or firewall",
+"A rejected payment or login"
+],
+"mots": [
+"digital",
+"glitch",
+"denied",
+"alert",
+"security",
+"tech"
+],
+"duree": 0.35,
+"propre": 0.795,
+"depart_ms": 0.0
+},
+{
+"id": "digital-glitch-clear",
+"nom": "Glitch, clear",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-glitch-clear.wav",
+"description": "A crisp little glitch, stepping in pitch.",
+"usages": [
+"A digital error or interference",
+"A screen or text glitching",
+"Switching between digital states"
+],
+"mots": [
+"digital",
+"glitch",
+"clear",
+"tech",
+"data"
+],
+"duree": 0.24,
+"propre": 0.772,
+"depart_ms": 0.0
+},
+{
+"id": "digital-glitch-subtle",
+"nom": "Glitch, subtle",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-glitch-subtle.wav",
+"description": "A gentle, clean stutter.",
+"usages": [
+"A digital error or interference",
+"A screen or text glitching",
+"Switching between digital states"
+],
+"mots": [
+"digital",
+"glitch",
+"subtle",
+"tech",
+"data"
+],
+"duree": 0.164,
+"propre": 0.773,
+"depart_ms": 0.0
+},
+{
+"id": "digital-hacker",
+"nom": "Hacker chatter",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-hacker.wav",
+"description": "Hacker chatter: a terminal pouring out data in tiny ticks and blips.",
+"usages": [
+"Hacking, code running, a terminal at work",
+"Data being extracted or analysed",
+"Cyber security scenes"
+],
+"mots": [
+"digital",
+"glitch",
+"hacker",
+"static",
+"error",
+"tech"
+],
+"duree": 1.569,
+"propre": 0.592,
+"depart_ms": 0.0
+},
+{
+"id": "digital-interference",
+"nom": "Interference",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-interference.wav",
+"description": "Electrical interference: a buzz stuttering on and off with crackle.",
+"usages": [
+"A signal being disrupted or hacked",
+"Faulty electronics or a power problem",
+"Tension in a tech scene"
+],
+"mots": [
+"digital",
+"glitch",
+"interference",
+"static",
+"error",
+"tech"
+],
+"duree": 0.866,
+"propre": 0.748,
+"depart_ms": 0.0
+},
+{
+"id": "digital-power-down",
+"nom": "Power down",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-power-down.wav",
+"description": "A device powering down: a click, then its hum sinking away.",
+"usages": [
+"A device or screen switching off",
+"Shutting down, ending a session",
+"Losing power, running out"
+],
+"mots": [
+"digital",
+"power",
+"device",
+"power down",
+"on off",
+"tech"
+],
+"duree": 0.882,
+"propre": 0.952,
+"depart_ms": 0.0
+},
+{
+"id": "digital-power-up",
+"nom": "Power up",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-power-up.wav",
+"description": "A device powering up: a click, its hum rising, a ping when it's ready.",
+"usages": [
+"A device or screen switching on",
+"A system starting up, going live",
+"Energy, launch, getting going"
+],
+"mots": [
+"digital",
+"power",
+"device",
+"power up",
+"on off",
+"tech"
+],
+"duree": 1.131,
+"propre": 0.906,
+"depart_ms": 0.0
+},
+{
+"id": "digital-process-clear",
+"nom": "Process, clear",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-process-clear.wav",
+"description": "Busy processing: a bright, steady run of pips.",
+"usages": [
+"Something loading or computing",
+"Data being processed",
+"AI or automation at work"
+],
+"mots": [
+"digital",
+"process",
+"clear",
+"tech",
+"data"
+],
+"duree": 1.098,
+"propre": 0.764,
+"depart_ms": 75.0
+},
+{
+"id": "digital-process-subtle",
+"nom": "Process, subtle",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-process-subtle.wav",
+"description": "Quiet processing: a soft run of tiny pips.",
+"usages": [
+"Something loading or computing",
+"Data being processed",
+"AI or automation at work"
+],
+"mots": [
+"digital",
+"process",
+"subtle",
+"tech",
+"data"
+],
+"duree": 1.119,
+"propre": 0.665,
+"depart_ms": 95.0
+},
+{
+"id": "digital-radio",
+"nom": "Radio tuning",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-radio.wav",
+"description": "A radio being tuned: static, whistles sweeping past, snatches of stations.",
+"usages": [
+"Searching for a signal, scanning channels",
+"Retro or broadcast moments",
+"Something tuning in to the right answer"
+],
+"mots": [
+"digital",
+"glitch",
+"radio",
+"static",
+"error",
+"tech"
+],
+"duree": 1.625,
+"propre": 0.724,
+"depart_ms": 15.0
+},
+{
+"id": "digital-scan-clear",
+"nom": "Scan, clear",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-scan-clear.wav",
+"description": "A clean scan: a defined tone gliding up, pulsing.",
+"usages": [
+"Scanning a document, face or code",
+"A progress sweep or a search",
+"Analysing or reading data"
+],
+"mots": [
+"digital",
+"scan",
+"clear",
+"tech",
+"data"
+],
+"duree": 0.837,
+"propre": 0.994,
+"depart_ms": 5.0
+},
+{
+"id": "digital-scan-subtle",
+"nom": "Scan, subtle",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-scan-subtle.wav",
+"description": "A soft scan: a gentle tone gliding up with slow pulses.",
+"usages": [
+"Scanning a document, face or code",
+"A progress sweep or a search",
+"Analysing or reading data"
+],
+"mots": [
+"digital",
+"scan",
+"subtle",
+"tech",
+"data"
+],
+"duree": 0.841,
+"propre": 0.997,
+"depart_ms": 5.0
+},
+{
+"id": "digital-scramble",
+"nom": "Scramble",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-scramble.wav",
+"description": "Scrambling: rapid random pips, like text decoding.",
+"usages": [
+"Text or code decoding or scrambling",
+"Passwords and encryption",
+"Data being shuffled"
+],
+"mots": [
+"digital",
+"glitch",
+"scramble",
+"static",
+"error",
+"tech"
+],
+"duree": 0.955,
+"propre": 0.739,
+"depart_ms": 0.0
+},
+{
+"id": "digital-signal-drop",
+"nom": "Signal drop",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-signal-drop.wav",
+"description": "A signal failing: a tone stuttering, sagging and cutting out.",
+"usages": [
+"A connection lost: a call, a stream, a network",
+"Something switching off or failing",
+"The moment before a cut to black"
+],
+"mots": [
+"digital",
+"glitch",
+"signal drop",
+"static",
+"error",
+"tech"
+],
+"duree": 0.793,
+"propre": 0.96,
+"depart_ms": 0.0
+},
+{
+"id": "digital-static",
+"nom": "TV static",
+"categorie": "digital",
+"fichier": "sounds/digital/digital-static.wav",
+"description": "A burst of TV static: bright snow with a faint buzz in it.",
+"usages": [
+"A screen fuzzing or switching channel",
+"A glitchy transition between scenes",
+"Lost signal or old technology"
+],
+"mots": [
+"digital",
+"glitch",
+"static",
+"error",
+"tech"
+],
+"duree": 0.646,
+"propre": 0.528,
+"depart_ms": 0.0
+},
+{
+"id": "data-bar-grow",
+"nom": "Bar growing",
+"categorie": "data",
+"fichier": "sounds/data/data-bar-grow.wav",
+"description": "A quick upward swish that lands on a tick: a bar growing to its value.",
+"usages": [
+"A bar in a chart growing",
+"A level meter rising",
+"A value being set"
+],
+"mots": [
+"data",
+"bar",
+"numbers",
+"chart",
+"natural"
+],
+"duree": 0.35,
+"propre": 0.965,
+"depart_ms": 15.0
+},
+{
+"id": "data-chart-reveal",
+"nom": "Chart reveal",
+"categorie": "data",
+"fichier": "sounds/data/data-chart-reveal.wav",
+"description": "A soft swell with a few glints: a chart appearing.",
+"usages": [
+"A chart or graph appearing",
+"A dashboard revealing",
+"A set of results arriving"
+],
+"mots": [
+"data",
+"chart",
+"numbers",
+"natural"
+],
+"duree": 0.833,
+"propre": 0.955,
+"depart_ms": 45.0
+},
+{
+"id": "data-countup-long",
+"nom": "Count-up, long",
+"categorie": "data",
+"fichier": "sounds/data/data-countup-long.wav",
+"description": "A long count-up of about 2.2 seconds.",
+"usages": [
+"A statistic counting up to its value",
+"A percentage climbing",
+"A price or total adding up"
+],
+"mots": [
+"data",
+"countup",
+"long",
+"numbers",
+"chart",
+"natural"
+],
+"duree": 2.219,
+"propre": 0.816,
+"depart_ms": 0.0
+},
+{
+"id": "data-countup-medium",
+"nom": "Count-up, medium",
+"categorie": "data",
+"fichier": "sounds/data/data-countup-medium.wav",
+"description": "A count-up of about 1.2 seconds: ticks that speed up and settle.",
+"usages": [
+"A statistic counting up to its value",
+"A percentage climbing",
+"A price or total adding up"
+],
+"mots": [
+"data",
+"countup",
+"medium",
+"numbers",
+"chart",
+"natural"
+],
+"duree": 1.222,
+"propre": 0.825,
+"depart_ms": 0.0
+},
+{
+"id": "data-countup-short",
+"nom": "Count-up, short",
+"categorie": "data",
+"fichier": "sounds/data/data-countup-short.wav",
+"description": "A short count-up: ticks that speed up and settle, about 0.6 seconds.",
+"usages": [
+"A statistic counting up to its value",
+"A percentage climbing",
+"A price or total adding up"
+],
+"mots": [
+"data",
+"countup",
+"short",
+"numbers",
+"chart",
+"natural"
+],
+"duree": 0.621,
+"propre": 0.845,
+"depart_ms": 0.0
+},
+{
+"id": "data-decrease-long",
+"nom": "Count-down, long",
+"categorie": "data",
+"fichier": "sounds/data/data-decrease-long.wav",
+"description": "A long count-down of about 2.2 seconds.",
+"usages": [
+"A cost, price or time coming down",
+"Risks, errors or waste falling",
+"Counting down to zero"
+],
+"mots": [
+"data",
+"decrease",
+"long",
+"numbers",
+"chart",
+"natural"
+],
+"duree": 2.221,
+"propre": 0.66,
+"depart_ms": 0.0
+},
+{
+"id": "data-decrease-medium",
+"nom": "Count-down, medium",
+"categorie": "data",
+"fichier": "sounds/data/data-decrease-medium.wav",
+"description": "A count-down of about 1.2 seconds: a value easing down.",
+"usages": [
+"A cost, price or time coming down",
+"Risks, errors or waste falling",
+"Counting down to zero"
+],
+"mots": [
+"data",
+"decrease",
+"medium",
+"numbers",
+"chart",
+"natural"
+],
+"duree": 1.221,
+"propre": 0.809,
+"depart_ms": 0.0
+},
+{
+"id": "data-decrease-short",
+"nom": "Count-down, short",
+"categorie": "data",
+"fichier": "sounds/data/data-decrease-short.wav",
+"description": "A short count-down: ticks that speed up and settle, falling a little, about 0.6 seconds.",
+"usages": [
+"A cost, price or time coming down",
+"Risks, errors or waste falling",
+"Counting down to zero"
+],
+"mots": [
+"data",
+"decrease",
+"short",
+"numbers",
+"chart",
+"natural"
+],
+"duree": 0.62,
+"propre": 0.901,
+"depart_ms": 0.0
+},
+{
+"id": "data-number-land",
+"nom": "Number landing",
+"categorie": "data",
+"fichier": "sounds/data/data-number-land.wav",
+"description": "A woody knock with a small, bright ping: a number landing.",
+"usages": [
+"The final number of a count-up landing",
+"A key figure appearing",
+"A result confirmed"
+],
+"mots": [
+"data",
+"land",
+"numbers",
+"chart",
+"natural"
+],
+"duree": 0.233,
+"propre": 0.993,
+"depart_ms": 0.0
+},
+{
+"id": "data-progress-long",
+"nom": "Progress fill, long",
+"categorie": "data",
+"fichier": "sounds/data/data-progress-long.wav",
+"description": "A two-second progress fill.",
+"usages": [
+"A progress bar filling",
+"Loading or uploading",
+"A goal being reached"
+],
+"mots": [
+"data",
+"progress",
+"long",
+"numbers",
+"chart",
+"natural"
+],
+"duree": 1.976,
+"propre": 0.533,
+"depart_ms": 20.0
+},
+{
+"id": "data-progress-short",
+"nom": "Progress fill, short",
+"categorie": "data",
+"fichier": "sounds/data/data-progress-short.wav",
+"description": "A one-second progress fill: rising air with soft ticks filling in.",
+"usages": [
+"A progress bar filling",
+"Loading or uploading",
+"A goal being reached"
+],
+"mots": [
+"data",
+"progress",
+"short",
+"numbers",
+"chart",
+"natural"
+],
+"duree": 0.992,
+"propre": 0.719,
+"depart_ms": 35.0
+},
+{
+"id": "data-tick",
+"nom": "Count tick",
+"categorie": "data",
+"fichier": "sounds/data/data-tick.wav",
+"description": "A single soft, woody tick: one step of a number changing.",
+"usages": [
+"A number stepping up or down",
+"Each value of a counter (repeat it, a little varied)",
+"Chart points appearing one by one"
+],
+"mots": [
+"data",
+"tick",
+"numbers",
+"chart",
+"natural"
+],
+"duree": 0.018,
+"propre": 0.712,
+"depart_ms": 0.0
+}
+]

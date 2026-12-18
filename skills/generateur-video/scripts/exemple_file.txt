@@ -1,0 +1,3 @@
+# image | texte | format | durée
+mes_images/ile_image_de_depart.png | A small pirate island village at sunset, the camera slowly glides forward over the water toward the wooden pier, gentle waves sparkle, the flag on the lighthouse flutters in the wind, a small boat rocks softly | horizontal | 5
+A giant sea serpent rises out of a stormy ocean next to a pirate ship, lightning flashes in dark clouds, huge waves crash, dramatic cinematic shot, highly detailed | shorts | 5
