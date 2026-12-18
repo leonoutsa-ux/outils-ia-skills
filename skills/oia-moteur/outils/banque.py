@@ -17,7 +17,7 @@ import argparse, json, os, re, shutil, subprocess, sys
 import numpy as np
 
 ICI = os.path.dirname(os.path.abspath(__file__))
-KIT = os.environ.get("OIA_KIT", os.path.expanduser("~/oia/src/sfx-kit"))
+KIT = os.environ.get("OIA_KIT", os.environ.get("OIA", os.path.expanduser("~/oia")) + "/src/sfx-kit")
 
 
 def charger():

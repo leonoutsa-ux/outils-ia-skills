@@ -8,7 +8,7 @@ from PIL import Image, ImageDraw, ImageFont
 ICI = os.path.dirname(os.path.abspath(__file__))
 POLICE = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 POLICE_N = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
-MODELE_VLM = os.environ.get("OIA_MODELES", os.path.expanduser("~/oia/modeles")) + "/qwen3-vl-2b"
+MODELE_VLM = os.environ.get("OIA_MODELES", os.environ.get("OIA", os.path.expanduser("~/oia")) + "/modeles") + "/qwen3-vl-2b"
 BAREME = os.path.join(ICI, "bareme_yeux.json")
 
 # Palette de la charte Ruin Seas (ruin-seas-charte/charte.txt, section 02)
