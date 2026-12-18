@@ -12,7 +12,7 @@ comparée au son d'origine (fidélité en dB).
 """
 import argparse, json, os, subprocess, sys, tempfile, time
 
-DOSSIER = os.environ.get("OIA_MODELES", os.path.expanduser("~/oia/modeles")) + "/demucs"
+DOSSIER = os.environ.get("OIA_MODELES", os.environ.get("OIA", os.path.expanduser("~/oia")) + "/modeles") + "/demucs"
 HF = "https://huggingface.co/adefossez/HTDemucs/resolve/main/"
 FICHIERS = ["955717e8.safetensors", "955717e8.json", "htdemucs.yaml", "README.md"]
 NOMS = {"drums": "batterie", "bass": "basse", "other": "instruments", "vocals": "voix"}

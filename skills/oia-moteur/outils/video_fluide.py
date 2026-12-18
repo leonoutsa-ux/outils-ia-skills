@@ -15,7 +15,7 @@ import argparse, json, os, subprocess, sys, time
 
 import numpy as np
 
-DOSSIER = os.environ.get("OIA_MODELES", os.path.expanduser("~/oia/modeles")) + "/rife"
+DOSSIER = os.environ.get("OIA_MODELES", os.environ.get("OIA", os.path.expanduser("~/oia")) + "/modeles") + "/rife"
 HF = "https://huggingface.co/TensorForger/RIFE-safetensors/resolve/main/"
 
 

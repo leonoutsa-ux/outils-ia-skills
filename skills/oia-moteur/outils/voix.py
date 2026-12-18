@@ -18,7 +18,7 @@ KOKORO_VOIX = {"en": ["af_heart", "af_bella", "af_nicole", "am_michael", "am_fen
                "fr": ["ff_siwis"]}
 SUPER_VOIX = ["F1", "F2", "F3", "F4", "F5", "M1", "M2", "M3", "M4", "M5"]
 
-MODELES = os.environ.get("OIA_MODELES", os.path.expanduser("~/oia/modeles"))
+MODELES = os.environ.get("OIA_MODELES", os.environ.get("OIA", os.path.expanduser("~/oia")) + "/modeles")
 
 
 def lire_supertonic(texte, langue, voix, vitesse):

@@ -24,7 +24,7 @@ warnings.filterwarnings("ignore")
 import numpy as np
 
 ICI = os.path.dirname(os.path.abspath(__file__))
-MODELES = os.environ.get("OIA_MODELES", os.path.expanduser("~/oia/modeles"))
+MODELES = os.environ.get("OIA_MODELES", os.environ.get("OIA", os.path.expanduser("~/oia")) + "/modeles")
 SR = 44100
 HOMMES, FEMMES = ["M1", "M2", "M3", "M4", "M5"], ["F1", "F2", "F3", "F4", "F5"]
 # rôle : (genre par défaut, plage de hauteur en demi-tons, vitesse, effet)

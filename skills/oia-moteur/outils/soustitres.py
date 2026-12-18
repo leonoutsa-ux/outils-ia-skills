@@ -45,7 +45,7 @@ def main():
     a = p.parse_args()
     from faster_whisper import WhisperModel
     t = time.time()
-    local = os.environ.get("OIA_MODELES", os.path.expanduser("~/oia/modeles")) + "/whisper-turbo"
+    local = os.environ.get("OIA_MODELES", os.environ.get("OIA", os.path.expanduser("~/oia")) + "/modeles") + "/whisper-turbo"
     nom = "small" if a.modele != "turbo" else (local if os.path.isfile(local + "/model.bin") else "large-v3-turbo")
     modele = WhisperModel(nom, device="cpu",
                           compute_type="int8", cpu_threads=os.cpu_count())

@@ -10,7 +10,7 @@ Modèles : precis (birefnet-general, défaut), leger (birefnet-general-lite), si
 """
 import argparse, os, time, warnings
 warnings.filterwarnings("ignore")
-os.environ.setdefault("U2NET_HOME", os.environ.get("OIA_MODELES", os.path.expanduser("~/oia/modeles")) + "/rembg")
+os.environ.setdefault("U2NET_HOME", os.environ.get("OIA_MODELES", os.environ.get("OIA", os.path.expanduser("~/oia")) + "/modeles") + "/rembg")
 os.environ.setdefault("OMP_NUM_THREADS", str(os.cpu_count()))
 from PIL import Image
 

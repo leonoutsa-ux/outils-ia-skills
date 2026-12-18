@@ -17,7 +17,7 @@ Glossaire : glossaire.csv (colonnes fr,en,es,pt ; une case vide = ne pas traduir
 import argparse, csv, hashlib, json, os, re, sys, time
 
 ICI = os.path.dirname(os.path.abspath(__file__))
-_M = os.environ.get("OIA_MODELES", os.path.expanduser("~/oia/modeles")) + "/traduction/"
+_M = os.environ.get("OIA_MODELES", os.environ.get("OIA", os.path.expanduser("~/oia")) + "/modeles") + "/traduction/"
 MODELES = {"fort": _M + "qwen3-8b-q4_k_m.gguf",                    # Qwen3-8B, Apache 2.0
            "rapide": _M + "qwen3-4b-instruct-2507-q4_k_m.gguf"}    # Qwen3-4B 2507, Apache 2.0
 PY_LLM = os.environ.get("OIA", os.path.expanduser("~/oia")) + "/venv-llm/bin/python"

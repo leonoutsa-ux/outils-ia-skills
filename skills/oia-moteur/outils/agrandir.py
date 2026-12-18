@@ -13,7 +13,7 @@ warnings.filterwarnings("ignore")
 import numpy as np, torch
 from PIL import Image
 
-DOSSIER = os.environ.get("OIA_MODELES", os.path.expanduser("~/oia/modeles")) + "/realesrgan"
+DOSSIER = os.environ.get("OIA_MODELES", os.environ.get("OIA", os.path.expanduser("~/oia")) + "/modeles") + "/realesrgan"
 BASE = "https://github.com/xinntao/Real-ESRGAN/releases/download/"
 MODELES = {"photo": "v0.1.0/RealESRGAN_x4plus.pth", "dessin": "v0.2.2.4/RealESRGAN_x4plus_anime_6B.pth",
            "rapide": "v0.2.5.0/realesr-general-x4v3.pth"}

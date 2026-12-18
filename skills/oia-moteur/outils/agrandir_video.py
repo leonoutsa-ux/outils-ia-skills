@@ -14,7 +14,7 @@ import argparse, json, os, subprocess, sys, time, urllib.request
 import numpy as np
 
 ICI = os.path.dirname(os.path.abspath(__file__))
-DOSSIER = os.environ.get("OIA_MODELES", os.path.expanduser("~/oia/modeles")) + "/realesrgan"
+DOSSIER = os.environ.get("OIA_MODELES", os.environ.get("OIA", os.path.expanduser("~/oia")) + "/modeles") + "/realesrgan"
 BASE = "https://github.com/xinntao/Real-ESRGAN/releases/download/"
 MODELES = {"video": "v0.2.5.0/realesr-animevideov3.pth", "photo": "v0.2.5.0/realesr-general-x4v3.pth"}
 
