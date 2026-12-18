@@ -150,6 +150,39 @@ if [ $VERIF = 0 ] && [ ! -s $M/oreille/utmos/utmos22_strong_step7459_v1.pt ]; th
 fi
 # les yeux (regarder) n'ont besoin d'aucun modèle : ffmpeg + OpenCV + Pillow + scikit-image, déjà installés plus haut
 
+echo "== Outils Roblox : code Luau (selene, StyLua, Rojo, Lune, Wally : MPL 2.0 ; luau-lsp, Luau, darklua : MIT), atelier 3D (Blender, GPL-3 ; xatlas, MIT), animation (MediaPipe Pose, Apache 2.0)"
+RB=$OIA/outils-roblox/bin
+GH=https://github.com
+POSE=https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_heavy/float16/latest/pose_landmarker_heavy.task
+# fichiers de version officiels de chaque projet (les pages web de GitHub sont fermées ici, pas ces liens directs)
+ZIPS="$GH/Kampfkarren/selene/releases/download/0.33.0/selene-0.33.0-linux.zip
+$GH/JohnnyMorganz/StyLua/releases/download/v2.7.0/stylua-linux-x86_64.zip
+$GH/JohnnyMorganz/luau-lsp/releases/download/1.71.0/luau-lsp-linux-x86_64.zip
+$GH/luau-lang/luau/releases/download/696/luau-ubuntu.zip
+$GH/rojo-rbx/rojo/releases/download/v7.8.0/rojo-7.8.0-linux-x86_64.zip
+$GH/lune-org/lune/releases/download/v0.11.2/lune-0.11.2-linux-x86_64.zip
+$GH/UpliftGames/wally/releases/download/v0.3.2/wally-v0.3.2-linux.zip
+$GH/seaofvoices/darklua/releases/download/v0.19.0/darklua-linux-x86_64.zip"
+if [ $VERIF = 1 ]; then
+  for u in $ZIPS $POSE https://pypi.org/pypi/bpy/5.3.1/json https://pypi.org/pypi/mediapipe/0.10.21/json https://pypi.org/pypi/xatlas/0.0.11/json; do
+    code=$(curl -sIL -o /dev/null -w '%{http_code}' "$u"); [ "$code" = 200 ] && echo "ok   $u" || { echo "ABSENT ($code) $u"; MANQUE=1; }
+  done
+else
+  mkdir -p $RB $M/pose
+  for u in $ZIPS; do
+    z=$(basename $u); [ -f $RB/.$z ] && continue
+    echo "  télécharge $z"
+    curl -sL --fail --retry 4 --retry-delay 5 -o /tmp/oia_$z "$u" && python3 -m zipfile -e /tmp/oia_$z $RB && touch $RB/.$z && rm -f /tmp/oia_$z
+  done
+  chmod +x $RB/* 2>/dev/null
+  # Blender et le suivi du corps ont chacun leur propre installation : mediapipe remplacerait l'OpenCV des autres outils
+  [ -x $OIA/venv-blender/bin/python ] || uv venv $OIA/venv-blender --python 3.13
+  uv pip install -q --python $OIA/venv-blender/bin/python bpy==5.3.1 numpy pillow xatlas==0.0.11
+  [ -x $OIA/venv-pose/bin/python ] || uv venv $OIA/venv-pose --python 3.12
+  uv pip install -q --python $OIA/venv-pose/bin/python mediapipe==0.10.21 scipy
+  [ -s $M/pose/pose_landmarker_heavy.task ] || { echo "  télécharge pose_landmarker_heavy.task"; curl -sL --fail --retry 4 --retry-delay 5 -o $M/pose/pose_landmarker_heavy.task.part "$POSE" && mv $M/pose/pose_landmarker_heavy.task.part $M/pose/pose_landmarker_heavy.task; }
+fi
+
 if [ $VERIF = 1 ]; then
   for u in $UTMOS https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth \
            https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.2.4/RealESRGAN_x4plus_anime_6B.pth \
@@ -183,4 +216,8 @@ echo "  bash $ICI/oia interface capture.png"
 echo "  bash $ICI/oia vfx rafale/ --ips 10"
 echo "  bash $ICI/oia banque \"coin pickup\" --sortie piece.ogg"
 echo "  bash $ICI/oia bruiteur epee --sortie epee.ogg"
+echo "  bash $ICI/oia luau verifier dossier_de_scripts/"
+echo "  bash $ICI/oia terrain ile --dossier terrain"
+echo "  bash $ICI/oia mesh info modele.glb"
+echo "  bash $ICI/oia animation video danse.mp4"
 echo "Mode d'emploi : $ICI/LISEZMOI.md"

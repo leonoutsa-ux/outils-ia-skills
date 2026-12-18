@@ -2,7 +2,7 @@
 
 Des skills Claude Code, en français, pour fabriquer et juger des médias de jeu et de vidéo avec des IA gratuites qui
 tournent sur une machine Linux sans carte graphique (4 cœurs, 16 Go suffisent) : voix off, sous-titres, images, musique,
-bruitages, matières PBR, flipbooks, et une oreille et des yeux pour vérifier le résultat avant de le livrer.
+bruitages, matières PBR, flipbooks, outils Roblox (code Luau, terrain, ciel, 3D, animation), et une oreille et des yeux pour vérifier le résultat avant de le livrer.
 
 ## Les skills
 | Skill | Ce qu'il fait |
@@ -18,6 +18,10 @@ bruitages, matières PBR, flipbooks, et une oreille et des yeux pour vérifier l
 | `oia-oreille` | juge un son, une voix ou une musique : avis, note sur 10, image du son, classement d'essais |
 | `oia-regarder` | juge une vidéo ou une image : planche horodatée, défauts, avant/après |
 | `oia-yeux-da` | juge une interface de jeu (note /100) ou un effet VFX, comme un directeur artistique |
+| `oia-luau` | vérifie, range, extrait et assemble du code Roblox (selene, luau-lsp, StyLua, Rojo) |
+| `oia-terrain-ciel` | terrain Roblox (5 genres) et ciel à 360° en 6 images Skybox, avec notice d'import |
+| `oia-atelier-3d` | fiche, allègement sous 20 000 triangles, dépliage UV, conversion, textures SurfaceAppearance |
+| `oia-animation` | vidéo ou photo d'une personne → animation R15 (.rbxm) avec aperçu et notice Studio |
 | `generateur-images` | texte → image (FLUX.2 klein 4B, SANA-Sprint), modification d'image |
 | `generateur-video` | texte ou image → clip MP4 (LTX-Video 2B), file d'attente |
 

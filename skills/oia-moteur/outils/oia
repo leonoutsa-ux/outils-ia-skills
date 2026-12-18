@@ -5,6 +5,7 @@ PY="${OIA:-$HOME/oia}/venv/bin/python"
 if [ ! -x "$PY" ]; then echo "Boîte à outils pas installée sur cette machine : lancer  bash $ICI/installer.sh"; exit 1; fi
 if [ -z "$1" ] || [ ! -f "$ICI/$1.py" ]; then
   echo "Fabriquer : voix  soustitres  agrandir  detourer  musique  son  bruiteur  decouper  materiau  flipbook  icone"
+  echo "Roblox    : luau (vérifier le code)  terrain  ciel  mesh (atelier 3D)  animation (vidéo → R15)"
   echo "Trouver   : banque (320 bruitages professionnels libres, cherchés par description)"
   echo "Juger     : ecouter (un son, une voix, une musique)   regarder (une vidéo, une image)"
   echo "            interface (une capture d'écran de jeu)   vfx (un clip, une rafale ou une image d'effet)   calibrer_yeux (refaire le réglage)"

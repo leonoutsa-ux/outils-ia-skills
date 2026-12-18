@@ -28,6 +28,13 @@ Toutes ces licences permettent un usage commercial (jeux monétisés, vidéos), 
 | images | FLUX.2 [klein] 4B | huggingface.co/black-forest-labs/FLUX.2-klein-4B | Apache 2.0 |
 | images | SANA-Sprint 1.6B | huggingface.co/Efficient-Large-Model/Sana_Sprint_1.6B_1024px_diffusers | Apache 2.0 |
 | vidéo | LTX-Video 2B 0.9.8 distillée | huggingface.co/Lightricks/LTX-Video | LTX-Video Open Weights License : libre, y compris commercial, sous 10 M$ de chiffre d'affaires annuel |
+| code Luau | selene, StyLua, Rojo, Lune, Wally | github.com/Kampfkarren/selene, JohnnyMorganz/StyLua, rojo-rbx/rojo, lune-org/lune, UpliftGames/wally | MPL 2.0 |
+| code Luau | luau-lsp, darklua | github.com/JohnnyMorganz/luau-lsp, seaofvoices/darklua | MIT |
+| code Luau | définitions des types Roblox (`roblox/globalTypes.d.luau`, `roblox/roblox.yml`) | générées par luau-lsp et selene (generate-roblox-std) depuis l'API publique de Roblox | MIT / MPL 2.0 (outils générateurs) |
+| atelier 3D | Blender (bpy 5.3.1, utilisé comme outil, non redistribué) | pypi bpy, blender.org | GPL-3 |
+| atelier 3D | xatlas | pypi xatlas, github.com/jpcy/xatlas | MIT |
+| animation | MediaPipe Pose Landmarker (heavy) | storage.googleapis.com/mediapipe-models, pypi mediapipe | Apache 2.0 |
 
+Terrain et ciel sont calculés (aucun modèle) : les images produites appartiennent à l'utilisateur.
 Les modèles de l'oreille et des yeux servent seulement à noter : rien de ce qu'ils produisent ne finit dans un jeu ou une vidéo.
 Le réglage de l'oreille a utilisé ESC-50 et FLEURS (CC-BY 4.0) pour mesurer ; aucun de ces fichiers n'est inclus ni nécessaire.

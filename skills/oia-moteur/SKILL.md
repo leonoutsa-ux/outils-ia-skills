@@ -1,6 +1,6 @@
 ---
 name: oia-moteur
-description: Installe, vérifie et lance la boîte à outils IA « oia » (voix, sous-titres, images, musique, bruitages, matières PBR, flipbooks, oreille, yeux) sur une machine Linux sans carte graphique. À charger avant le premier usage d'un skill oia-*, quand la commande oia répond « pas installée », ou pour vérifier que les modèles sont encore en ligne.
+description: Installe, vérifie et lance la boîte à outils IA « oia » (voix, sous-titres, images, musique, bruitages, matières PBR, flipbooks, outils Roblox : code Luau, terrain, ciel, atelier 3D, animation R15, oreille, yeux) sur une machine Linux sans carte graphique. À charger avant le premier usage d'un skill oia-*, quand la commande oia répond « pas installée », ou pour vérifier que les modèles sont encore en ligne.
 ---
 
 # Moteur de la boîte à outils IA (oia)
@@ -17,7 +17,7 @@ Si le dépôt a été installé ailleurs que dans `~/.claude/skills`, remplacer 
 
 ## Installer (une fois par machine)
 ```
-bash ~/.claude/skills/oia-moteur/outils/installer.sh              # ≈ 6 Go de programmes + ≈ 30 Go de modèles, 15 à 30 min
+bash ~/.claude/skills/oia-moteur/outils/installer.sh              # ≈ 6 Go de programmes + ≈ 30 Go de modèles, 15 à 30 min (outils Roblox compris : Blender, MediaPipe, selene, Rojo…)
 bash ~/.claude/skills/oia-moteur/outils/installer.sh --verifier   # vérifie seulement que chaque fichier est encore en ligne
 OIA=/autre/dossier bash .../installer.sh                          # installer ailleurs que ~/oia (garder la même variable OIA ensuite)
 ```
@@ -27,7 +27,7 @@ OIA=/autre/dossier bash .../installer.sh                          # installer ai
 - Les yeux `regarder`, `interface`, `vfx` et le `flipbook` n'ont besoin d'aucun modèle, seulement des paquets Python.
 
 ## Règles d'usage
-- Un seul outil lourd à la fois (musique, son, matériau, ecouter, bruiteur, decouper) : la machine visée a 16 Go.
+- Un seul outil lourd à la fois (musique, son, matériau, ecouter, bruiteur, decouper, mesh alleger, animation) : la machine visée a 16 Go.
   Jamais en même temps que les skills generateur-images ou generateur-video.
 - `regarder --sans-son`, `flipbook`, `interface` et `vfx` sont légers et peuvent tourner à côté.
 - Descriptions en anglais pour musique, son, matériau et l'oreille.
