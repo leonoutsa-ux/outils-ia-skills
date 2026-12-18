@@ -28,6 +28,12 @@ Toutes ces licences permettent un usage commercial (jeux monétisés, vidéos), 
 | images | FLUX.2 [klein] 4B | huggingface.co/black-forest-labs/FLUX.2-klein-4B | Apache 2.0 |
 | images | SANA-Sprint 1.6B | huggingface.co/Efficient-Large-Model/Sana_Sprint_1.6B_1024px_diffusers | Apache 2.0 |
 | vidéo | LTX-Video 2B 0.9.8 distillée | huggingface.co/Lightricks/LTX-Video | LTX-Video Open Weights License : libre, y compris commercial, sous 10 M$ de chiffre d'affaires annuel |
+| traducteur, journal de tests | Qwen3-4B-Instruct-2507 et Qwen3-8B (GGUF Q4_K_M) | huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF, unsloth/Qwen3-8B-GGUF ; moteur llama-cpp-python | Apache 2.0 (moteur MIT) |
+| pistes, musique en couches | HTDemucs | huggingface.co/adefossez/HTDemucs ; code pypi demucs 4.0.1 | MIT |
+| vidéo fluide | RIFE v4 | huggingface.co/TensorForger/RIFE-safetensors | MIT |
+| vidéo agrandie | Real-ESRGAN realesr-general-x4v3, realesr-animevideov3 | github.com/xinntao/Real-ESRGAN | BSD-3 |
+| voix de PNJ | Supertonic-3 (même modèle que la voix FR) | huggingface.co/Supertone/supertonic-3 | OpenRAIL |
+| lire le texte | RapidOCR (PP-OCR) + Qwen3-VL 2B | pypi rapidocr-onnxruntime, huggingface.co/Qwen/Qwen3-VL-2B-Instruct | Apache 2.0 |
 | code Luau | selene, StyLua, Rojo, Lune, Wally | github.com/Kampfkarren/selene, JohnnyMorganz/StyLua, rojo-rbx/rojo, lune-org/lune, UpliftGames/wally | MPL 2.0 |
 | code Luau | luau-lsp, darklua | github.com/JohnnyMorganz/luau-lsp, seaofvoices/darklua | MIT |
 | code Luau | définitions des types Roblox (`roblox/globalTypes.d.luau`, `roblox/roblox.yml`) | générées par luau-lsp et selene (generate-roblox-std) depuis l'API publique de Roblox | MIT / MPL 2.0 (outils générateurs) |

@@ -22,6 +22,18 @@ bruitages, matières PBR, flipbooks, outils Roblox (code Luau, terrain, ciel, 3D
 | `oia-terrain-ciel` | terrain Roblox (5 genres) et ciel à 360° en 6 images Skybox, avec notice d'import |
 | `oia-atelier-3d` | fiche, allègement sous 20 000 triangles, dépliage UV, conversion, textures SurfaceAppearance |
 | `oia-animation` | vidéo ou photo d'une personne → animation R15 (.rbxm) avec aperçu et notice Studio |
+| `oia-musique-couches` | musique de jeu en trois états (calme, exploration, combat) qui se fondent sans coupure, module Luau compris |
+| `oia-voix-pnj` | une voix fixe par personnage (marchand, pirate, boss…), 31 langues, registre des voix |
+| `oia-traducteur` | textes d'un jeu → LocalizationTable Roblox en anglais, espagnol, portugais, noms propres gardés |
+| `oia-equilibrage` | simule dégâts, recharges et PV des fruits et boss, signale le trop fort et le trop faible |
+| `oia-perf-mobile` | repère dans le code Luau et les modèles ce qui ralentit un téléphone |
+| `oia-miniature` | note une miniature ou une icône de jeu (lisible en petit, contraste, sujet), compare des variantes |
+| `oia-journal-tests` | résume la sortie d'un test en Play : erreurs regroupées, cause probable, script et ligne |
+| `oia-bande-annonce` | images et clips + textes + musique → Short vertical de 15 à 30 s, coupes sur le tempo |
+| `oia-pistes` | sépare batterie, basse, instruments et voix d'un son ou d'une vidéo |
+| `oia-video-fluide` | invente les images intermédiaires (24 → 48 ou 60 images/s, ralenti sans saccades) |
+| `oia-agrandir-video` | agrandit une vidéo, plus nette et fidèle, son gardé |
+| `oia-lire-texte` | lit le texte d'une capture ou d'une vidéo, sa taille sur téléphone, textes non traduits |
 | `generateur-images` | texte → image (FLUX.2 klein 4B, SANA-Sprint), modification d'image |
 | `generateur-video` | texte ou image → clip MP4 (LTX-Video 2B), file d'attente |
 

@@ -138,7 +138,7 @@ for f in chat_template.json config.json generation_config.json merges.txt prepro
   hf Qwen/Qwen3-VL-2B-Instruct 89644892e4d85e24eaac8bacfd4f463576704203 $f $M/qwen3-vl-2b; done
 # petit modèle de texte dont le CLAP de Microsoft a besoin (GPT-2, MIT), rangé dans le cache habituel
 if [ $VERIF = 1 ]; then hf openai-community/gpt2 main model.safetensors /tmp
-else $OIA/venv/bin/python -c "
+else HF_HUB_DISABLE_XET=1 $OIA/venv/bin/python -c "
 from huggingface_hub import snapshot_download
 for d in ('gpt2', 'openai-community/gpt2'):
     snapshot_download(d, allow_patterns=['config.json', 'generation_config.json', 'merges.txt', 'model.safetensors', 'tokenizer.json', 'tokenizer_config.json', 'vocab.json'])
@@ -149,6 +149,30 @@ if [ $VERIF = 0 ] && [ ! -s $M/oreille/utmos/utmos22_strong_step7459_v1.pt ]; th
   curl -sL --fail --retry 4 --retry-delay 5 -o $M/oreille/utmos/utmos.part "$UTMOS" && mv $M/oreille/utmos/utmos.part $M/oreille/utmos/utmos22_strong_step7459_v1.pt
 fi
 # les yeux (regarder) n'ont besoin d'aucun modèle : ffmpeg + OpenCV + Pillow + scikit-image, déjà installés plus haut
+
+echo "== Nouveaux outils : traducteur et journal de tests (Qwen3 4B et 8B en GGUF, Apache 2.0), pistes séparées (HTDemucs, MIT), vidéo fluide (RIFE v4, MIT), vidéo agrandie (Real-ESRGAN animevideov3, BSD-3)"
+if [ $VERIF = 0 ]; then
+  # petit moteur de modèles de texte, à part pour ne rien casser chez les autres outils (compilé sur place, ~5 min)
+  [ -x $OIA/venv-llm/bin/python ] || uv venv $OIA/venv-llm --python 3.12
+  $OIA/venv-llm/bin/python -c "import llama_cpp" 2>/dev/null || CMAKE_ARGS="-DGGML_NATIVE=OFF" uv pip install -q --python $OIA/venv-llm/bin/python llama-cpp-python==0.3.16 numpy
+  # séparation de pistes : code Demucs (MIT) sans ses outils d'entraînement
+  $OIA/venv/bin/python -c "import demucs.htdemucs" 2>/dev/null || uv pip install -q --python $OIA/venv/bin/python --no-deps \
+    demucs==4.0.1 openunmix==1.3.0 omegaconf dora-search==0.1.13 retrying treetable submitit cloudpickle
+fi
+gguf() {  # gguf <dépôt> <version> <fichier distant> <nom local>
+  local url="$HF/$1/resolve/$2/$3" dest="$M/traduction/$4"
+  if [ $VERIF = 1 ]; then local code; code=$(curl -sIL -o /dev/null -w '%{http_code}' "$url")
+    [ "$code" = 200 ] && echo "ok   $1/$3" || { echo "ABSENT ($code) $1/$3"; MANQUE=1; }; return 0; fi
+  [ -s "$dest" ] && return 0
+  mkdir -p $M/traduction; echo "  télécharge $1/$3"
+  curl -sL --fail --retry 4 --retry-delay 5 -o "$dest.part" "$url" && mv "$dest.part" "$dest"
+}
+gguf unsloth/Qwen3-4B-Instruct-2507-GGUF a06e946bb6b655725eafa393f4a9745d460374c9 Qwen3-4B-Instruct-2507-Q4_K_M.gguf qwen3-4b-instruct-2507-q4_k_m.gguf
+gguf unsloth/Qwen3-8B-GGUF a6adef130ffb23ddaf1a62fec9dced968c9bc482 Qwen3-8B-Q4_K_M.gguf qwen3-8b-q4_k_m.gguf
+for f in 955717e8.safetensors 955717e8.json htdemucs.yaml README.md; do
+  hf adefossez/HTDemucs cbc8a9b1a87023b7fd74e7b3412e6321c0eab003 $f $M/demucs; done
+for f in flownet.safetensors LICENSE README.md; do
+  hf TensorForger/RIFE-safetensors 78a62b7c2dd910536432d6c2c3a25e76f14fbf78 $f $M/rife; done
 
 echo "== Outils Roblox : code Luau (selene, StyLua, Rojo, Lune, Wally : MPL 2.0 ; luau-lsp, Luau, darklua : MIT), atelier 3D (Blender, GPL-3 ; xatlas, MIT), animation (MediaPipe Pose, Apache 2.0)"
 RB=$OIA/outils-roblox/bin
@@ -187,6 +211,7 @@ if [ $VERIF = 1 ]; then
   for u in $UTMOS https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth \
            https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.2.4/RealESRGAN_x4plus_anime_6B.pth \
            https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/realesr-general-x4v3.pth \
+           https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/realesr-animevideov3.pth \
            https://github.com/danielgatis/rembg/releases/download/v0.0.0/BiRefNet-general-epoch_244.onnx; do
     code=$(curl -sIL -o /dev/null -w '%{http_code}' "$u"); [ "$code" = 200 ] && echo "ok   $u" || { echo "ABSENT ($code) $u"; MANQUE=1; }
   done
@@ -200,8 +225,9 @@ fi
 
 echo "== Images : Real-ESRGAN (BSD) et détourage BiRefNet / ISNet (MIT, Apache 2.0), depuis GitHub"
 cd "$ICI" && OIA_MODELES=$M $OIA/venv/bin/python - <<'EOF'
-import agrandir, detourer
+import agrandir, agrandir_video, detourer
 for n in agrandir.MODELES: agrandir.poids(n)
+agrandir_video.charger("video"); agrandir_video.charger("photo")
 from rembg import new_session
 for n in detourer.NOMS.values(): new_session(n)
 EOF

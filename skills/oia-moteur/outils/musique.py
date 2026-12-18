@@ -79,6 +79,7 @@ def fabriquer(pipe, a, graine):
     mesure = 240 / a.bpm
     long_boucle = a.mesures * mesure
     duree = max(long_boucle * 2 + 12, 30) if a.boucle else a.duree      # marge : on coupe dans le début
+    duree = 2 * int(-(-float(duree) // 2))                              # durée paire : évite un décalage d'une image dans le modèle
     desc = a.description + (", instrumental" if a.paroles == "[instrumental]" else "")
     audio = pipe(prompt=desc, lyrics=a.paroles, audio_duration=float(duree), num_inference_steps=8, bpm=a.bpm,
                  keyscale=a.tonalite, timesignature="4", generator=torch.Generator().manual_seed(graine)).audios
