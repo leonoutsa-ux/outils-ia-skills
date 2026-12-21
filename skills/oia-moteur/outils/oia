@@ -1,11 +1,19 @@
 #!/bin/bash
 # Lance un outil de la boîte :  bash oia <outil> [réglages]     (sans rien = la liste)
 ICI="$(cd "$(dirname "$0")" && pwd)"
+# bac à sable Roblox : n'a pas besoin de la boîte Python
+if [ "$1" = "bac" ]; then
+  shift
+  BAC="${BAC_A_SABLE:-$ICI/../bac-a-sable-roblox}"
+  [ -f "$BAC/bas" ] || BAC="$ICI/../../bac-a-sable-roblox"
+  exec bash "$BAC/bas" "$@"
+fi
 PY="${OIA:-$HOME/oia}/venv/bin/python"
 if [ ! -x "$PY" ]; then echo "Boîte à outils pas installée sur cette machine : lancer  bash $ICI/installer.sh"; exit 1; fi
 if [ -z "$1" ] || [ ! -f "$ICI/$1.py" ]; then
   echo "Fabriquer : voix  soustitres  agrandir  detourer  musique  son  bruiteur  decouper  materiau  flipbook  icone"
   echo "Roblox    : luau (vérifier le code)  terrain  ciel  mesh (atelier 3D)  animation (vidéo → R15)"
+  echo "            bac (faire tourner le jeu sans Studio : bash oia bac jeu.rbxl --tricheur)"
   echo "Jeu       : musique_couches (calme/exploration/combat)  voix_pnj  traducteur (LocalizationTable)  equilibrage  performance (mobile)"
   echo "            miniature (tester une miniature ou une icône)  journal_tests (résumer un test en Play)"
   echo "Vidéo     : bande_annonce (Short vertical)  video_fluide  agrandir_video  separer_pistes  lire_texte"

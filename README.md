@@ -28,6 +28,7 @@ bruitages, matières PBR, flipbooks, outils Roblox (code Luau, terrain, ciel, 3D
 | `oia-equilibrage` | simule dégâts, recharges et PV des fruits et boss, signale le trop fort et le trop faible |
 | `oia-perf-mobile` | repère dans le code Luau et les modèles ce qui ralentit un téléphone |
 | `oia-miniature` | note une miniature ou une icône de jeu (lisible en petit, contraste, sujet), compare des variantes |
+| `bac-a-sable-roblox` | fait tourner le code d'un jeu Roblox sans Studio : serveur et joueurs simulés, exploration automatique, tricheur, scénarios, rapport d'erreurs |
 | `oia-journal-tests` | résume la sortie d'un test en Play : erreurs regroupées, cause probable, script et ligne |
 | `oia-bande-annonce` | images et clips + textes + musique → Short vertical de 15 à 30 s, coupes sur le tempo |
 | `oia-pistes` | sépare batterie, basse, instruments et voix d'un son ou d'une vidéo |

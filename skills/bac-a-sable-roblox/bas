@@ -1,0 +1,36 @@
+#!/bin/bash
+# Bac à sable Roblox : bash bas <place.rbxl | projet.project.json> [options]   (sans rien = l'aide)
+ICI="$(cd "$(dirname "$0")" && pwd)"
+OUTILS="$HOME/.local/share/bac-a-sable-roblox"
+mkdir -p "$OUTILS"
+# Lune (exécute le Luau) et Rojo (construit les projets) : copiés depuis bin/ ou téléchargés une fois
+telecharger() {  # $1 = nom, $2 = adresse du zip officiel
+  local T; T="$(mktemp -d)"
+  curl -sSL -o "$T/z.zip" "$2" && (cd "$T" && unzip -qo z.zip) && cp "$T/$1" "$OUTILS/$1" && chmod +x "$OUTILS/$1"
+  rm -rf "$T"
+}
+if [ ! -x "$OUTILS/lune" ]; then
+  if [ -f "$ICI/bin/lune" ]; then cp "$ICI/bin/lune" "$OUTILS/lune" && chmod +x "$OUTILS/lune"
+  else telecharger lune https://github.com/lune-org/lune/releases/download/v0.11.2/lune-0.11.2-linux-x86_64.zip; fi
+fi
+if [ ! -x "$OUTILS/rojo" ]; then
+  if [ -f "$ICI/bin/rojo" ]; then cp "$ICI/bin/rojo" "$OUTILS/rojo" && chmod +x "$OUTILS/rojo"
+  else telecharger rojo https://github.com/rojo-rbx/rojo/releases/download/v7.8.0/rojo-7.8.0-linux-x86_64.zip; fi
+fi
+export BAS_DOSSIER="$ICI" BAS_ROJO="$OUTILS/rojo" BAS_TRAVAIL="${BAS_TRAVAIL:-/tmp/bac-a-sable}"
+mkdir -p "$BAS_TRAVAIL"
+if [ -z "$1" ] || [ "$1" = "--help" ]; then
+  echo "Bac à sable Roblox : fait tourner le code d'un jeu sans Roblox Studio."
+  echo "  bash bas jeu.rbxl                      exploration automatique (2 joueurs qui touchent à tout)"
+  echo "  bash bas projet.project.json --tricheur   + un faux client qui envoie n'importe quoi aux Remotes"
+  echo "  bash bas jeu.rbxl --scenario mon-test.luau   scénario écrit à la main (voir scenarios/)"
+  echo "Options : --rapport f.md  --donnees sauvegarde.json  --duree s  --hz n  --mobile  --studio  --immediat  --prints  --bavard"
+  exit 1
+fi
+# chemins absolus pour les fichiers donnés
+ARGS=()
+for a in "$@"; do
+  if [ -e "$a" ]; then ARGS+=("$(cd "$(dirname "$a")" && pwd)/$(basename "$a")"); else ARGS+=("$a"); fi
+done
+LIMITE=900
+exec timeout --kill-after=10 "$LIMITE" "$OUTILS/lune" run "$ICI/moteur/lancer.luau" -- "${ARGS[@]}"
