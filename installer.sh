@@ -18,6 +18,8 @@ while [ $# -gt 0 ]; do
   esac; shift
 done
 mkdir -p "$CIBLE"
+# anciens noms des skills (avant le 22 déc. 2026) : retirés pour ne pas avoir chaque skill en double
+for v in bac-a-sable-roblox generateur-images generateur-video oia-agrandir-video oia-animation oia-atelier-3d oia-bande-annonce oia-bruitages oia-equilibrage oia-flipbook oia-images oia-journal-tests oia-lire-texte oia-luau oia-materiau oia-miniature oia-moteur oia-musique-couches oia-musique oia-oreille oia-perf-mobile oia-pistes oia-regarder oia-soustitres oia-terrain-ciel oia-traducteur oia-video-fluide oia-voix-pnj oia-voix oia-yeux-da; do [ -d "$CIBLE/$v" ] && rm -rf "$CIBLE/$v" && echo "ancien nom retiré : $v"; done
 for s in "$ICI"/skills/*/; do
   n=$(basename "$s")
   rm -rf "$CIBLE/$n"; cp -r "$s" "$CIBLE/$n"
@@ -26,9 +28,9 @@ done
 if [ "$CIBLE" != "$HOME/.claude/skills" ]; then
   echo "Attention : les SKILL.md citent ~/.claude/skills ; remplacer ce chemin par $CIBLE en les lisant."
 fi
-[ $MOTEUR = 1 ] && bash "$CIBLE/oia-moteur/outils/installer.sh"
-[ $IMAGES = 1 ] && bash "$CIBLE/generateur-images/scripts/installer.sh"
-[ $VIDEO = 1 ] && bash "$CIBLE/generateur-video/scripts/installer.sh"
+[ $MOTEUR = 1 ] && bash "$CIBLE/installer-boite-outils-ia/outils/installer.sh"
+[ $IMAGES = 1 ] && bash "$CIBLE/generer-images/scripts/installer.sh"
+[ $VIDEO = 1 ] && bash "$CIBLE/generer-video/scripts/installer.sh"
 echo "Fini. Les skills sont pris en compte au prochain démarrage de Claude Code."
-[ $MOTEUR = 0 ] && echo "Programmes et modèles oia : bash $CIBLE/oia-moteur/outils/installer.sh (une fois par machine)."
+[ $MOTEUR = 0 ] && echo "Programmes et modèles oia : bash $CIBLE/installer-boite-outils-ia/outils/installer.sh (une fois par machine)."
 exit 0

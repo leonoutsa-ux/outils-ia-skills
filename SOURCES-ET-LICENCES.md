@@ -14,7 +14,7 @@ Toutes ces licences permettent un usage commercial (jeux monétisés, vidéos), 
 | bruitages IA | EzAudio XL | github.com/haidog-yaqub/EzAudio, huggingface.co/OpenSound/EzAudio | MIT |
 | lecteur de texte | FLAN-T5 XL | huggingface.co/google/flan-t5-xl | Apache 2.0 |
 | matières | StableMaterials | huggingface.co/gvecchio/StableMaterials | OpenRAIL |
-| banque de sons | sfx-kit (320 sons) | github.com/wyzowl/sfx-kit | CC0 1.0 (domaine public), texte dans `skills/oia-moteur/outils/banque/` |
+| banque de sons | sfx-kit (320 sons) | github.com/wyzowl/sfx-kit | CC0 1.0 (domaine public), texte dans `skills/installer-boite-outils-ia/outils/banque/` |
 | oreille | AST | huggingface.co/MIT/ast-finetuned-audioset-10-10-0.4593 | BSD-3 |
 | oreille | CLAP LAION (3 juges) | huggingface.co/laion/larger_clap_general, larger_clap_music_and_speech, clap-htsat-unfused | Apache 2.0 |
 | oreille | CLAP Microsoft | huggingface.co/microsoft/msclap, pypi msclap | code MIT, poids MS-PL |
